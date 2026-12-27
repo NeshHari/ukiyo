@@ -1,8 +1,20 @@
 # Ukiyo Day. Made by ./build from palette.toml
 k9s:
-  body: { fgColor: "#2b2830", bgColor: "#faf6ee", logoColor: "#b3321f" }
-  prompt: { fgColor: "#2b2830", bgColor: "#faf6ee", suggestColor: "#726c76" }
-  info: { fgColor: "#83305e", sectionColor: "#2b2830" }
+  body:
+    fgColor: "#2b2830"
+    bgColor: "#faf6ee"
+    logoColor: "#b3321f"
+    logoColorMsg: "#2b2830"
+    logoColorInfo: "#2e7343"
+    logoColorWarn: "#6c5400"
+    logoColorError: "#b3321f"
+  prompt:
+    fgColor: "#2b2830"
+    bgColor: "#faf6ee"
+    suggestColor: "#726c76"
+    border: { command: "#b3321f", default: "#83305e" }
+  help: { fgColor: "#2b2830", bgColor: "#faf6ee", sectionColor: "#b3321f", keyColor: "#83305e", numKeyColor: "#83305e" }
+  info: { fgColor: "#83305e", sectionColor: "#2b2830", k9sRevColor: "#83305e", cpuColor: "#b3321f", memColor: "#83305e" }
   dialog:
     fgColor: "#2b2830"
     bgColor: "#faf6ee"
@@ -14,7 +26,7 @@ k9s:
     fieldFgColor: "#2b2830"
   frame:
     border: { fgColor: "#cdc5b7", focusColor: "#b3321f" }
-    menu: { fgColor: "#423e48", keyColor: "#b3321f", numKeyColor: "#83305e" }
+    menu: { fgColor: "#2b2830", fgStyle: normal, keyColor: "#b3321f", numKeyColor: "#83305e" }
     crumbs: { fgColor: "#f3ecdf", bgColor: "#83305e", activeColor: "#b3321f" }
     status:
       newColor: "#0c6b8c"
@@ -29,16 +41,24 @@ k9s:
   views:
     charts:
       bgColor: "#faf6ee"
-      defaultDialColors: ["#b3321f", "#b3321f"]
-      defaultChartColors: ["#b3321f", "#b3321f"]
+      dialBgColor: "#faf6ee"
+      chartBgColor: "#faf6ee"
+      focusFgColor: "#f3ecdf"
+      focusBgColor: "#b3321f"
+      defaultDialColors: ["#2e7343", "#b3321f"]
+      defaultChartColors: ["#2e7343", "#b3321f"]
+      resourceColors:
+        cpu: ["#b3321f", "#83305e"]
+        mem: ["#28418b", "#195b54"]
+    picker: { mainColor: "#2b2830", focusColor: "#b3321f", shortcutColor: "#83305e" }
     table:
       fgColor: "#2b2830"
       bgColor: "#faf6ee"
       cursorFgColor: "#f3ecdf"
       cursorBgColor: "#b3321f"
       markColor: "#83305e"
-      header: { fgColor: "#423e48", bgColor: "#faf6ee", sorterColor: "#b3321f" }
-    xray: { fgColor: "#2b2830", bgColor: "#faf6ee", cursorColor: "#ddd5c6", graphicColor: "#83305e", showIcons: false }
+      header: { fgColor: "#423e48", bgColor: "#faf6ee", sorterColor: "#b3321f", selectedSortColumnColor: "#b3321f" }
+    xray: { fgColor: "#2b2830", bgColor: "#faf6ee", cursorColor: "#ddd5c6", cursorTextColor: "#2b2830", graphicColor: "#83305e" }
     yaml: { keyColor: "#28418b", colonColor: "#423e48", valueColor: "#2b2830" }
     logs:
       fgColor: "#2b2830"

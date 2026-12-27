@@ -67,6 +67,17 @@ def seen(h, eyes="normal"):
                  [v ** (1 / 3) for v in cones])
 
 
+STEPS = [0, 95, 135, 175, 215, 255]
+FIXED = ["#%02x%02x%02x" % c for c in [*itertools.product(STEPS, repeat=3), *((8 + 10 * i,) * 3 for i in range(24))]]
+
+
+def fixed(h, ground):
+    """The one of the 256 terminal colours that looks most like h and can be read on the ground."""
+    light, a, b = seen(h)
+    far = lambda c: (c[0] - light) ** 2 / 2 + (c[1] - a) ** 2 + (c[2] - b) ** 2
+    return min((c for c in FIXED if contrast(c, ground) >= 4.3), key=lambda c: far(seen(c)))
+
+
 def pairs(source, f, eyes):
     """Distances between the parts of code, the nearest first."""
     of, beside = source["apart"]["of"], source["apart"]["beside"]
@@ -97,6 +108,7 @@ class Flavour:
             setattr(self, n, h)
         self.code = SimpleNamespace(**{n: getattr(self, h) for n, h in source["code"].items()})
         self.all = set(known.values()) | set(self.roles.values())
+        self.fixed = {h: fixed(h, self.terminal) for h in {*vars(self.code).values(), self.error, self.success}}
 
 
 def words(colour, key, flavour):
@@ -235,7 +247,7 @@ WRITTEN = [
 def foreign(path, text, flavours):
     """Colours in a port that are not in its flavour."""
     mine = [f for f in flavours if f.name in path.lower().split("/", 2)[-1]] or flavours
-    known = set().union(*(f.all for f in mine))
+    known = set().union(*(f.all for f in mine), *(f.fixed.values() for f in mine if path.startswith("ports/glow/")))
     bad = []
     for i, line in enumerate(text.splitlines(), 1):
         for pattern, read in WRITTEN:

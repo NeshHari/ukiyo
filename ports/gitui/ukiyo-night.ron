@@ -5,7 +5,7 @@
     selection_bg: Some("#1b3547"),
     selection_fg: Some("#ebe3d2"),
     cmdbar_bg: Some("#0b1c27"),
-    disabled_fg: Some("#556e80"),
+    disabled_fg: Some("#738b9d"),
     diff_line_add: Some("#97cd8c"),
     diff_line_delete: Some("#f08069"),
     diff_file_added: Some("#97cd8c"),

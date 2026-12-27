@@ -93,88 +93,88 @@
     "margin": 2,
     "chroma": {
       "text": {
-        "color": "#ebe3d2"
+        "color": "#e4e4e4"
       },
       "error": {
-        "color": "#f08069"
+        "color": "#ff875f"
       },
       "comment": {
-        "color": "#738b9d"
+        "color": "#5f8787"
       },
       "comment_preproc": {
-        "color": "#c5b8ff"
+        "color": "#afafff"
       },
       "keyword": {
-        "color": "#ffa2c3"
+        "color": "#ffafd7"
       },
       "keyword_reserved": {
-        "color": "#ffa2c3"
+        "color": "#ffafd7"
       },
       "keyword_namespace": {
-        "color": "#ffa2c3"
+        "color": "#ffafd7"
       },
       "keyword_type": {
-        "color": "#ecd386"
+        "color": "#ffd787"
       },
       "operator": {
-        "color": "#b9b1a2"
+        "color": "#b2b2b2"
       },
       "punctuation": {
-        "color": "#b9b1a2"
+        "color": "#b2b2b2"
       },
       "name": {
-        "color": "#ebe3d2"
+        "color": "#e4e4e4"
       },
       "name_builtin": {
-        "color": "#70afe9"
+        "color": "#5fafd7"
       },
       "name_tag": {
-        "color": "#ffa2c3"
+        "color": "#ffafd7"
       },
       "name_attribute": {
-        "color": "#97e2f8"
+        "color": "#87d7ff"
       },
       "name_class": {
-        "color": "#ecd386"
+        "color": "#ffd787"
       },
       "name_constant": {
-        "color": "#eea25e"
+        "color": "#ffaf5f"
       },
       "name_decorator": {
-        "color": "#c5b8ff"
+        "color": "#afafff"
       },
       "name_exception": {
-        "color": "#ecd386"
+        "color": "#ffd787"
       },
       "name_function": {
-        "color": "#70afe9"
+        "color": "#5fafd7"
       },
       "name_other": {
-        "color": "#ebe3d2"
+        "color": "#e4e4e4"
       },
       "literal": {
-        "color": "#eea25e"
+        "color": "#ffaf5f"
       },
       "literal_number": {
-        "color": "#eea25e"
+        "color": "#ffaf5f"
       },
       "literal_date": {
-        "color": "#eea25e"
+        "color": "#ffaf5f"
       },
       "literal_string": {
-        "color": "#97cd8c"
+        "color": "#87d787"
       },
       "literal_string_escape": {
-        "color": "#8dd2c0"
+        "color": "#87d7d7"
       },
       "generic_deleted": {
-        "color": "#f08069"
+        "color": "#ff875f"
       },
       "generic_inserted": {
-        "color": "#97cd8c"
+        "color": "#87d787"
       },
       "generic_subheading": {
-        "color": "#738b9d"
+        "color": "#5f8787"
       },
       "generic_emph": {
         "italic": true

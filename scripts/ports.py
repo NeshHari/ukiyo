@@ -492,7 +492,7 @@ def delta(f):
 
 @port("glow", "{id}.json")
 def glow(f):
-    """A Glamour style."""
+    """A Glamour style. Glow draws code blocks in the 256 terminal colours."""
     k = f.code
     chroma = {"text": k.text, "error": f.error, "comment": k.comment, "comment_preproc": k.builtin, "keyword": k.keyword, "keyword_reserved": k.keyword,
               "keyword_namespace": k.keyword, "keyword_type": k.type, "operator": k.operator, "punctuation": k.punctuation, "name": k.text,
@@ -513,7 +513,7 @@ def glow(f):
         "link": {"color": f.gunjo, "underline": True}, "link_text": {"color": f.seiji, "bold": True},
         "image": {"color": f.gunjo, "underline": True}, "image_text": {"color": f.seiji, "format": "Image: {{.text}} →"},
         "code": {"prefix": " ", "suffix": " ", "color": k.string, "background_color": f.raised},
-        "code_block": {"color": f.text, "margin": 2, "chroma": {k: {"color": v} for k, v in chroma.items()}
+        "code_block": {"color": f.text, "margin": 2, "chroma": {k: {"color": f.fixed[v]} for k, v in chroma.items()}
                        | {"generic_emph": {"italic": True}, "generic_strong": {"bold": True}}},
         "table": {}, "definition_list": {}, "definition_term": {}, "definition_description": {"block_prefix": "\n→ "}, "html_block": {}, "html_span": {},
     }
@@ -603,7 +603,7 @@ def lazygit(f):
 
 @port("gitui", "{id}.ron")
 def gitui(f):
-    keys = {"selected_tab": f.accent, "command_fg": f.text, "selection_bg": f.hover, "selection_fg": f.text, "cmdbar_bg": f.raised, "disabled_fg": f.faint,
+    keys = {"selected_tab": f.accent, "command_fg": f.text, "selection_bg": f.hover, "selection_fg": f.text, "cmdbar_bg": f.raised, "disabled_fg": f.comment,
             "diff_line_add": f.success, "diff_line_delete": f.error, "diff_file_added": f.success, "diff_file_removed": f.error, "diff_file_moved": f.fuji,
             "diff_file_modified": f.warning, "commit_hash": f.second, "commit_time": f.seiji, "commit_author": f.gunjo, "danger_fg": f.error,
             "push_gauge_bg": f.accent, "push_gauge_fg": f.on_accent, "tag_fg": f.sakura, "branch_fg": f.accent, "block_title_focused": f.accent}
@@ -748,7 +748,7 @@ def zellij(f):
         "ribbon_unselected": (f.text, f.hover, marks), "ribbon_hover": (f.text, f.line, marks), "ribbon_selected": (f.on_accent, f.accent, ink),
         "table_title": (f.accent, f.terminal, marks), "table_cell_unselected": (f.text, f.terminal, marks), "table_cell_selected": (f.text, f.hover, marks),
         "list_unselected": (f.text, f.terminal, marks), "list_selected": (f.text, f.hover, marks),
-        "frame_unselected": (f.line, f.terminal, marks), "frame_selected": (f.accent, f.terminal, marks), "frame_highlight": (f.second, f.terminal, marks),
+        "frame_unselected": (f.faint, f.terminal, marks), "frame_selected": (f.accent, f.terminal, marks), "frame_highlight": (f.second, f.terminal, marks),
         "exit_code_success": (f.success, f.terminal, marks), "exit_code_error": (f.error, f.terminal, marks),
     }
     out = [f"// {f.title}. {MADE}", "themes {", f"    {f.id} {{"]
@@ -765,9 +765,21 @@ def k9s(f):
     g = f.terminal
     return f"""# {f.title}. {MADE}
 k9s:
-  body: {{ fgColor: "{f.text}", bgColor: "{g}", logoColor: "{f.accent}" }}
-  prompt: {{ fgColor: "{f.text}", bgColor: "{g}", suggestColor: "{f.comment}" }}
-  info: {{ fgColor: "{f.second}", sectionColor: "{f.text}" }}
+  body:
+    fgColor: "{f.text}"
+    bgColor: "{g}"
+    logoColor: "{f.accent}"
+    logoColorMsg: "{f.text}"
+    logoColorInfo: "{f.success}"
+    logoColorWarn: "{f.warning}"
+    logoColorError: "{f.error}"
+  prompt:
+    fgColor: "{f.text}"
+    bgColor: "{g}"
+    suggestColor: "{f.comment}"
+    border: {{ command: "{f.accent}", default: "{f.second}" }}
+  help: {{ fgColor: "{f.text}", bgColor: "{g}", sectionColor: "{f.accent}", keyColor: "{f.second}", numKeyColor: "{f.second}" }}
+  info: {{ fgColor: "{f.second}", sectionColor: "{f.text}", k9sRevColor: "{f.second}", cpuColor: "{f.accent}", memColor: "{f.second}" }}
   dialog:
     fgColor: "{f.text}"
     bgColor: "{f.surface}"
@@ -779,7 +791,7 @@ k9s:
     fieldFgColor: "{f.text}"
   frame:
     border: {{ fgColor: "{f.line}", focusColor: "{f.accent}" }}
-    menu: {{ fgColor: "{f.soft}", keyColor: "{f.accent}", numKeyColor: "{f.second}" }}
+    menu: {{ fgColor: "{f.text}", fgStyle: normal, keyColor: "{f.accent}", numKeyColor: "{f.second}" }}
     crumbs: {{ fgColor: "{f.on_accent}", bgColor: "{f.second}", activeColor: "{f.accent}" }}
     status:
       newColor: "{f.mizu}"
@@ -794,16 +806,24 @@ k9s:
   views:
     charts:
       bgColor: "{g}"
-      defaultDialColors: ["{f.accent}", "{f.error}"]
-      defaultChartColors: ["{f.accent}", "{f.error}"]
+      dialBgColor: "{g}"
+      chartBgColor: "{g}"
+      focusFgColor: "{f.on_accent}"
+      focusBgColor: "{f.accent}"
+      defaultDialColors: ["{f.success}", "{f.error}"]
+      defaultChartColors: ["{f.success}", "{f.error}"]
+      resourceColors:
+        cpu: ["{f.accent}", "{f.second}"]
+        mem: ["{f.gunjo}", "{f.seiji}"]
+    picker: {{ mainColor: "{f.text}", focusColor: "{f.accent}", shortcutColor: "{f.second}" }}
     table:
       fgColor: "{f.text}"
       bgColor: "{g}"
       cursorFgColor: "{f.on_accent}"
       cursorBgColor: "{f.accent}"
       markColor: "{f.second}"
-      header: {{ fgColor: "{f.soft}", bgColor: "{g}", sorterColor: "{f.accent}" }}
-    xray: {{ fgColor: "{f.text}", bgColor: "{g}", cursorColor: "{f.hover}", graphicColor: "{f.second}", showIcons: false }}
+      header: {{ fgColor: "{f.soft}", bgColor: "{g}", sorterColor: "{f.accent}", selectedSortColumnColor: "{f.accent}" }}
+    xray: {{ fgColor: "{f.text}", bgColor: "{g}", cursorColor: "{f.hover}", cursorTextColor: "{f.text}", graphicColor: "{f.second}" }}
     yaml: {{ keyColor: "{f.gunjo}", colonColor: "{f.soft}", valueColor: "{f.text}" }}
     logs:
       fgColor: "{f.text}"

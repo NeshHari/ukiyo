@@ -82,7 +82,7 @@ themes {
             emphasis_3 "#95366b"
         }
         frame_unselected {
-            base "#cdc5b7"
+            base "#8a848d"
             background "#faf6ee"
             emphasis_0 "#a54e2f"
             emphasis_1 "#195b54"
