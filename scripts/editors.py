@@ -46,8 +46,8 @@ FIXED = {16 + 36 * r + 6 * g + b: (CUBE[r], CUBE[g], CUBE[b]) for r in range(6) 
 FIXED |= {232 + i: (8 + 10 * i,) * 3 for i in range(24)}
 
 
-def nearest(h):
-    r, g, b = triple(h)
+def nearest(f, h):
+    r, g, b = triple(f.fixed.get(h, h))
     return min(FIXED, key=lambda i: 2 * (FIXED[i][0] - r) ** 2 + 4 * (FIXED[i][1] - g) ** 2 + 3 * (FIXED[i][2] - b) ** 2)
 
 
@@ -129,7 +129,7 @@ def vim(f):
         fg, bg, style, wave = (*look, None, None, None)[:4]
         gui = style or "NONE"
         out.append(f"highlight {name} guifg={fg or 'NONE'} guibg={bg or 'NONE'} guisp={wave or 'NONE'} gui={gui} "
-                   f"ctermfg={nearest(fg) if fg else 'NONE'} ctermbg={nearest(bg) if bg else 'NONE'} cterm={'underline' if gui == 'undercurl' else gui}")
+                   f"ctermfg={nearest(f, fg) if fg else 'NONE'} ctermbg={nearest(f, bg) if bg else 'NONE'} cterm={'underline' if gui == 'undercurl' else gui}")
     out += ["", *(f"highlight! link {n} {to}" for to, names in LINKS.items() for n in names.split())]
     out += ["", "let g:terminal_ansi_colors = [" + ", ".join(f"'{h}'" for h in ansi(f)) + "]"]
     return "\n".join(out)
@@ -140,7 +140,7 @@ BAR = {"normal": "accent", "insert": "success", "visual": "second", "replace": "
 
 @port("vim", "autoload/lightline/colorscheme/ukiyo_{name}.vim")
 def lightline(f):
-    pair = lambda fg, bg: f"['{fg}', '{bg}', {nearest(fg)}, {nearest(bg)}]"
+    pair = lambda fg, bg: f"['{fg}', '{bg}', {nearest(f, fg)}, {nearest(f, bg)}]"
     rest = f"[{pair(f.comment, f.raised)}]"
     out = [f'" {f.title}, for lightline. {made()}', "let s:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'inactive': {}, 'tabline': {}}"]
     for mode, role in BAR.items():
@@ -156,7 +156,7 @@ def lightline(f):
 
 @port("vim", "autoload/airline/themes/ukiyo_{name}.vim")
 def airline(f):
-    part = lambda fg, bg: f"['{fg}', '{bg}', {nearest(fg)}, {nearest(bg)}, '']"
+    part = lambda fg, bg: f"['{fg}', '{bg}', {nearest(f, fg)}, {nearest(f, bg)}, '']"
     name, rest = f"g:airline#themes#ukiyo_{f.name}#palette", part(f.comment, f.raised)
     out = [f'" {f.title}, for airline. {made()}', f"let {name} = {{}}"]
     for mode, role in BAR.items():

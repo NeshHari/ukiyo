@@ -68,14 +68,15 @@ def seen(h, eyes="normal"):
 
 
 STEPS = [0, 95, 135, 175, 215, 255]
-FIXED = ["#%02x%02x%02x" % c for c in [*itertools.product(STEPS, repeat=3), *((8 + 10 * i,) * 3 for i in range(24))]]
+FIXED = {h: seen(h) for h in ("#%02x%02x%02x" % c for c in [*itertools.product(STEPS, repeat=3), *((8 + 10 * i,) * 3 for i in range(24))])}
+READS = 4.3
 
 
 def fixed(h, ground):
     """The one of the 256 terminal colours that looks most like h and can be read on the ground."""
     light, a, b = seen(h)
     far = lambda c: (c[0] - light) ** 2 / 2 + (c[1] - a) ** 2 + (c[2] - b) ** 2
-    return min((c for c in FIXED if contrast(c, ground) >= 4.3), key=lambda c: far(seen(c)))
+    return min((c for c in FIXED if contrast(c, ground) >= READS), key=lambda c: far(FIXED[c]))
 
 
 def pairs(source, f, eyes):
@@ -108,7 +109,7 @@ class Flavour:
             setattr(self, n, h)
         self.code = SimpleNamespace(**{n: getattr(self, h) for n, h in source["code"].items()})
         self.all = set(known.values()) | set(self.roles.values())
-        self.fixed = {h: fixed(h, self.terminal) for h in {*vars(self.code).values(), self.error, self.success}}
+        self.fixed = {h: fixed(h, self.terminal) for h in self.all if contrast(h, self.terminal) >= READS}
 
 
 def words(colour, key, flavour):
