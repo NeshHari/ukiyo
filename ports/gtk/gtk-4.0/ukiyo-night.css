@@ -1,0 +1,40 @@
+/* Ukiyo Night. Made by ./build from palette.toml */
+:root {
+  --accent-bg-color: #ecd386;
+  --accent-fg-color: #07131c;
+  --accent-color: #ecd386;
+  --window-bg-color: #07131c;
+  --window-fg-color: #ebe3d2;
+  --headerbar-bg-color: #07131c;
+  --headerbar-fg-color: #ebe3d2;
+  --headerbar-backdrop-color: #07131c;
+  --sidebar-bg-color: #07131c;
+  --sidebar-fg-color: #ebe3d2;
+  --sidebar-backdrop-color: #07131c;
+  --secondary-sidebar-bg-color: #07131c;
+  --secondary-sidebar-fg-color: #ebe3d2;
+  --secondary-sidebar-backdrop-color: #07131c;
+  --view-bg-color: #122634;
+  --view-fg-color: #ebe3d2;
+  --card-bg-color: #122634;
+  --card-fg-color: #ebe3d2;
+  --dialog-bg-color: #122634;
+  --dialog-fg-color: #ebe3d2;
+  --popover-bg-color: #122634;
+  --popover-fg-color: #ebe3d2;
+  --destructive-bg-color: #f08069;
+  --destructive-fg-color: #07131c;
+  --destructive-color: #f08069;
+  --error-bg-color: #f08069;
+  --error-fg-color: #07131c;
+  --error-color: #f08069;
+  --warning-bg-color: #ecd386;
+  --warning-fg-color: #07131c;
+  --warning-color: #ecd386;
+  --success-bg-color: #97cd8c;
+  --success-fg-color: #07131c;
+  --success-color: #97cd8c;
+}
+.dim-label, .dimmed {
+  opacity: 0.55;
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ukiyo, a colour scheme for code and terminals</title>
+<meta name="description" content="A colour scheme for code and terminals, with a night and a day.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ukiyo, a colour scheme for code and terminals">
+<meta property="og:description" content="The great wave by night, the paper it was printed on by day.">
+<meta property="og:url" content="https://neshhari.github.io/ukiyo/">
+<meta property="og:image" content="https://neshhari.github.io/ukiyo/assets/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ukiyo: a wave, half by night and half by day">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="site/fonts/pop.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="palette/ukiyo.css">
+<link rel="stylesheet" href="site/site.css">
+<noscript><style>.bar, .code, .disc, .note, .find, .dock, main { display: none !important } .sheet { min-height: 0 }</style></noscript>
+</head>
+<body>
+<div class="hero" id="hero">
+  <div class="sheet base">
+    <header class="head">
+      <h1>Ukiyo</h1>
+      <p>A colour scheme for code and terminals</p>
+      <nav aria-label="Page">
+        <a href="#programs">Programs</a>
+        <a href="#colours">Colours</a>
+        <a class="repo" href="https://github.com/NeshHari/ukiyo">GitHub</a>
+        <button class="find" data-do="find" aria-label="Search" aria-haspopup="dialog" aria-keyshortcuts="/ Control+K Meta+K"><svg class="lens" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.4" cy="8.4" r="6.4"/><path d="M13.4 13.4 18 18"/></svg>Search <kbd aria-hidden="true">/</kbd></button>
+      </nav>
+    </header>
+    <div class="bar">
+      <button class="pick" aria-expanded="false" aria-controls="langs" aria-label="Language"><span></span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg></button>
+      <div class="set light" role="group" aria-label="Flavour"><button data-light="night">Night</button><button data-light="both">Both</button><button data-light="day">Day</button></div>
+    </div>
+    <div class="code" role="group" tabindex="0" aria-label="Example code. The arrow keys go from word to word, Enter copies the colour."></div>
+    <div class="disc" role="slider" tabindex="0" aria-label="Horizon between day and night" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+    <div class="note"></div>
+  </div>
+  <div class="langs" id="langs" role="group" aria-label="Languages"></div>
+</div>
+<noscript><p class="plain">This page needs JavaScript. The files are on GitHub: <a href="https://github.com/NeshHari/ukiyo/tree/main/ports">programs</a> and <a href="https://github.com/NeshHari/ukiyo/blob/main/palette/README.md">colours</a>.</p></noscript>
+<nav class="dock" aria-label="Page, while scrolling">
+  <a href="#hero"><b>Ukiyo</b></a>
+  <a href="#programs">Programs</a>
+  <a href="#colours">Colours</a>
+  <a class="repo" href="https://github.com/NeshHari/ukiyo">GitHub</a>
+  <button class="turn"><i></i><b class="off">Turn the page to </b><span></span></button>
+  <button class="find" aria-label="Search" aria-haspopup="dialog" aria-keyshortcuts="/ Control+K Meta+K"><svg class="lens" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.4" cy="8.4" r="6.4"/><path d="M13.4 13.4 18 18"/></svg>Search <kbd aria-hidden="true">/</kbd></button>
+</nav>
+<p class="off" aria-live="polite" id="live"></p>
+<div class="strip" id="strip" hidden></div>
+<aside class="star" id="star" aria-label="Star Ukiyo" hidden><span>If you like Ukiyo, <a href="https://github.com/NeshHari/ukiyo">star it on GitHub</a></span><button aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></aside>
+<div class="rest">
+<main>
+  <p class="creed"><span>The great wave by night,</span> <span>the paper it was printed on by day.</span></p>
+  <section id="programs">
+    <h2>Programs</h2>
+    <p class="lead">Choose a program to see its files and where they go.</p>
+    <div class="ports">
+      <div class="kinds" role="group" aria-label="Kind of program"></div>
+      <div class="list"><div class="index" role="group" aria-label="Programs. The arrow keys go up and down."></div><p class="add"></p></div>
+      <div class="pane" tabindex="-1" role="region" aria-label="Instructions"></div>
+    </div>
+  </section>
+  <section id="colours">
+    <h2>Colours</h2>
+    <p class="lead">Day is above the line, Night below it. Click a colour to copy it.</p>
+    <div class="band"></div>
+    <div class="one"></div>
+    <h3 class="sub">Greys, from text to background</h3>
+    <div class="steps"></div>
+  </section>
+</main>
+<footer>
+  <div class="words">
+    <p>Ukiyo means "floating world"</p>
+    <span><a href="https://github.com/NeshHari/ukiyo">GitHub</a><a href="https://github.com/NeshHari/ukiyo/blob/main/LICENSE">MIT licence</a><a href="palette/ukiyo.css" download>CSS</a><a href="palette/palette.json" download>JSON</a></span>
+  </div>
+<!-- wave: made by ./build -->
+
+<svg class="wave" viewBox="0 0 1600 540" aria-hidden="true">
+<circle cx="906" cy="308" r="99" fill="var(--ukiyo-role-accent)"/>
+<path d="M838.1 88.9A7.5 7.5 0 1 0 828.3 99.5A10.1 10.1 0 1 0 817.3 114.1A13.6 13.6 0 1 0 806.1 134.8A15.2 15.2 0 1 0 797.2 162.6A18.4 18.4 0 1 0 794.0 195.9A25 25 0 1 0 815.1 198.4A18.7 18.7 0 1 0 837.0 169.9A17.3 17.3 0 1 0 860.4 149.1A16.7 16.7 0 1 0 885.1 134.4A12.9 12.9 0 1 0 908.4 126.0A11.2 11.2 0 1 0 928.5 122.5A10.1 10.1 0 1 0 945.9 122.1A7.6 7.6 0 1 0 960.5 123.7L960.5 123.7L955.0 122.9L949.6 122.3L944.1 122.0L938.6 122.0L933.1 122.1L927.5 122.6L922.0 123.3L916.6 124.2L911.1 125.4L905.6 126.8L900.2 128.4L894.8 130.3L889.5 132.5L884.2 134.9L879.0 137.5L873.8 140.3L868.7 143.4L863.7 146.7L858.8 150.3L853.9 154.1L849.2 158.1L844.5 162.4L839.9 166.8L835.5 171.5L831.2 176.5L827.0 181.6L822.9 187.0L818.9 192.6L815.1 198.4L811.5 204.5L808.0 210.7L804.7 217.2L801.5 223.9L798.5 230.8L796.8 225.5L795.3 215.9L794.4 206.6L794.0 197.4L794.1 188.4L794.6 179.6L795.6 171.0L797.2 162.6L799.1 154.4L801.6 146.4L804.5 138.6L807.8 131.0L811.6 123.6L815.8 116.5L820.5 109.5L825.6 102.8L831.1 96.3L837.0 90.0Z" fill="var(--rim)" stroke="var(--rim)" stroke-width="9"/>
+<clipPath id="curl"><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z"/></clipPath><g clip-path="url(#curl)"><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="var(--w6)"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--key)" stroke-width="335"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--w5)" stroke-width="330"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--key)" stroke-width="237"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--w4)" stroke-width="232"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--key)" stroke-width="151"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--w3)" stroke-width="146"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--key)" stroke-width="87"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--w2)" stroke-width="82"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--key)" stroke-width="45"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--foam)" stroke-width="40"/><path d="M-600 424C-420 384 -220 436 -80 424C100 380 330 410 500 446C680 484 870 500 990 412C1094 336 1096 192 1000 138C930 98 838 134 798 232C770 96 890 14 1090 10C1300 6 1400 120 1530 180C1660 240 1900 262 2200 262V900H-600Z" fill="none" stroke="var(--rim)" stroke-width="9"/>
+<clipPath id="back"><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z"/></clipPath><g clip-path="url(#back)"><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="var(--w6)"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--key)" stroke-width="185"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--w5)" stroke-width="180"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--key)" stroke-width="97"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--w4)" stroke-width="92"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--key)" stroke-width="39"/><path d="M1010 900C1016 640 1090 420 1190 330C1300 236 1420 300 2200 520V900Z" fill="none" stroke="var(--w3)" stroke-width="34"/></g></g>
+<path d="M838.1 88.9A7.5 7.5 0 1 0 828.3 99.5A10.1 10.1 0 1 0 817.3 114.1A13.6 13.6 0 1 0 806.1 134.8A15.2 15.2 0 1 0 797.2 162.6A18.4 18.4 0 1 0 794.0 195.9A25 25 0 1 0 815.1 198.4A18.7 18.7 0 1 0 837.0 169.9A17.3 17.3 0 1 0 860.4 149.1A16.7 16.7 0 1 0 885.1 134.4A12.9 12.9 0 1 0 908.4 126.0A11.2 11.2 0 1 0 928.5 122.5A10.1 10.1 0 1 0 945.9 122.1A7.6 7.6 0 1 0 960.5 123.7L960.5 123.7L955.0 122.9L949.6 122.3L944.1 122.0L938.6 122.0L933.1 122.1L927.5 122.6L922.0 123.3L916.6 124.2L911.1 125.4L905.6 126.8L900.2 128.4L894.8 130.3L889.5 132.5L884.2 134.9L879.0 137.5L873.8 140.3L868.7 143.4L863.7 146.7L858.8 150.3L853.9 154.1L849.2 158.1L844.5 162.4L839.9 166.8L835.5 171.5L831.2 176.5L827.0 181.6L822.9 187.0L818.9 192.6L815.1 198.4L811.5 204.5L808.0 210.7L804.7 217.2L801.5 223.9L798.5 230.8L796.8 225.5L795.3 215.9L794.4 206.6L794.0 197.4L794.1 188.4L794.6 179.6L795.6 171.0L797.2 162.6L799.1 154.4L801.6 146.4L804.5 138.6L807.8 131.0L811.6 123.6L815.8 116.5L820.5 109.5L825.6 102.8L831.1 96.3L837.0 90.0Z" fill="var(--foam)" stroke="var(--foam)" stroke-width="1.5"/>
+<g fill="var(--foam)" stroke="var(--rim)" stroke-width="3"><circle cx="742" cy="190" r="7"/><circle cx="716" cy="232" r="4.5"/><circle cx="752" cy="132" r="5"/><circle cx="778" cy="284" r="5"/><circle cx="704" cy="158" r="3"/><circle cx="764" cy="262" r="3"/><circle cx="812" cy="74" r="4"/><circle cx="690" cy="204" r="3"/><circle cx="790" cy="46" r="3"/></g>
+<g class="swell"><clipPath id="swell"><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z"/></clipPath><g clip-path="url(#swell)"><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="var(--w6)"/><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="none" stroke="var(--key)" stroke-width="77"/><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="none" stroke="var(--w5)" stroke-width="72"/><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="none" stroke="var(--key)" stroke-width="35"/><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="none" stroke="var(--w4)" stroke-width="30"/><path d="M-600 470C-420 500 -260 510 -120 482C120 436 340 462 560 494C820 524 1080 520 1240 448C1370 392 1560 372 1760 400C1900 420 2000 420 2200 400V900H-600Z" fill="none" stroke="var(--rim)" stroke-width="9"/></g></g>
+</svg>
+
+<!-- /wave -->
+</footer>
+</div>
+<dialog id="find" aria-label="Search">
+  <div class="ask">
+    <svg class="lens" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.4" cy="8.4" r="6.4"/><path d="M13.4 13.4 18 18"/></svg>
+    <input type="search" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" aria-label="Search" placeholder="Search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="100">
+    <button>Close</button>
+  </div>
+  <p class="off" aria-live="polite" id="live2"></p>
+  <div class="hits"><p class="said"></p><div id="hits" role="listbox" aria-label="Results"></div></div>
+</dialog>
+<script src="site/data.js"></script>
+<script src="site/search.js"></script>
+<script src="site/site.js"></script>
+</body>
+</html>

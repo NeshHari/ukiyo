@@ -1,0 +1,21 @@
+" Ukiyo Day, for lightline. Made by ./build from palette.toml
+let s:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'inactive': {}, 'tabline': {}}
+let s:p.normal.left = [['#f3ecdf', '#b3321f', 255, 130], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.normal.right = [['#f3ecdf', '#b3321f', 255, 130], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.insert.left = [['#f3ecdf', '#2e7343', 255, 240], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.insert.right = [['#f3ecdf', '#2e7343', 255, 240], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.visual.left = [['#f3ecdf', '#83305e', 255, 95], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.visual.right = [['#f3ecdf', '#83305e', 255, 95], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.replace.left = [['#f3ecdf', '#b3321f', 255, 130], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.replace.right = [['#f3ecdf', '#b3321f', 255, 130], ['#2b2830', '#cdc5b7', 236, 251]]
+let s:p.normal.middle = [['#423e48', '#ebe3d4', 238, 254]]
+let s:p.normal.error = [['#f3ecdf', '#b3321f', 255, 130]]
+let s:p.normal.warning = [['#f3ecdf', '#6c5400', 255, 58]]
+let s:p.inactive.left = [['#726c76', '#ebe3d4', 242, 254]]
+let s:p.inactive.middle = [['#726c76', '#ebe3d4', 242, 254]]
+let s:p.inactive.right = [['#726c76', '#ebe3d4', 242, 254]]
+let s:p.tabline.left = [['#423e48', '#ddd5c6', 238, 252]]
+let s:p.tabline.tabsel = [['#f3ecdf', '#b3321f', 255, 130]]
+let s:p.tabline.middle = [['#726c76', '#ebe3d4', 242, 254]]
+let s:p.tabline.right = copy(s:p.normal.right)
+let g:lightline#colorscheme#ukiyo_day#palette = lightline#colorscheme#fill(s:p)

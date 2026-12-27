@@ -1,0 +1,137 @@
+// Ukiyo Night. Made by ./build from palette.toml
+themes {
+    ukiyo-night {
+        text_unselected {
+            base "#ebe3d2"
+            background "#0b1c27"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        text_selected {
+            base "#ebe3d2"
+            background "#1b3547"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        ribbon_unselected {
+            base "#ebe3d2"
+            background "#1b3547"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        ribbon_hover {
+            base "#ebe3d2"
+            background "#2a475b"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        ribbon_selected {
+            base "#07131c"
+            background "#ecd386"
+            emphasis_0 "#07131c"
+            emphasis_1 "#07131c"
+            emphasis_2 "#07131c"
+            emphasis_3 "#07131c"
+        }
+        table_title {
+            base "#ecd386"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        table_cell_unselected {
+            base "#ebe3d2"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        table_cell_selected {
+            base "#ebe3d2"
+            background "#1b3547"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        list_unselected {
+            base "#ebe3d2"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        list_selected {
+            base "#ebe3d2"
+            background "#1b3547"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        frame_unselected {
+            base "#2a475b"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        frame_selected {
+            base "#ecd386"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        frame_highlight {
+            base "#f18a75"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        exit_code_success {
+            base "#97cd8c"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        exit_code_error {
+            base "#f08069"
+            background "#07131c"
+            emphasis_0 "#eea25e"
+            emphasis_1 "#8dd2c0"
+            emphasis_2 "#97cd8c"
+            emphasis_3 "#ffa2c3"
+        }
+        multiplayer_user_colors {
+            player_1 "#ecd386"
+            player_2 "#70afe9"
+            player_3 "#97cd8c"
+            player_4 "#ffa2c3"
+            player_5 "#97e2f8"
+            player_6 "#eea25e"
+            player_7 "#c5b8ff"
+            player_8 "#8dd2c0"
+            player_9 "#f08069"
+            player_10 "#85c5e5"
+        }
+    }
+}

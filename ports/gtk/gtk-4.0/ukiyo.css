@@ -1,0 +1,81 @@
+/* Ukiyo, which follows the system's light or dark style. Made by ./build from palette.toml */
+:root {
+  --accent-bg-color: #b3321f;
+  --accent-fg-color: #f3ecdf;
+  --accent-color: #b3321f;
+  --window-bg-color: #f3ecdf;
+  --window-fg-color: #2b2830;
+  --headerbar-bg-color: #f3ecdf;
+  --headerbar-fg-color: #2b2830;
+  --headerbar-backdrop-color: #f3ecdf;
+  --sidebar-bg-color: #f3ecdf;
+  --sidebar-fg-color: #2b2830;
+  --sidebar-backdrop-color: #f3ecdf;
+  --secondary-sidebar-bg-color: #f3ecdf;
+  --secondary-sidebar-fg-color: #2b2830;
+  --secondary-sidebar-backdrop-color: #f3ecdf;
+  --view-bg-color: #faf6ee;
+  --view-fg-color: #2b2830;
+  --card-bg-color: #faf6ee;
+  --card-fg-color: #2b2830;
+  --dialog-bg-color: #faf6ee;
+  --dialog-fg-color: #2b2830;
+  --popover-bg-color: #faf6ee;
+  --popover-fg-color: #2b2830;
+  --destructive-bg-color: #b3321f;
+  --destructive-fg-color: #f3ecdf;
+  --destructive-color: #b3321f;
+  --error-bg-color: #b3321f;
+  --error-fg-color: #f3ecdf;
+  --error-color: #b3321f;
+  --warning-bg-color: #6c5400;
+  --warning-fg-color: #f3ecdf;
+  --warning-color: #6c5400;
+  --success-bg-color: #2e7343;
+  --success-fg-color: #f3ecdf;
+  --success-color: #2e7343;
+}
+.dim-label, .dimmed {
+  opacity: 0.67;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent-bg-color: #ecd386;
+    --accent-fg-color: #07131c;
+    --accent-color: #ecd386;
+    --window-bg-color: #07131c;
+    --window-fg-color: #ebe3d2;
+    --headerbar-bg-color: #07131c;
+    --headerbar-fg-color: #ebe3d2;
+    --headerbar-backdrop-color: #07131c;
+    --sidebar-bg-color: #07131c;
+    --sidebar-fg-color: #ebe3d2;
+    --sidebar-backdrop-color: #07131c;
+    --secondary-sidebar-bg-color: #07131c;
+    --secondary-sidebar-fg-color: #ebe3d2;
+    --secondary-sidebar-backdrop-color: #07131c;
+    --view-bg-color: #122634;
+    --view-fg-color: #ebe3d2;
+    --card-bg-color: #122634;
+    --card-fg-color: #ebe3d2;
+    --dialog-bg-color: #122634;
+    --dialog-fg-color: #ebe3d2;
+    --popover-bg-color: #122634;
+    --popover-fg-color: #ebe3d2;
+    --destructive-bg-color: #f08069;
+    --destructive-fg-color: #07131c;
+    --destructive-color: #f08069;
+    --error-bg-color: #f08069;
+    --error-fg-color: #07131c;
+    --error-color: #f08069;
+    --warning-bg-color: #ecd386;
+    --warning-fg-color: #07131c;
+    --warning-color: #ecd386;
+    --success-bg-color: #97cd8c;
+    --success-fg-color: #07131c;
+    --success-color: #97cd8c;
+  }
+  .dim-label, .dimmed {
+    opacity: 0.55;
+  }
+}

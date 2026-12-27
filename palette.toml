@@ -1,0 +1,368 @@
+# Every colour of Ukiyo. ./build makes the exports, pictures and ports from this file.
+# `slot` is the Catppuccin name for the same role.
+
+name = "Ukiyo"
+
+[flavours.night]
+title = "Ukiyo Night"
+light = false
+about = "dark blue ink, white paper, old gold"
+
+[flavours.day]
+title = "Ukiyo Day"
+light = true
+about = "ink on white paper, vermilion"
+
+# Hues
+
+[colours.hada]
+slot = "rosewater"
+night = "#ecd3c2"
+day = "#b1705c"
+japanese = "hada"
+kanji = "肌"
+about = "skin; the cursor"
+
+[colours.sango]
+slot = "flamingo"
+night = "#e4b9ab"
+day = "#ad6457"
+japanese = "sango"
+kanji = "珊瑚"
+about = "coral"
+
+[colours.sakura]
+slot = "pink"
+night = "#ffa2c3"
+day = "#95366b"
+japanese = "sakura"
+kanji = "桜"
+about = "cherry blossom"
+
+[colours.fuji]
+slot = "mauve"
+night = "#c5b8ff"
+day = "#6456b1"
+japanese = "fuji"
+kanji = "藤"
+about = "wisteria"
+
+[colours.shu]
+slot = "red"
+night = "#f08069"
+day = "#b3321f"
+japanese = "shu"
+kanji = "朱"
+about = "vermilion"
+
+[colours.akane]
+slot = "maroon"
+night = "#e3a08f"
+day = "#8d414c"
+japanese = "akane"
+kanji = "茜"
+about = "madder root"
+
+[colours.kaki]
+slot = "peach"
+night = "#eea25e"
+day = "#a54e2f"
+japanese = "kaki"
+kanji = "柿"
+about = "persimmon"
+
+[colours.kincha]
+slot = "yellow"
+night = "#ecd386"
+day = "#6c5400"
+japanese = "kincha"
+kanji = "金茶"
+about = "old gold"
+
+[colours.matcha]
+slot = "green"
+night = "#97cd8c"
+day = "#2e7343"
+japanese = "matcha"
+kanji = "抹茶"
+about = "powdered green tea"
+
+[colours.seiji]
+slot = "teal"
+night = "#8dd2c0"
+day = "#195b54"
+japanese = "seiji"
+kanji = "青磁"
+about = "celadon"
+
+[colours.mizu]
+slot = "sky"
+night = "#97e2f8"
+day = "#0c6b8c"
+japanese = "mizu"
+kanji = "水"
+about = "water"
+
+[colours.hanada]
+slot = "sapphire"
+night = "#85c5e5"
+day = "#275577"
+japanese = "hanada"
+kanji = "縹"
+about = "indigo blue"
+
+[colours.gunjo]
+slot = "blue"
+night = "#70afe9"
+day = "#28418b"
+japanese = "gunjō"
+kanji = "群青"
+about = "ultramarine"
+
+[colours.kikyo]
+slot = "lavender"
+night = "#c3caee"
+day = "#534f86"
+japanese = "kikyō"
+kanji = "桔梗"
+about = "bellflower"
+
+# Greys, from text to background
+
+[colours.ink1]
+slot = "text"
+night = "#ebe3d2"
+day = "#2b2830"
+japanese = { night = "washi", day = "sumi" }
+kanji = { night = "和紙", day = "墨" }
+about = { night = "handmade paper; text", day = "ink; text" }
+
+[colours.ink2]
+slot = "subtext1"
+night = "#d5cdbc"
+day = "#423e48"
+about = "text, one step back"
+
+[colours.ink3]
+slot = "subtext0"
+night = "#b9b1a2"
+day = "#58535e"
+about = "text, two steps back"
+
+[colours.mist1]
+slot = "overlay2"
+night = "#96a7b4"
+day = "#726c76"
+about = "grey, the strongest"
+
+[colours.mist2]
+slot = "overlay1"
+night = "#738b9d"
+day = "#8a848d"
+about = "grey"
+
+[colours.mist3]
+slot = "overlay0"
+night = "#556e80"
+day = "#a19ba1"
+about = "grey, the faintest"
+
+[colours.layer1]
+slot = "surface2"
+night = "#3e5b70"
+day = "#bbb3a8"
+about = "a raised part, highest"
+
+[colours.layer2]
+slot = "surface1"
+night = "#2a475b"
+day = "#cdc5b7"
+about = "borders and lines"
+
+[colours.layer3]
+slot = "surface0"
+night = "#1b3547"
+day = "#ddd5c6"
+about = "the row under the pointer"
+
+[colours.ground1]
+slot = "base"
+night = "#122634"
+day = "#f3ecdf"
+japanese = { day = "washi" }
+kanji = { day = "和紙" }
+about = { night = "panels on the background", day = "handmade paper; the background of windows" }
+
+[colours.ground2]
+slot = "mantle"
+night = "#0b1c27"
+day = "#ebe3d4"
+about = "between ground1 and ground3"
+
+[colours.ground3]
+slot = "crust"
+night = "#07131c"
+day = "#e2d9c8"
+japanese = { night = "sumi" }
+kanji = { night = "墨" }
+about = { night = "dark blue ink; the background", day = "the darkest paper" }
+
+# Roles: a slot, a mix, or a colour of its own
+
+[roles.night]
+ground = "ground3"      # window backgrounds
+terminal = "ground3"    # terminals and editors
+raised = "ground2"      # bars, side panels
+surface = "ground1"     # cards, menus, popovers
+hover = "layer3"        # the row under the pointer or the cursor
+line = "layer2"         # borders and rules
+text = "ink1"
+soft = "ink3"           # secondary text
+comment = "mist2"       # comments and descriptions
+faint = "mist3"         # line numbers and hints
+accent = "kincha"       # the current item
+second = "second_text"  # beside the accent
+on_accent = "ground3"   # text on the accent, and on error, warning and success
+focus = "kincha"        # the focused window's border
+unfocus = "layer3"
+tab = "kincha"
+tab_rest = "layer2"
+urgent = "kaki"
+error = "shu"
+warning = "kincha"
+success = "matcha"
+shadow = "#000000"
+
+[roles.day]
+ground = "ground1"
+terminal = "#faf6ee"
+raised = "ground2"
+surface = "#faf6ee"
+hover = "layer3"
+line = "layer2"
+text = "ink1"
+soft = "ink2"
+comment = "mist1"
+faint = "mist2"
+accent = "shu"
+second = "second_text"
+on_accent = "ground1"
+focus = "shu"
+unfocus = "layer3"
+tab = "kincha"
+tab_rest = "layer2"
+urgent = "kaki"
+error = "shu"
+warning = "kincha"
+success = "matcha"
+shadow = "ink1"
+
+# Opacity of window shadows
+[shadow]
+night = 0.9
+day = 0.28
+
+# Mixes: `share` of `with` in `of`, in sRGB
+
+[mixes.night]
+second_text = { of = "shu", with = "#ffffff", share = 0.08, about = "shu, lighter" }
+selected = { of = "ground3", with = "kincha", share = 0.28, about = "selected text" }
+removed = { of = "ground3", with = "shu", share = 0.16, about = "a removed line in a diff" }
+removed_word = { of = "ground3", with = "shu", share = 0.32, about = "the words that were removed" }
+added = { of = "ground3", with = "matcha", share = 0.14, about = "an added line in a diff" }
+added_word = { of = "ground3", with = "matcha", share = 0.28, about = "the words that were added" }
+changed = { of = "ground3", with = "gunjo", share = 0.16, about = "a changed line in a diff" }
+
+[mixes.day]
+second_text = { of = "sakura", with = "#000000", share = 0.12, about = "sakura, darker" }
+selected = { of = "#faf6ee", with = "shu", share = 0.28, about = "selected text" }
+removed = { of = "#faf6ee", with = "shu", share = 0.16, about = "a removed line in a diff" }
+removed_word = { of = "#faf6ee", with = "shu", share = 0.32, about = "the words that were removed" }
+added = { of = "#faf6ee", with = "matcha", share = 0.14, about = "an added line in a diff" }
+added_word = { of = "#faf6ee", with = "matcha", share = 0.28, about = "the words that were added" }
+changed = { of = "#faf6ee", with = "gunjo", share = 0.16, about = "a changed line in a diff" }
+
+# Code
+
+[code]
+text = "ink1"           # variables and everything else
+parameter = "ink2"      # in italics
+operator = "ink3"
+punctuation = "ink3"
+comment = "comment"     # in italics
+keyword = "sakura"
+function = "gunjo"      # bold where it is defined
+type = "kincha"         # bold where it is defined
+string = "matcha"
+constant = "kaki"       # numbers, booleans, constants
+property = "mizu"       # fields, keys, attributes
+builtin = "fuji"        # self, macros, decorators, the preprocessor
+escape = "seiji"        # escapes, regular expressions, links in a text
+module = "kikyo"        # namespaces and imports
+heading1 = "kincha"
+heading2 = "kaki"
+heading3 = "matcha"
+heading4 = "mizu"
+heading5 = "gunjo"
+heading6 = "fuji"
+
+# Least distance between the parts of code, in Oklab: with normal vision, and with red or green blindness
+[apart]
+of = ["keyword", "function", "type", "string", "constant", "property", "builtin"]
+beside = ["text", "comment", "operator"]
+normal = 0.08
+blind = 0.03
+
+# Range of lightness and highest chroma of those parts, in Oklab. Reds are for errors.
+[calm]
+not_in_code = ["shu", "akane"]
+night = { lightness = [0.73, 0.89], chroma = 0.125 }
+day = { lightness = [0.39, 0.53], chroma = 0.145 }
+
+# Least contrast, as in WCAG 2
+
+[[contrast]]
+on = ["ground", "terminal", "surface"]
+least = 7
+of = ["text"]
+
+[[contrast]]
+on = ["ground", "terminal", "surface"]
+least = 4.5
+of = ["soft"]
+
+[[contrast]]
+on = ["terminal"]
+least = 4.5
+of = ["comment", "sakura", "fuji", "shu", "akane", "kaki", "kincha", "matcha", "seiji", "mizu", "hanada", "gunjo", "kikyo"]
+
+[[contrast]]
+only = "night"
+on = ["terminal"]
+least = 7
+of = ["sakura", "fuji", "shu", "akane", "kaki", "kincha", "matcha", "seiji", "mizu", "hanada", "gunjo", "kikyo"]
+
+[[contrast]]
+on = ["ground"]
+least = 4.5
+of = ["sakura", "fuji", "shu", "akane", "kaki", "kincha", "matcha", "seiji", "mizu", "hanada", "gunjo", "kikyo"]
+
+[[contrast]]
+on = ["terminal", "surface", "hover"]
+least = 4.5
+of = ["second"]
+
+[[contrast]]
+on = ["accent", "error", "warning", "success"]
+least = 4.5
+of = ["on_accent"]
+
+[[contrast]]
+on = ["ground", "terminal"]
+least = 2.5
+of = ["faint"]
+
+[[contrast]]
+on = ["terminal"]
+least = 3
+of = ["hada", "sango"]

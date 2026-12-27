@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Ukiyo Night. Made by ./build from palette.toml -->
+<plist version="1.0">
+<dict>
+	<key>name</key><string>ukiyo-night</string>
+	<key>settings</key>
+	<array>
+		<dict><key>settings</key><dict><key>background</key><string>#07131c</string><key>foreground</key><string>#ebe3d2</string><key>caret</key><string>#ecd3c2</string><key>lineHighlight</key><string>#1b3547</string><key>selection</key><string>#47493a</string><key>gutter</key><string>#07131c</string><key>gutterForeground</key><string>#556e80</string></dict></dict>
+		<dict><key>name</key><string>Comment</string><key>scope</key><string>comment, punctuation.definition.comment</string><key>settings</key><dict><key>foreground</key><string>#738b9d</string><key>fontStyle</key><string>italic</string></dict></dict>
+		<dict><key>name</key><string>String</string><key>scope</key><string>string, markup.raw</string><key>settings</key><dict><key>foreground</key><string>#97cd8c</string></dict></dict>
+		<dict><key>name</key><string>Constant</string><key>scope</key><string>constant, support.constant, variable.other.constant, entity.name.constant</string><key>settings</key><dict><key>foreground</key><string>#eea25e</string></dict></dict>
+		<dict><key>name</key><string>Escape</string><key>scope</key><string>constant.character.escape, constant.other.placeholder, string.regexp</string><key>settings</key><dict><key>foreground</key><string>#8dd2c0</string></dict></dict>
+		<dict><key>name</key><string>Keyword</string><key>scope</key><string>keyword, storage, storage.type, storage.modifier, keyword.operator.word, keyword.operator.logical.python</string><key>settings</key><dict><key>foreground</key><string>#ffa2c3</string></dict></dict>
+		<dict><key>name</key><string>Operator</string><key>scope</key><string>keyword.operator</string><key>settings</key><dict><key>foreground</key><string>#b9b1a2</string></dict></dict>
+		<dict><key>name</key><string>Punctuation</string><key>scope</key><string>punctuation, meta.brace</string><key>settings</key><dict><key>foreground</key><string>#b9b1a2</string></dict></dict>
+		<dict><key>name</key><string>Function</string><key>scope</key><string>support.function, variable.function, meta.function-call entity.name.function</string><key>settings</key><dict><key>foreground</key><string>#70afe9</string></dict></dict>
+		<dict><key>name</key><string>Function, defined</string><key>scope</key><string>entity.name.function</string><key>settings</key><dict><key>foreground</key><string>#70afe9</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Macro</string><key>scope</key><string>support.macro, entity.name.macro, variable.annotation, meta.annotation, meta.preprocessor</string><key>settings</key><dict><key>foreground</key><string>#c5b8ff</string></dict></dict>
+		<dict><key>name</key><string>Builtin</string><key>scope</key><string>variable.language</string><key>settings</key><dict><key>foreground</key><string>#c5b8ff</string><key>fontStyle</key><string>italic</string></dict></dict>
+		<dict><key>name</key><string>Type</string><key>scope</key><string>support.type, support.class, entity.other.inherited-class</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string></dict></dict>
+		<dict><key>name</key><string>Type, primitive</string><key>scope</key><string>storage.type.c, storage.type.c++, storage.type.go, storage.type.rust, storage.type.primitive</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string></dict></dict>
+		<dict><key>name</key><string>Type, defined</string><key>scope</key><string>entity.name.type, entity.name.class, entity.name.struct, entity.name.enum, entity.name.trait, entity.name.interface</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Parameter</string><key>scope</key><string>variable.parameter</string><key>settings</key><dict><key>foreground</key><string>#d5cdbc</string><key>fontStyle</key><string>italic</string></dict></dict>
+		<dict><key>name</key><string>Variable</string><key>scope</key><string>variable, variable.other</string><key>settings</key><dict><key>foreground</key><string>#ebe3d2</string></dict></dict>
+		<dict><key>name</key><string>Property</string><key>scope</key><string>variable.other.member, variable.other.property, entity.other.attribute-name, support.type.property-name, meta.mapping.key string, entity.name.tag.yaml, entity.name.tag.toml</string><key>settings</key><dict><key>foreground</key><string>#97e2f8</string></dict></dict>
+		<dict><key>name</key><string>Module</string><key>scope</key><string>entity.name.namespace, entity.name.module, support.constant.builtin.lua</string><key>settings</key><dict><key>foreground</key><string>#c3caee</string></dict></dict>
+		<dict><key>name</key><string>Tag</string><key>scope</key><string>entity.name.tag</string><key>settings</key><dict><key>foreground</key><string>#ffa2c3</string></dict></dict>
+		<dict><key>name</key><string>Heading</string><key>scope</key><string>markup.heading, entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 1</string><key>scope</key><string>markup.heading.1, markup.heading.1 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 2</string><key>scope</key><string>markup.heading.2, markup.heading.2 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#eea25e</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 3</string><key>scope</key><string>markup.heading.3, markup.heading.3 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#97cd8c</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 4</string><key>scope</key><string>markup.heading.4, markup.heading.4 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#97e2f8</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 5</string><key>scope</key><string>markup.heading.5, markup.heading.5 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#70afe9</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Heading 6</string><key>scope</key><string>markup.heading.6, markup.heading.6 entity.name.section</string><key>settings</key><dict><key>foreground</key><string>#c5b8ff</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Bold</string><key>scope</key><string>markup.bold</string><key>settings</key><dict><key>foreground</key><string>#ebe3d2</string><key>fontStyle</key><string>bold</string></dict></dict>
+		<dict><key>name</key><string>Italic</string><key>scope</key><string>markup.italic</string><key>settings</key><dict><key>foreground</key><string>#ebe3d2</string><key>fontStyle</key><string>italic</string></dict></dict>
+		<dict><key>name</key><string>Link</string><key>scope</key><string>markup.underline.link, string.other.link</string><key>settings</key><dict><key>foreground</key><string>#8dd2c0</string><key>fontStyle</key><string>underline</string></dict></dict>
+		<dict><key>name</key><string>Quote</string><key>scope</key><string>markup.quote</string><key>settings</key><dict><key>foreground</key><string>#b9b1a2</string><key>fontStyle</key><string>italic</string></dict></dict>
+		<dict><key>name</key><string>List</string><key>scope</key><string>markup.list punctuation.definition.list, punctuation.definition.list_item</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string></dict></dict>
+		<dict><key>name</key><string>Inserted</string><key>scope</key><string>markup.inserted</string><key>settings</key><dict><key>foreground</key><string>#97cd8c</string></dict></dict>
+		<dict><key>name</key><string>Deleted</string><key>scope</key><string>markup.deleted</string><key>settings</key><dict><key>foreground</key><string>#f08069</string></dict></dict>
+		<dict><key>name</key><string>Changed</string><key>scope</key><string>markup.changed</string><key>settings</key><dict><key>foreground</key><string>#ecd386</string></dict></dict>
+		<dict><key>name</key><string>Diff header</string><key>scope</key><string>meta.diff.header, meta.diff.range</string><key>settings</key><dict><key>foreground</key><string>#70afe9</string></dict></dict>
+		<dict><key>name</key><string>Invalid</string><key>scope</key><string>invalid</string><key>settings</key><dict><key>foreground</key><string>#f08069</string><key>fontStyle</key><string>underline</string></dict></dict>
+	</array>
+</dict>
+</plist>

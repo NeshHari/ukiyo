@@ -1,0 +1,38 @@
+/* Ukiyo Night, for adw-gtk3. Made by ./build from palette.toml */
+@define-color accent_bg_color #ecd386;
+@define-color accent_fg_color #07131c;
+@define-color accent_color #ecd386;
+@define-color window_bg_color #07131c;
+@define-color window_fg_color #ebe3d2;
+@define-color headerbar_bg_color #07131c;
+@define-color headerbar_fg_color #ebe3d2;
+@define-color headerbar_backdrop_color #07131c;
+@define-color sidebar_bg_color #07131c;
+@define-color sidebar_fg_color #ebe3d2;
+@define-color sidebar_backdrop_color #07131c;
+@define-color secondary_sidebar_bg_color #07131c;
+@define-color secondary_sidebar_fg_color #ebe3d2;
+@define-color secondary_sidebar_backdrop_color #07131c;
+@define-color view_bg_color #122634;
+@define-color view_fg_color #ebe3d2;
+@define-color card_bg_color #122634;
+@define-color card_fg_color #ebe3d2;
+@define-color dialog_bg_color #122634;
+@define-color dialog_fg_color #ebe3d2;
+@define-color popover_bg_color #122634;
+@define-color popover_fg_color #ebe3d2;
+@define-color destructive_bg_color #f08069;
+@define-color destructive_fg_color #07131c;
+@define-color destructive_color #f08069;
+@define-color error_bg_color #f08069;
+@define-color error_fg_color #07131c;
+@define-color error_color #f08069;
+@define-color warning_bg_color #ecd386;
+@define-color warning_fg_color #07131c;
+@define-color warning_color #ecd386;
+@define-color success_bg_color #97cd8c;
+@define-color success_fg_color #07131c;
+@define-color success_color #97cd8c;
+.dim-label {
+  opacity: 0.55;
+}

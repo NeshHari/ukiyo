@@ -1,0 +1,26 @@
+# Ukiyo Night. Made by ./build from palette.toml
+[delta "ukiyo-night"]
+	dark = true
+	syntax-theme = ukiyo-night
+	minus-style = "syntax #2c2428"
+	minus-emph-style = "syntax #523635"
+	minus-non-emph-style = "syntax #2c2428"
+	minus-empty-line-marker-style = "normal #2c2428"
+	plus-style = "syntax #1b2d2c"
+	plus-emph-style = "syntax #2f473b"
+	plus-non-emph-style = "syntax #1b2d2c"
+	plus-empty-line-marker-style = "normal #1b2d2c"
+	line-numbers-minus-style = "#f08069"
+	line-numbers-plus-style = "#97cd8c"
+	line-numbers-zero-style = "#556e80"
+	line-numbers-left-style = "#2a475b"
+	line-numbers-right-style = "#2a475b"
+	file-style = "#ecd386 bold"
+	file-decoration-style = "#2a475b ul"
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = "#f18a75"
+	hunk-header-line-number-style = "#738b9d"
+	hunk-header-decoration-style = "#2a475b box"
+	commit-style = "#ecd386"
+	commit-decoration-style = none
+	blame-palette = "#07131c #0b1c27 #1b3547"

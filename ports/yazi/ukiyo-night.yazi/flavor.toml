@@ -1,0 +1,100 @@
+# Ukiyo Night. Made by ./build from palette.toml
+[mgr]
+cwd = { fg = "#ecd386", bold = true }
+find_keyword = { fg = "#ecd386", bold = true, underline = true }
+find_position = { fg = "#f18a75", bold = true }
+marker_copied = { fg = "#97cd8c", bg = "#97cd8c" }
+marker_cut = { fg = "#f08069", bg = "#f08069" }
+marker_marked = { fg = "#f18a75", bg = "#f18a75" }
+marker_selected = { fg = "#ecd386", bg = "#ecd386" }
+count_copied = { fg = "#07131c", bg = "#97cd8c" }
+count_cut = { fg = "#07131c", bg = "#f08069" }
+count_selected = { fg = "#07131c", bg = "#ecd386" }
+border_style = { fg = "#2a475b" }
+
+[indicator]
+parent = { fg = "#f18a75", bg = "#1b3547", bold = true }
+current = { fg = "#07131c", bg = "#ecd386", bold = true }
+preview = { fg = "#ecd386", underline = true }
+
+[tabs]
+active = { fg = "#07131c", bg = "#ecd386", bold = true }
+inactive = { fg = "#b9b1a2", bg = "#1b3547" }
+
+[mode]
+normal_main = { fg = "#07131c", bg = "#ecd386", bold = true }
+normal_alt = { fg = "#f18a75", bg = "#1b3547" }
+select_main = { fg = "#07131c", bg = "#97cd8c", bold = true }
+select_alt = { fg = "#97cd8c", bg = "#1b3547" }
+unset_main = { fg = "#07131c", bg = "#f08069", bold = true }
+unset_alt = { fg = "#f08069", bg = "#1b3547" }
+
+[status]
+perm_sep = { fg = "#556e80" }
+perm_type = { fg = "#70afe9" }
+perm_read = { fg = "#ecd386" }
+perm_write = { fg = "#f08069" }
+perm_exec = { fg = "#97cd8c" }
+progress_label = { fg = "#ebe3d2", bold = true }
+progress_normal = { fg = "#ecd386", bg = "#1b3547" }
+progress_error = { fg = "#f08069", bg = "#1b3547" }
+
+[which]
+border = { fg = "#ecd386" }
+cand = { fg = "#ecd386" }
+rest = { fg = "#738b9d" }
+desc = { fg = "#ebe3d2" }
+separator_style = { fg = "#556e80" }
+
+[confirm]
+border = { fg = "#ecd386" }
+title = { fg = "#ecd386" }
+btn_yes = { fg = "#07131c", bg = "#ecd386", bold = true }
+btn_no = { fg = "#b9b1a2" }
+
+[spot]
+border = { fg = "#ecd386" }
+title = { fg = "#ecd386" }
+tbl_col = { fg = "#f18a75" }
+tbl_cell = { fg = "#07131c", bg = "#ecd386", bold = true }
+
+[notify]
+title_info = { fg = "#97cd8c" }
+title_warn = { fg = "#ecd386" }
+title_error = { fg = "#f08069" }
+
+[pick]
+border = { fg = "#ecd386" }
+active = { fg = "#ecd386", bold = true }
+inactive = { fg = "#ebe3d2" }
+
+[input]
+border = { fg = "#ecd386" }
+value = { fg = "#ebe3d2" }
+selected = { bg = "#47493a" }
+
+[cmp]
+border = { fg = "#2a475b" }
+active = { bg = "#1b3547", bold = true }
+
+[tasks]
+border = { fg = "#ecd386" }
+hovered = { fg = "#ecd386", bold = true }
+
+[help]
+border = { fg = "#ecd386" }
+chord = { fg = "#f18a75" }
+action = { fg = "#ebe3d2" }
+hovered = { bg = "#1b3547", bold = true }
+
+[filetype]
+rules = [
+	{ mime = "image/*", fg = "#ecd386" },
+	{ mime = "{audio,video}/*", fg = "#c5b8ff" },
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#eea25e" },
+	{ mime = "application/{pdf,doc,rtf}", fg = "#70afe9" },
+	{ url = "*", is = "orphan", fg = "#f08069" },
+	{ url = "*", is = "link", fg = "#8dd2c0" },
+	{ url = "*", is = "exec", fg = "#97cd8c" },
+	{ url = "*/", fg = "#f18a75" },
+]

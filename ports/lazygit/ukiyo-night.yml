@@ -1,0 +1,17 @@
+# Ukiyo Night. Made by ./build from palette.toml
+gui:
+  theme:
+    activeBorderColor: ["#ecd386", "bold"]
+    inactiveBorderColor: ["#556e80"]
+    searchingActiveBorderColor: ["#f18a75", "bold"]
+    optionsTextColor: ["#f18a75"]
+    selectedLineBgColor: ["#1b3547"]
+    inactiveViewSelectedLineBgColor: ["#0b1c27"]
+    cherryPickedCommitFgColor: ["#07131c"]
+    cherryPickedCommitBgColor: ["#97cd8c"]
+    markedBaseCommitFgColor: ["#07131c"]
+    markedBaseCommitBgColor: ["#ecd386"]
+    unstagedChangesColor: ["#f08069"]
+    defaultFgColor: ["#ebe3d2"]
+  authorColors:
+    "*": "#c5b8ff"

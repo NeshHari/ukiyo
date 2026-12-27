@@ -1,0 +1,33 @@
+# name: 'Ukiyo Day'
+# preferred_background: faf6ee
+# Made by ./build from palette.toml
+
+fish_color_normal 2b2830
+fish_color_command 28418b
+fish_color_keyword 6456b1
+fish_color_param 423e48
+fish_color_option 195b54
+fish_color_quote 2e7343
+fish_color_redirection 95366b
+fish_color_end a54e2f
+fish_color_error b3321f
+fish_color_comment 726c76
+fish_color_operator 95366b
+fish_color_escape 95366b
+fish_color_autosuggestion 8a848d
+fish_color_cancel b3321f
+fish_color_cwd b3321f
+fish_color_cwd_root b3321f
+fish_color_user 195b54
+fish_color_host 28418b
+fish_color_host_remote a54e2f
+fish_color_status b3321f
+fish_color_valid_path --underline
+fish_color_selection --background=e6bfb4
+fish_color_search_match --background=e6bfb4
+fish_color_history_current b3321f --bold
+fish_pager_color_progress 726c76
+fish_pager_color_prefix b3321f --bold
+fish_pager_color_completion 2b2830
+fish_pager_color_description 726c76
+fish_pager_color_selected_background --background=ddd5c6

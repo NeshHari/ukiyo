@@ -1,0 +1,48 @@
+-- | Ukiyo Day. Made by ./build from palette.toml
+module UkiyoDay where
+
+-- The palette.
+hada, sango, sakura, fuji, shu, akane, kaki, kincha, matcha, seiji, mizu, hanada, gunjo, kikyo, ink1, ink2, ink3, mist1, mist2, mist3, layer1, layer2, layer3, ground1, ground2, ground3 :: String
+hada = "#b1705c"
+sango = "#ad6457"
+sakura = "#95366b"
+fuji = "#6456b1"
+shu = "#b3321f"
+akane = "#8d414c"
+kaki = "#a54e2f"
+kincha = "#6c5400"
+matcha = "#2e7343"
+seiji = "#195b54"
+mizu = "#0c6b8c"
+hanada = "#275577"
+gunjo = "#28418b"
+kikyo = "#534f86"
+ink1 = "#2b2830"
+ink2 = "#423e48"
+ink3 = "#58535e"
+mist1 = "#726c76"
+mist2 = "#8a848d"
+mist3 = "#a19ba1"
+layer1 = "#bbb3a8"
+layer2 = "#cdc5b7"
+layer3 = "#ddd5c6"
+ground1 = "#f3ecdf"
+ground2 = "#ebe3d4"
+ground3 = "#e2d9c8"
+
+-- What the colours are for.
+ground, raised, surface, text, soft, faint, accent, second, onAccent, focusedBorder, normalBorder, tab, tabRest, urgent :: String
+ground = "#f3ecdf"
+raised = "#ebe3d4"
+surface = "#faf6ee"
+text = "#2b2830"
+soft = "#423e48"
+faint = "#8a848d"
+accent = "#b3321f"
+second = "#83305e"
+onAccent = "#f3ecdf"
+focusedBorder = "#b3321f"
+normalBorder = "#ddd5c6"
+tab = "#6c5400"
+tabRest = "#cdc5b7"
+urgent = "#a54e2f"

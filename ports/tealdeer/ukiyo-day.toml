@@ -1,0 +1,17 @@
+# Ukiyo Day. Made by ./build from palette.toml
+[style.description]
+foreground = { rgb = { r = 43, g = 40, b = 48 } }
+
+[style.command_name]
+foreground = { rgb = { r = 179, g = 50, b = 31 } }
+bold = true
+
+[style.example_text]
+foreground = { rgb = { r = 66, g = 62, b = 72 } }
+
+[style.example_code]
+foreground = { rgb = { r = 40, g = 65, b = 139 } }
+
+[style.example_variable]
+foreground = { rgb = { r = 131, g = 48, b = 94 } }
+italic = true

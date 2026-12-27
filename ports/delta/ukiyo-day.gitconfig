@@ -1,0 +1,26 @@
+# Ukiyo Day. Made by ./build from palette.toml
+[delta "ukiyo-day"]
+	light = true
+	syntax-theme = ukiyo-day
+	minus-style = "syntax #efd7cd"
+	minus-emph-style = "syntax #e3b7ac"
+	minus-non-emph-style = "syntax #efd7cd"
+	minus-empty-line-marker-style = "normal #efd7cd"
+	plus-style = "syntax #dde4d6"
+	plus-emph-style = "syntax #c1d1be"
+	plus-non-emph-style = "syntax #dde4d6"
+	plus-empty-line-marker-style = "normal #dde4d6"
+	line-numbers-minus-style = "#b3321f"
+	line-numbers-plus-style = "#2e7343"
+	line-numbers-zero-style = "#8a848d"
+	line-numbers-left-style = "#cdc5b7"
+	line-numbers-right-style = "#cdc5b7"
+	file-style = "#b3321f bold"
+	file-decoration-style = "#cdc5b7 ul"
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = "#83305e"
+	hunk-header-line-number-style = "#726c76"
+	hunk-header-decoration-style = "#cdc5b7 box"
+	commit-style = "#b3321f"
+	commit-decoration-style = none
+	blame-palette = "#faf6ee #ebe3d4 #ddd5c6"

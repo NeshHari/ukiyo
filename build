@@ -1,0 +1,296 @@
+#!/usr/bin/env python3
+"""Make every generated file from palette.toml. Needs Python 3.11.
+
+    ./build            write the files
+    ./build --check    fail if a file is out of date
+"""
+import colorsys
+import itertools
+import json
+import math
+import re
+import sys
+import tomllib
+from pathlib import Path
+from types import SimpleNamespace
+
+ROOT = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(ROOT / "scripts"))
+MADE = "Made by ./build from palette.toml"
+
+
+def fail(*lines):
+    sys.exit("build: " + "\n  ".join(lines))
+
+
+# Colours
+
+def rgb(h):
+    return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+
+
+def hsl(h):
+    hue, light, strong = colorsys.rgb_to_hls(*(v / 255 for v in rgb(h)))
+    return round(hue * 360) % 360, round(strong * 100), round(light * 100)
+
+
+def mix(a, b, share):
+    """a with a share of b, in sRGB, as terminals mix."""
+    return "#" + "".join(f"{round(x + (y - x) * share):02x}" for x, y in zip(rgb(a), rgb(b)))
+
+
+def luminance(h):
+    r, g, b = (v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in (c / 255 for c in rgb(h)))
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def contrast(a, b):
+    """As WCAG 2 measures it."""
+    x, y = sorted((luminance(a), luminance(b)), reverse=True)
+    return (x + 0.05) / (y + 0.05)
+
+
+# Colour blindness: Machado, Oliveira and Fernandes, 2009, table 1.
+EYES = {"normal": ((1, 0, 0), (0, 1, 0), (0, 0, 1)),
+        "blind to green": ((0.367322, 0.860646, -0.227968), (0.280085, 0.672501, 0.047413), (-0.011820, 0.042940, 0.968881)),
+        "blind to red": ((0.152286, 1.052583, -0.204868), (0.114503, 0.786281, 0.099216), (-0.003882, -0.048116, 1.051998))}
+
+
+def seen(h, eyes="normal"):
+    """The colour in Oklab."""
+    light = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in (c / 255 for c in rgb(h))]
+    times = lambda rows, v: [sum(a * b for a, b in zip(row, v)) for row in rows]
+    r, g, b = (max(0, v) for v in times(EYES[eyes], light))
+    cones = times(((0.4122214708, 0.5363325363, 0.0514459929), (0.2119034982, 0.6806995451, 0.1073969566), (0.0883024619, 0.2817188376, 0.6299787005)), (r, g, b))
+    return times(((0.2104542553, 0.7936177850, -0.0040720468), (1.9779984951, -2.4285922050, 0.4505937099), (0.0259040371, 0.7827717662, -0.8086757660)),
+                 [v ** (1 / 3) for v in cones])
+
+
+def pairs(source, f, eyes):
+    """Distances between the parts of code, the nearest first."""
+    of, beside = source["apart"]["of"], source["apart"]["beside"]
+    return sorted((math.dist(seen(getattr(f.code, a), eyes), seen(getattr(f.code, b), eyes)), a, b)
+                  for a, b in [*itertools.combinations(of, 2), *itertools.product(of, beside)])
+
+
+class Flavour:
+    """Every slot, mix and role is an attribute that holds #rrggbb."""
+
+    def __init__(self, name, source):
+        self.name, self.id = name, f"ukiyo-{name}"
+        info = source["flavours"][name]
+        self.title, self.light, self.about = info["title"], info["light"], info["about"]
+        self.shadow_share = source["shadow"][name]
+        self.slots = {n: c[name] for n, c in source["colours"].items()}
+
+        def of(what):
+            return what if what.startswith("#") else self.slots[what]
+        self.mixes = {n: mix(of(m["of"]), of(m["with"]), m["share"]) for n, m in source["mixes"][name].items()}
+        known = self.slots | self.mixes
+        self.roles = {n: r if r.startswith("#") else known[r] for n, r in source["roles"][name].items()}
+        for n, h in (known | self.roles).items():
+            if not re.fullmatch(r"#[0-9a-f]{6}", h):
+                fail(f"{name}, {n}: {h} is not #rrggbb in lower case")
+            if getattr(self, n, h) != h:
+                fail(f"{name}: {n} is the name of two colours")
+            setattr(self, n, h)
+        self.code = SimpleNamespace(**{n: getattr(self, h) for n, h in source["code"].items()})
+        self.all = set(known.values()) | set(self.roles.values())
+
+
+def words(colour, key, flavour):
+    """A text of a colour, which may differ between night and day."""
+    v = colour.get(key, "")
+    return v.get(flavour, "") if isinstance(v, dict) else v
+
+
+def measure(source, flavours):
+    low = []
+    for f in flavours:
+        for rule in source["contrast"]:
+            if rule.get("only", f.name) != f.name:
+                continue
+            for ground in rule["on"]:
+                for ink in rule["of"]:
+                    got = contrast(getattr(f, ink), getattr(f, ground))
+                    if got < rule["least"]:
+                        low.append(f"{f.name}: {ink} on {ground} is {got:.2f}:1 and needs {rule['least']}:1")
+        for eyes in EYES:
+            least = source["apart"]["normal" if eyes == "normal" else "blind"]
+            low += [f"{f.name}: {a} and {b} are {far:.3f} apart in code to eyes {eyes}, and need {least}" for far, a, b in pairs(source, f, eyes) if far < least]
+        calm = source["calm"][f.name]
+        for part in source["apart"]["of"]:
+            h = getattr(f.code, part)
+            light, a, b = seen(h)
+            if not calm["lightness"][0] <= light <= calm["lightness"][1]:
+                low.append(f"{f.name}: {part} has a lightness of {light:.3f}, outside {calm['lightness']}")
+            if math.hypot(a, b) > calm["chroma"]:
+                low.append(f"{f.name}: {part} has a chroma of {math.hypot(a, b):.3f}, over {calm['chroma']}")
+            if h in [getattr(f, n) for n in source["calm"]["not_in_code"]]:
+                low.append(f"{f.name}: {part} is a red, which is kept for errors")
+    if low:
+        fail("colours that break a rule in palette.toml:", *low)
+
+
+# The exports
+
+def forms(h):
+    r, g, b = rgb(h)
+    hue, strong, light = hsl(h)
+    return {"hex": h, "rgb": {"r": r, "g": g, "b": b}, "hsl": {"h": hue, "s": strong, "l": light}}
+
+
+def to_json(source, flavours):
+    out = {"name": source["name"], "note": MADE, "flavours": {}}
+    for f in flavours:
+        colours = {}
+        for n, c in source["colours"].items():
+            colours[n] = forms(f.slots[n]) | {k: words(c, k, f.name) or None for k in ("japanese", "kanji", "about", "slot")}
+        out["flavours"][f.name] = {
+            "title": f.title, "light": f.light, "colours": colours,
+            "roles": {n: {"hex": h, "from": None if source["roles"][f.name][n].startswith("#") else source["roles"][f.name][n]}
+                      for n, h in f.roles.items()},
+            "mixes": {n: forms(h) | source["mixes"][f.name][n] for n, h in f.mixes.items()},
+            "code": {n: {"hex": getattr(f.code, n), "from": c} for n, c in source["code"].items()}}
+    return json.dumps(out, indent=2, ensure_ascii=False) + "\n"
+
+
+def to_css(source, flavours):
+    out = [f"/* {MADE}.\n * --ukiyo-night-red and so on are fixed. --ukiyo-red follows the reader's system,\n"
+           " * or data-ukiyo=\"night\" or \"day\" on any element. */"]
+    dash = lambda n: n.replace("_", "-")
+    own = lambda f: {**{n: h for n, h in f.slots.items()}, **f.mixes, **{f"role_{n}": h for n, h in f.roles.items()},
+                     **{f"code_{n}": h for n, h in vars(f.code).items()}}
+    names = list(own(flavours[0]))
+    out.append(":root {")
+    for f in flavours:
+        out += [f"  --ukiyo-{f.name}-{dash(n)}: {h};" for n, h in own(f).items()]
+    out.append("}")
+
+    def follow(f, space=""):
+        return [f"{space}  --ukiyo-{dash(n)}: var(--ukiyo-{f.name}-{dash(n)});" for n in names]
+    night, day = flavours
+    out += [":root, [data-ukiyo=\"day\"] {", "  color-scheme: light;", *follow(day), "}"]
+    out += ["@media (prefers-color-scheme: dark) {", "  :root:not([data-ukiyo=\"day\"]) {", "    color-scheme: dark;", *follow(night, "  "), "  }", "}"]
+    out += ["[data-ukiyo=\"night\"] {", "  color-scheme: dark;", *follow(night), "}"]
+    return "\n".join(out) + "\n"
+
+
+def called(c, f):
+    name, kanji = words(c, "japanese", f.name), words(c, "kanji", f.name)
+    return f"{name} {kanji}" if name else ""
+
+
+def to_table(source, flavours):
+    out = ["# The colours", "", f"{MADE}.", "",
+           "`Slot` is the Catppuccin colour with the same task, for filling a template made for those names."]
+    for f in flavours:
+        out += ["", f"## {f.title}", "", f"{f.about[0].upper()}{f.about[1:]}.", "",
+                "| | Name | Japanese | Meaning | Hex | RGB | HSL | Slot |", "|---|---|---|---|---|---|---|---|"]
+        for n, c in source["colours"].items():
+            h = f.slots[n]
+            out.append(f"| ![](../assets/chips/{h[1:]}.svg) | `{n}` | {called(c, f)} | {words(c, 'about', f.name)} | `{h}` | "
+                       f"`{', '.join(map(str, rgb(h)))}` | `{hsl(h)[0]}, {hsl(h)[1]}%, {hsl(h)[2]}%` | {c['slot']} |")
+        out += ["", "### Roles", "", "| | Role | From | Hex |", "|---|---|---|---|"]
+        for n, h in f.roles.items():
+            came = source["roles"][f.name][n]
+            out.append(f"| ![](../assets/chips/{h[1:]}.svg) | `{n}` | {'its own' if came.startswith('#') else f'`{came}`'} | `{h}` |")
+        out += ["", "### Code", "", "| | Part | From | Hex |", "|---|---|---|---|"]
+        out += [f"| ![](../assets/chips/{h[1:]}.svg) | `{n}` | `{source['code'][n]}` | `{h}` |" for n, h in vars(f.code).items()]
+        out += ["", "### Mixes", "", "| | Mix | How | For | Hex |", "|---|---|---|---|---|"]
+        for n, h in f.mixes.items():
+            m = source["mixes"][f.name][n]
+            out.append(f"| ![](../assets/chips/{h[1:]}.svg) | `{n}` | `{m['of']}` with {round(m['share'] * 100)}% `{m['with']}` | {m['about']} | `{h}` |")
+    return "\n".join(out) + "\n"
+
+
+# The pictures
+
+def chip(h):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><rect width="20" height="20" rx="5" fill="{h}" '
+            'stroke="#808080" stroke-opacity=".35"/></svg>\n')
+
+
+def filled(path, parts):
+    """A handwritten file with generated parts."""
+    text = (ROOT / path).read_text(encoding="utf-8")
+    for name, body in parts.items():
+        start, end = f"<!-- {name}: made by ./build -->", f"<!-- /{name} -->"
+        if text.count(start) != 1 or text.count(end) != 1:
+            fail(f"{path} has lost the two lines round its part \"{name}\"")
+        text = text[:text.index(start) + len(start)] + "\n\n" + body + "\n\n" + text[text.index(end):]
+    return text
+
+
+# The ways in which ports write a colour
+WRITTEN = [
+    (re.compile(r"(?<![0-9a-zA-Z])#?([0-9a-fA-F]{6})(?:[0-9a-fA-F]{2})?(?![0-9a-zA-Z])"), lambda m: "#" + m[1].lower()),
+    (re.compile(r"[34]8;2;(\d+);(\d+);(\d+)"), lambda m: "#" + "".join(f"{int(v):02x}" for v in m.groups())),
+    (re.compile(r"0x(\w\w),0x(\w\w),0x(\w\w)"), lambda m: "#" + "".join(m.groups()).lower()),
+    (re.compile(r"r = (\d+), g = (\d+), b = (\d+)"), lambda m: "#" + "".join(f"{int(v):02x}" for v in m.groups())),
+]
+
+
+def foreign(path, text, flavours):
+    """Colours in a port that are not in its flavour."""
+    mine = [f for f in flavours if f.name in path.lower().split("/", 2)[-1]] or flavours
+    known = set().union(*(f.all for f in mine))
+    bad = []
+    for i, line in enumerate(text.splitlines(), 1):
+        for pattern, read in WRITTEN:
+            bad += [f"{path}:{i}: {read(m)} is not a colour of {' or '.join(f.name for f in mine)}"
+                    for m in pattern.finditer(line) if read(m) not in known]
+    return bad
+
+
+def main():
+    if sys.argv[1:] not in ([], ["--check"]):
+        sys.exit(__doc__.strip())
+    check = bool(sys.argv[1:])
+    source = tomllib.loads((ROOT / "palette.toml").read_text(encoding="utf-8"))
+    flavours = [Flavour(n, source) for n in source["flavours"]]
+    measure(source, flavours)
+    import pictures
+    import ports
+    import editors  # noqa: F401, adds its ports to the others
+    files = {f"ports/{path}": text for path, text in ports.all_of(flavours, MADE).items()}
+    bad = [b for path, text in files.items() for b in foreign(path, text, flavours)]
+    hand = {f"ports/{p}": (ROOT / "ports" / p).read_text(encoding="utf-8") for p in ports.BY_HAND}
+    bad += [b for path, text in hand.items() for b in foreign(path, text, flavours)]
+    if bad:
+        fail("colours that are not in the source:", *bad)
+    files |= {"palette/palette.json": to_json(source, flavours), "palette/ukiyo.css": to_css(source, flavours),
+              "palette/README.md": to_table(source, flavours)}
+    files |= {f"assets/banner-{f.name}.svg": pictures.banner(f, mix, MADE) for f in flavours}
+    files |= {f"assets/website-{f.name}.svg": pictures.button(f, *flavours) for f in flavours}
+    files["assets/icon.svg"] = pictures.icon(*flavours)
+    files["assets/social.svg"] = pictures.social(*flavours, mix)
+    files |= {f"assets/chips/{h[1:]}.svg": chip(h) for f in flavours for h in f.all}
+    import website
+    files |= {"site/data.js": website.script(website.content(ROOT, source, flavours, words, contrast, forms, fail), MADE),
+              "index.html": filled("index.html", {"wave": pictures.foot()})}
+    if written := [f"site/{n}: {h}" for n in ("site.css", "site.js") for h in re.findall(r"#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b(?=[;} ])", (ROOT / "site" / n).read_text(encoding="utf-8"))]:
+        fail("the website takes its colours from palette/ukiyo.css:", *written)
+
+    stale = [p for p, text in files.items() if not (ROOT / p).exists() or (ROOT / p).read_text(encoding="utf-8") != text]
+    # Files that nothing makes any more.
+    kept = {p.relative_to(ROOT).as_posix() for d in ("ports", "palette", "assets/chips") for p in (ROOT / d).rglob("*") if p.is_file()}
+    extra = sorted(p for p in kept - set(files) - set(hand) if not re.fullmatch(r"ports/([^/]+/)?README\.md", p) and not p.endswith(".DS_Store"))
+    if check:
+        if stale or extra:
+            fail("run ./build:", *(f"{p} is out of date" for p in stale), *(f"{p} is made by nothing" for p in extra))
+    else:
+        for p in stale:
+            (ROOT / p).parent.mkdir(parents=True, exist_ok=True)
+            (ROOT / p).write_text(files[p], encoding="utf-8")
+        for p in extra:
+            if re.fullmatch(r"assets/chips/[0-9a-f]{6}\.svg", str(p)):
+                (ROOT / p).unlink()
+                continue
+            print(f"build: {p} is made by nothing here; delete it or give it a port")
+    print(f"ukiyo: {len(files)} files" + (", up to date" if check else f", {len(stale)} written"))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,85 @@
+# Ukiyo Day. Made by ./build from palette.toml
+colourful: true
+filekinds:
+  normal: { foreground: "#2b2830" }
+  symlink: { foreground: "#195b54" }
+  pipe: { foreground: "#a54e2f" }
+  block_device: { foreground: "#a54e2f" }
+  char_device: { foreground: "#a54e2f" }
+  socket: { foreground: "#95366b" }
+  special: { foreground: "#95366b" }
+  executable: { foreground: "#2e7343" }
+  directory: { foreground: "#83305e", is_bold: true }
+  mount_point: { foreground: "#83305e", is_bold: true }
+perms:
+  user_read: { foreground: "#423e48" }
+  user_write: { foreground: "#6c5400" }
+  user_execute_file: { foreground: "#2e7343" }
+  user_execute_other: { foreground: "#2e7343" }
+  group_read: { foreground: "#423e48" }
+  group_write: { foreground: "#6c5400" }
+  group_execute: { foreground: "#2e7343" }
+  other_read: { foreground: "#726c76" }
+  other_write: { foreground: "#b3321f" }
+  other_execute: { foreground: "#2e7343" }
+  special_user_file: { foreground: "#95366b" }
+  special_other: { foreground: "#95366b" }
+  attribute: { foreground: "#726c76" }
+size:
+  major: { foreground: "#a54e2f" }
+  minor: { foreground: "#a54e2f" }
+  number_byte: { foreground: "#423e48" }
+  number_kilo: { foreground: "#423e48" }
+  number_mega: { foreground: "#423e48" }
+  number_giga: { foreground: "#6c5400" }
+  number_huge: { foreground: "#a54e2f" }
+  unit_byte: { foreground: "#726c76" }
+  unit_kilo: { foreground: "#726c76" }
+  unit_mega: { foreground: "#423e48" }
+  unit_giga: { foreground: "#6c5400" }
+  unit_huge: { foreground: "#a54e2f" }
+users:
+  user_you: { foreground: "#2b2830" }
+  user_root: { foreground: "#b3321f" }
+  user_other: { foreground: "#a54e2f" }
+  group_yours: { foreground: "#423e48" }
+  group_other: { foreground: "#726c76" }
+  group_root: { foreground: "#b3321f" }
+links:
+  normal: { foreground: "#423e48" }
+  multi_link_file: { foreground: "#a54e2f" }
+git:
+  new: { foreground: "#2e7343" }
+  modified: { foreground: "#6c5400" }
+  deleted: { foreground: "#b3321f" }
+  renamed: { foreground: "#195b54" }
+  typechange: { foreground: "#95366b" }
+  ignored: { foreground: "#8a848d" }
+  conflicted: { foreground: "#a54e2f" }
+git_repo:
+  branch_main: { foreground: "#2b2830" }
+  branch_other: { foreground: "#6456b1" }
+  git_clean: { foreground: "#2e7343" }
+  git_dirty: { foreground: "#6c5400" }
+file_type:
+  image: { foreground: "#6c5400" }
+  video: { foreground: "#6456b1" }
+  music: { foreground: "#6456b1" }
+  lossless: { foreground: "#6456b1" }
+  crypto: { foreground: "#95366b" }
+  document: { foreground: "#28418b" }
+  compressed: { foreground: "#a54e2f" }
+  temp: { foreground: "#726c76" }
+  compiled: { foreground: "#726c76" }
+  build: { foreground: "#6c5400" }
+  source: { foreground: "#2b2830" }
+punctuation: { foreground: "#8a848d" }
+date: { foreground: "#423e48" }
+inode: { foreground: "#726c76" }
+blocks: { foreground: "#726c76" }
+octal: { foreground: "#726c76" }
+flags: { foreground: "#726c76" }
+control_char: { foreground: "#95366b" }
+broken_symlink: { foreground: "#b3321f" }
+broken_path_overlay: { foreground: "#b3321f" }
+header: { foreground: "#b3321f", is_bold: true }

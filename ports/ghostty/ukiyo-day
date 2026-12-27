@@ -1,0 +1,24 @@
+# Ukiyo Day. Made by ./build from palette.toml
+palette = 0=#ddd5c6
+palette = 1=#b3321f
+palette = 2=#2e7343
+palette = 3=#6c5400
+palette = 4=#28418b
+palette = 5=#95366b
+palette = 6=#195b54
+palette = 7=#423e48
+palette = 8=#726c76
+palette = 9=#b3321f
+palette = 10=#2e7343
+palette = 11=#6c5400
+palette = 12=#28418b
+palette = 13=#6456b1
+palette = 14=#0c6b8c
+palette = 15=#2b2830
+background = faf6ee
+foreground = 2b2830
+cursor-color = b1705c
+cursor-text = faf6ee
+selection-background = e6bfb4
+selection-foreground = 2b2830
+split-divider-color = cdc5b7

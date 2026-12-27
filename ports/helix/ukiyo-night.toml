@@ -1,0 +1,145 @@
+# Ukiyo Night. Made by ./build from palette.toml
+"attribute" = "code_builtin"
+"type" = "code_type"
+"type.enum.variant" = "code_constant"
+"constructor" = "code_type"
+"constant" = "code_constant"
+"constant.character" = "code_string"
+"constant.character.escape" = "code_escape"
+"string" = "code_string"
+"string.regexp" = "code_escape"
+"string.special" = "code_escape"
+"comment" = { fg = "code_comment", modifiers = ["italic"] }
+"variable" = "code_text"
+"variable.builtin" = { fg = "code_builtin", modifiers = ["italic"] }
+"variable.parameter" = { fg = "code_parameter", modifiers = ["italic"] }
+"variable.other.member" = "code_property"
+"label" = "code_escape"
+"punctuation" = "code_punctuation"
+"punctuation.special" = "code_escape"
+"keyword" = "code_keyword"
+"keyword.directive" = "code_builtin"
+"operator" = "code_operator"
+"function" = "code_function"
+"function.macro" = "code_builtin"
+"function.special" = "code_builtin"
+"tag" = "code_keyword"
+"namespace" = "code_module"
+"special" = "second"
+
+"markup.heading.1" = { fg = "code_heading1", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "code_heading2", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "code_heading3", modifiers = ["bold"] }
+"markup.heading.4" = { fg = "code_heading4", modifiers = ["bold"] }
+"markup.heading.5" = { fg = "code_heading5", modifiers = ["bold"] }
+"markup.heading.6" = { fg = "code_heading6", modifiers = ["bold"] }
+"markup.heading.marker" = "comment"
+"markup.list" = "accent"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "code_escape", underline.style = "line" }
+"markup.link.text" = "code_function"
+"markup.quote" = { fg = "soft", modifiers = ["italic"] }
+"markup.raw" = "code_string"
+
+"diff.plus" = "success"
+"diff.minus" = "error"
+"diff.delta" = "warning"
+
+"ui.background" = { bg = "terminal" }
+"ui.background.separator" = "line"
+"ui.cursor" = { fg = "terminal", bg = "soft" }
+"ui.cursor.primary" = { fg = "terminal", bg = "hada" }
+"ui.cursor.match" = { fg = "accent", bg = "hover", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "raised" }
+"ui.gutter" = "faint"
+"ui.linenr" = "faint"
+"ui.linenr.selected" = { fg = "accent", modifiers = ["bold"] }
+"ui.statusline" = { fg = "text", bg = "hover" }
+"ui.statusline.inactive" = { fg = "soft", bg = "raised" }
+"ui.statusline.normal" = { fg = "on_accent", bg = "accent", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "on_accent", bg = "success", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "on_accent", bg = "second", modifiers = ["bold"] }
+"ui.bufferline" = { fg = "soft", bg = "raised" }
+"ui.bufferline.active" = { fg = "on_accent", bg = "accent" }
+"ui.popup" = { fg = "text", bg = "surface" }
+"ui.window" = "line"
+"ui.help" = { fg = "text", bg = "surface" }
+"ui.text" = "text"
+"ui.text.focus" = { fg = "accent", bg = "hover", modifiers = ["bold"] }
+"ui.text.inactive" = "comment"
+"ui.text.directory" = "second"
+"ui.virtual" = "line"
+"ui.virtual.ruler" = { bg = "raised" }
+"ui.virtual.inlay-hint" = "comment"
+"ui.virtual.jump-label" = { fg = "accent", modifiers = ["bold"] }
+"ui.menu" = { fg = "text", bg = "surface" }
+"ui.menu.selected" = { fg = "on_accent", bg = "accent" }
+"ui.menu.scroll" = { fg = "faint", bg = "hover" }
+"ui.selection" = { bg = "hover" }
+"ui.selection.primary" = { bg = "selected" }
+"ui.highlight" = { bg = "hover" }
+
+"error" = "error"
+"warning" = "warning"
+"info" = "mizu"
+"hint" = "seiji"
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "warning", style = "curl" } }
+"diagnostic.info" = { underline = { color = "mizu", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "seiji", style = "curl" } }
+"diagnostic.unnecessary" = { fg = "comment" }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+hada = "#ecd3c2"
+sango = "#e4b9ab"
+sakura = "#ffa2c3"
+fuji = "#c5b8ff"
+shu = "#f08069"
+akane = "#e3a08f"
+kaki = "#eea25e"
+kincha = "#ecd386"
+matcha = "#97cd8c"
+seiji = "#8dd2c0"
+mizu = "#97e2f8"
+hanada = "#85c5e5"
+gunjo = "#70afe9"
+kikyo = "#c3caee"
+error = "#f08069"
+warning = "#ecd386"
+success = "#97cd8c"
+text = "#ebe3d2"
+soft = "#b9b1a2"
+comment = "#738b9d"
+faint = "#556e80"
+line = "#2a475b"
+hover = "#1b3547"
+raised = "#0b1c27"
+surface = "#122634"
+terminal = "#07131c"
+accent = "#ecd386"
+second = "#f18a75"
+on_accent = "#07131c"
+selected = "#47493a"
+code_text = "#ebe3d2"
+code_parameter = "#d5cdbc"
+code_operator = "#b9b1a2"
+code_punctuation = "#b9b1a2"
+code_comment = "#738b9d"
+code_keyword = "#ffa2c3"
+code_function = "#70afe9"
+code_type = "#ecd386"
+code_string = "#97cd8c"
+code_constant = "#eea25e"
+code_property = "#97e2f8"
+code_builtin = "#c5b8ff"
+code_escape = "#8dd2c0"
+code_module = "#c3caee"
+code_heading1 = "#ecd386"
+code_heading2 = "#eea25e"
+code_heading3 = "#97cd8c"
+code_heading4 = "#97e2f8"
+code_heading5 = "#70afe9"
+code_heading6 = "#c5b8ff"

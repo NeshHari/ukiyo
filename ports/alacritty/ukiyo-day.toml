@@ -1,0 +1,48 @@
+# Ukiyo Day. Made by ./build from palette.toml
+[colors.primary]
+background = "#faf6ee"
+foreground = "#2b2830"
+
+[colors.cursor]
+text = "#faf6ee"
+cursor = "#b1705c"
+
+[colors.vi_mode_cursor]
+text = "#faf6ee"
+cursor = "#b3321f"
+
+[colors.selection]
+text = "#2b2830"
+background = "#e6bfb4"
+
+[colors.search.matches]
+foreground = "#f3ecdf"
+background = "#83305e"
+
+[colors.search.focused_match]
+foreground = "#f3ecdf"
+background = "#b3321f"
+
+[colors.footer_bar]
+foreground = "#2b2830"
+background = "#ddd5c6"
+
+[colors.normal]
+black = "#ddd5c6"
+red = "#b3321f"
+green = "#2e7343"
+yellow = "#6c5400"
+blue = "#28418b"
+magenta = "#95366b"
+cyan = "#195b54"
+white = "#423e48"
+
+[colors.bright]
+black = "#726c76"
+red = "#b3321f"
+green = "#2e7343"
+yellow = "#6c5400"
+blue = "#28418b"
+magenta = "#6456b1"
+cyan = "#0c6b8c"
+white = "#2b2830"

@@ -1,0 +1,21 @@
+" Ukiyo Night, for lightline. Made by ./build from palette.toml
+let s:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'inactive': {}, 'tabline': {}}
+let s:p.normal.left = [['#07131c', '#ecd386', 233, 222], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.normal.right = [['#07131c', '#ecd386', 233, 222], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.insert.left = [['#07131c', '#97cd8c', 233, 114], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.insert.right = [['#07131c', '#97cd8c', 233, 114], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.visual.left = [['#07131c', '#f18a75', 233, 210], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.visual.right = [['#07131c', '#f18a75', 233, 210], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.replace.left = [['#07131c', '#f08069', 233, 209], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.replace.right = [['#07131c', '#f08069', 233, 209], ['#ebe3d2', '#2a475b', 254, 238]]
+let s:p.normal.middle = [['#b9b1a2', '#0b1c27', 145, 234]]
+let s:p.normal.error = [['#07131c', '#f08069', 233, 209]]
+let s:p.normal.warning = [['#07131c', '#ecd386', 233, 222]]
+let s:p.inactive.left = [['#738b9d', '#0b1c27', 67, 234]]
+let s:p.inactive.middle = [['#738b9d', '#0b1c27', 67, 234]]
+let s:p.inactive.right = [['#738b9d', '#0b1c27', 67, 234]]
+let s:p.tabline.left = [['#b9b1a2', '#1b3547', 145, 237]]
+let s:p.tabline.tabsel = [['#07131c', '#ecd386', 233, 222]]
+let s:p.tabline.middle = [['#738b9d', '#0b1c27', 67, 234]]
+let s:p.tabline.right = copy(s:p.normal.right)
+let g:lightline#colorscheme#ukiyo_night#palette = lightline#colorscheme#fill(s:p)

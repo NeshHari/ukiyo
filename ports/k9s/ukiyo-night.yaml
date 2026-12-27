@@ -1,0 +1,46 @@
+# Ukiyo Night. Made by ./build from palette.toml
+k9s:
+  body: { fgColor: "#ebe3d2", bgColor: "#07131c", logoColor: "#ecd386" }
+  prompt: { fgColor: "#ebe3d2", bgColor: "#07131c", suggestColor: "#738b9d" }
+  info: { fgColor: "#f18a75", sectionColor: "#ebe3d2" }
+  dialog:
+    fgColor: "#ebe3d2"
+    bgColor: "#122634"
+    buttonFgColor: "#ebe3d2"
+    buttonBgColor: "#1b3547"
+    buttonFocusFgColor: "#07131c"
+    buttonFocusBgColor: "#ecd386"
+    labelFgColor: "#f18a75"
+    fieldFgColor: "#ebe3d2"
+  frame:
+    border: { fgColor: "#2a475b", focusColor: "#ecd386" }
+    menu: { fgColor: "#b9b1a2", keyColor: "#ecd386", numKeyColor: "#f18a75" }
+    crumbs: { fgColor: "#07131c", bgColor: "#f18a75", activeColor: "#ecd386" }
+    status:
+      newColor: "#97e2f8"
+      modifyColor: "#c5b8ff"
+      addColor: "#97cd8c"
+      errorColor: "#f08069"
+      pendingColor: "#eea25e"
+      highlightColor: "#ecd386"
+      killColor: "#e3a08f"
+      completedColor: "#738b9d"
+    title: { fgColor: "#ebe3d2", bgColor: "#07131c", highlightColor: "#ecd386", counterColor: "#f18a75", filterColor: "#97cd8c" }
+  views:
+    charts:
+      bgColor: "#07131c"
+      defaultDialColors: ["#ecd386", "#f08069"]
+      defaultChartColors: ["#ecd386", "#f08069"]
+    table:
+      fgColor: "#ebe3d2"
+      bgColor: "#07131c"
+      cursorFgColor: "#07131c"
+      cursorBgColor: "#ecd386"
+      markColor: "#f18a75"
+      header: { fgColor: "#b9b1a2", bgColor: "#07131c", sorterColor: "#ecd386" }
+    xray: { fgColor: "#ebe3d2", bgColor: "#07131c", cursorColor: "#1b3547", graphicColor: "#f18a75", showIcons: false }
+    yaml: { keyColor: "#70afe9", colonColor: "#b9b1a2", valueColor: "#ebe3d2" }
+    logs:
+      fgColor: "#ebe3d2"
+      bgColor: "#07131c"
+      indicator: { fgColor: "#ebe3d2", bgColor: "#1b3547", toggleOnColor: "#97cd8c", toggleOffColor: "#738b9d" }

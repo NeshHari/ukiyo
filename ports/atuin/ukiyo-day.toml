@@ -1,0 +1,13 @@
+# Ukiyo Day. Made by ./build from palette.toml
+[theme]
+name = "ukiyo-day"
+
+[colors]
+AlertInfo = "#2e7343"
+AlertWarn = "#6c5400"
+AlertError = "#b3321f"
+Annotation = "#b3321f"
+Base = "#2b2830"
+Guidance = "#726c76"
+Important = "#83305e"
+Title = "#b3321f"

@@ -1,0 +1,271 @@
+/* The colours come from ../palette/ukiyo.css. */
+@font-face { font-family: Pop; src: url(fonts/pop.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Round; src: url(fonts/round-400.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Round; src: url(fonts/round-700.woff2) format("woff2"); font-weight: 700; font-display: swap }
+@font-face { font-family: Mono; src: url(fonts/mono-400.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Mono; src: url(fonts/mono-400i.woff2) format("woff2"); font-style: italic; font-display: swap }
+@font-face { font-family: Mono; src: url(fonts/mono-700.woff2) format("woff2"); font-weight: 700; font-display: swap }
+
+:root {
+  --side: clamp(18px, 5vw, 96px);
+  --pop: Pop, Round, system-ui, sans-serif;
+  --round: Round, system-ui, sans-serif;
+  --mono: Mono, ui-monospace, monospace;
+  --ease: cubic-bezier(.3, .7, .1, 1);
+}
+* { box-sizing: border-box; margin: 0 }
+html { background: var(--ukiyo-role-terminal); -webkit-text-size-adjust: 100%; scroll-behavior: smooth }
+body { font: 17px/1.6 var(--round); color: var(--ukiyo-role-text); background: var(--ukiyo-role-terminal); overflow-x: clip }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit }
+a { color: inherit; text-decoration: none }
+/* Links: a line, and a wave on hover */
+a, .turn span { position: relative; white-space: nowrap; transition: background-size .4s var(--ease) }
+a { background: linear-gradient(var(--line) 0 0) 100% 100% / 100% 1.5px no-repeat; --line: color-mix(in srgb, currentColor 38%, transparent); padding-bottom: .12em }
+a::after, .turn span::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 6px; background: var(--ukiyo-role-accent); clip-path: inset(0 100% 0 0); transition: clip-path .4s var(--ease);
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='6'%3E%3Cpath d='M-13 3Q-6.5 -.4 0 3T13 3T26 3T39 3' fill='none' stroke='black' stroke-width='2.2'/%3E%3C/svg%3E"); -webkit-mask: var(--wave) 0 0 / 26px 6px repeat-x; mask: var(--wave) 0 0 / 26px 6px repeat-x }
+a:hover, a.hov, a:focus-visible { background-size: 0 1.5px }
+a:is(:hover, .hov, :focus-visible)::after, .turn:is(:hover, .hov, :focus-visible) span::after { clip-path: inset(0) }
+nav a { background: none }
+code, pre, kbd { font-family: var(--mono); font-variant-ligatures: none }
+:focus { outline: none }
+:focus-visible, .foc { outline: 2px solid var(--ukiyo-role-accent); outline-offset: 4px; border-radius: 4px }
+h1, h2, h3 { font-family: var(--pop); font-weight: 400; line-height: 1.2 }
+.off { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+::selection { background: var(--ukiyo-selected) }
+
+/* Hero: two sheets, the upper one clipped at the horizon */
+.hero { position: relative; overflow: hidden; --r: clamp(84px, 8.8vw, 160px); --f: clamp(14.2px, 1.48vw, 27px); --d: 0px }
+.plain { padding: 24px var(--side) }
+.sheet { position: relative; isolation: isolate; min-height: min(100svh, 78vw); padding: 0 var(--side) 56px; background: var(--ukiyo-role-terminal); color: var(--ukiyo-role-text) }
+.sheet.top { position: absolute; inset: 0; pointer-events: none; clip-path: inset(0 0 100% 0) }
+.head { display: flex; align-items: center; gap: 24px; height: 104px; padding-top: 14px }
+.head h1 { font-size: clamp(34px, 3vw, 48px); margin-top: -.12em; white-space: nowrap }
+.head p { color: var(--ukiyo-role-soft) }
+.head nav { margin-left: auto; display: flex; align-items: center; gap: 28px }
+.dock a:first-child::after { display: none }
+.find { display: flex; align-items: center; gap: 11px; width: 168px; height: 42px; padding: 0 13px; border-radius: 12px; border: 1.5px solid var(--ukiyo-role-faint); background: var(--ukiyo-role-surface); color: var(--ukiyo-role-soft); white-space: nowrap }
+.find { transition: border-color .2s } .find:hover, .find.hov { border-color: var(--ukiyo-role-soft) }
+.lens { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round }
+.find kbd { margin-left: auto; font-size: 14px }
+.bar { display: flex; justify-content: space-between; align-items: center; height: 48px }
+.set { position: relative; display: flex; gap: 22px; color: var(--ukiyo-role-soft) }
+.set button { padding: 6px 0; text-align: center; transition: color .2s }
+.set button::after { content: attr(data-light); display: block; height: 0; overflow: hidden; visibility: hidden; font-weight: 700; text-transform: capitalize }   /* reserves the bold width */
+.set button:hover, .set .hov { color: var(--ukiyo-role-text) } .set [aria-pressed=true] { color: var(--ukiyo-role-text); font-weight: 700 }
+.set::after { content: ""; position: absolute; left: var(--x, 0); bottom: 0; width: var(--w, 0); height: 3px; border-radius: 2px; background: var(--ukiyo-role-accent); transition: left .4s var(--ease), width .4s var(--ease) }
+.pick { display: flex; align-items: center; gap: 9px; margin-left: calc(var(--f) * 2.4); padding: 6px 0; font-weight: 700 }
+.pick svg { width: 12px; height: 8px; fill: none; stroke: var(--ukiyo-role-soft); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: rotate .25s var(--ease) } .pick[aria-expanded=true] svg { rotate: 180deg }
+.langs { position: absolute; z-index: 3; display: grid; grid-template-columns: repeat(4, auto); gap: 2px; padding: 8px; border-radius: 12px; border: 1px solid var(--ukiyo-role-line); background: var(--ukiyo-role-surface); color: var(--ukiyo-role-soft);
+  opacity: 0; visibility: hidden; translate: 0 -8px; transition: opacity .18s, translate .25s var(--ease), visibility .18s }
+.langs.open { opacity: 1; visibility: visible; translate: 0; transition: opacity .18s, translate .25s var(--ease) }
+.langs button { padding: 6px 12px; border-radius: 6px } .langs button:hover { color: var(--ukiyo-role-text); background: var(--ukiyo-role-hover) }
+.langs [aria-pressed=true] { color: var(--ukiyo-role-text); font-weight: 700; background: var(--ukiyo-role-hover) } .langs :focus-visible { outline-offset: -2px }
+.light { flex: none; width: calc(var(--r) * 2); justify-content: center }
+
+/* Bar, shown after the hero */
+.dock { position: fixed; z-index: 4; inset: 0 0 auto; display: flex; align-items: center; gap: 28px; height: 68px; padding: 0 var(--side); background: var(--ukiyo-role-terminal); color: var(--ukiyo-role-text); border-bottom: 1px solid var(--ukiyo-role-line); translate: 0 -101%; visibility: hidden; transition: translate .25s, visibility .25s }
+.dock.on { translate: 0; visibility: visible }
+.dock b { font: 400 26px/1 var(--pop) }
+.dock a:first-child { margin-right: auto }
+.dock .find { height: 42px }
+.turn { display: flex; align-items: center; gap: 9px; height: 42px }
+.turn i { width: 18px; height: 18px; border-radius: 50%; background: var(--ukiyo-day-role-accent) } .turn[data-to=night] i { background: var(--ukiyo-night-role-accent) } .turn span { min-width: 2.6em }
+
+.code { font: 400 var(--f)/1.64 var(--mono); font-variant-ligatures: none; counter-reset: n; margin-right: calc(var(--r) * 2 + 30px) }
+.code .line { display: block; white-space: pre-wrap; overflow-wrap: anywhere; min-height: 1.64em; position: relative;
+  padding-left: calc(var(--f) * 2.4 + (var(--i) + 4) * 1ch); text-indent: calc((var(--i) + 4) * -1ch) }
+.code .line::before { counter-increment: n; content: counter(n); position: absolute; left: 0; width: calc(var(--f) * 1.3); text-indent: 0; text-align: right; color: var(--ukiyo-role-faint) }
+.code .cut::before { visibility: hidden }
+.code [data-p] { cursor: pointer; border-radius: .22em; transition: background-color .15s, box-shadow .15s }
+.defined { font-weight: 700 }
+.parameter, .comment { font-style: italic }
+
+/* Disc */
+.disc { position: absolute; z-index: 1; right: var(--side); top: 0; width: calc(var(--r) * 2); height: calc(var(--r) * 2); border-radius: 50%; background: var(--c, var(--ukiyo-role-accent)); color: var(--ukiyo-role-terminal);
+  translate: 0 calc(var(--d) - var(--r)); display: grid; place-items: center; cursor: grab; touch-action: none; transition: background-color .22s, scale .3s var(--ease); -webkit-user-select: none; user-select: none }
+.hero:has(.base .disc:hover) .disc { scale: 1.03 } .held .hero .disc { scale: .98 } .held, .held * { cursor: grabbing !important }
+.disc:focus-visible, .disc.foc { border-radius: 50%; outline-offset: 6px }
+.disc .kanji { font: 400 calc(var(--r) * .74)/1 var(--pop); white-space: nowrap }
+.disc .hx { position: absolute; left: 0; right: 0; text-align: center; font: 700 clamp(13px, calc(var(--r) * .135), 20px)/1 var(--mono) }
+.base .disc .hx { bottom: 13% }
+.top .disc .hx { top: 13% }
+.sheet[data-ukiyo=night] .f-day, .sheet[data-ukiyo=day] .f-night { display: none }
+.note { position: absolute; right: var(--side); top: 0; width: calc(var(--r) * 2 + 16px); margin-right: -8px; text-align: center; transform: translateY(calc(var(--d) + var(--r) + 20px)); transition: opacity .25s; font-size: 15px; line-height: 1.5; color: var(--ukiyo-role-soft); text-wrap: balance }
+.flip .note { transform: translateY(calc(var(--d) - var(--r) - 20px - 100%)) }
+.going .note { opacity: 0; transition-duration: .1s }
+.note b { display: block; font: 700 26px/1.25 var(--round); color: var(--ukiyo-role-text) }
+.note i { display: block; font-style: normal; color: var(--ukiyo-role-text); margin-bottom: 6px }
+.strip { display: none }
+.star { position: fixed; z-index: 3; right: 24px; bottom: 24px; display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 20px; border-radius: 12px; border: 1px solid var(--ukiyo-role-line); background: var(--ukiyo-role-surface); color: var(--ukiyo-role-text); font-size: 16px }
+.star[hidden] { display: none }
+.star button { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: var(--ukiyo-role-soft); transition: background-color .2s } .star button:hover { background: var(--ukiyo-role-hover); color: var(--ukiyo-role-text) }
+.star svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round }
+
+/* .over: a copy in the other flavour, while the horizon passes */
+.rest { position: relative; display: flow-root }
+.over { pointer-events: none; background: var(--ukiyo-role-terminal); color: var(--ukiyo-role-text) } .rest.over { position: absolute; inset: 0 }
+
+/* Programs */
+main section { scroll-margin-top: -8px; padding: 104px var(--side) 0; max-width: 1920px; margin: auto }
+h2 { font-size: clamp(32px, 3vw, 48px) }
+.lead { color: var(--ukiyo-role-soft); max-width: 76ch; margin-top: 12px; text-wrap: pretty }
+.creed { padding: 128px var(--side) 0; max-width: 1920px; margin: auto; font: 400 clamp(30px, 4.1vw, 80px)/1.24 var(--pop); text-wrap: balance }
+.creed span { display: inline-block }
+.ports { display: grid; grid-template-columns: 148px minmax(300px, 1fr) minmax(0, 1.5fr); gap: 0 28px; margin-top: 32px; align-items: start; min-height: 534px }
+.kinds { display: grid; gap: 2px; margin-left: -12px }
+.kinds button { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 12px; border-radius: 6px; color: var(--ukiyo-role-soft) }
+.kinds small { font: 400 14px/1 var(--round); font-variant-numeric: tabular-nums }
+.kinds button:hover { color: var(--ukiyo-role-text) } .kinds [aria-pressed=true] { background: var(--ukiyo-role-hover); color: var(--ukiyo-role-text); font-weight: 700 }
+.list { border: 1px solid var(--ukiyo-role-line); border-radius: 10px; overflow: hidden }
+.index { position: relative; max-height: 486px; overflow-y: auto; padding: 6px; scrollbar-width: thin; scrollbar-color: var(--ukiyo-role-faint) transparent }
+.index button { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 13fr); gap: 14px; align-items: baseline; width: 100%; padding: 6px 12px; border-radius: 6px; line-height: 1.55 }
+.index b { font-weight: 400 } .index span { font-size: 15px; color: var(--ukiyo-role-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.index button:hover { background: var(--ukiyo-role-hover) }
+.index [aria-pressed=true], .index [aria-pressed=true]:hover { background: var(--ukiyo-role-accent); color: var(--ukiyo-role-on-accent) } .index [aria-pressed=true] b { font-weight: 700 } .index [aria-pressed=true] span { color: inherit }
+.index :focus-visible { outline-offset: -2px } .index [aria-pressed=true]:focus-visible { outline-color: var(--ukiyo-role-text) }
+.add { padding: 11px 18px; font-size: 15px; color: var(--ukiyo-role-soft); border-top: 1px solid var(--ukiyo-role-line) }
+.pane { scroll-margin-top: 84px; padding-left: 44px }
+.pane:focus-visible { outline: 0 }
+.pane h3, .one h3 { font: 700 26px/1.25 var(--round) }
+.pane .about { color: var(--ukiyo-role-soft); margin: 4px 0 14px }
+.pane p { margin: 14px 0; max-width: 66ch }
+.pane p code { font-size: .88em; overflow-wrap: anywhere }
+.pane p code { color: var(--ukiyo-code-string) }
+.pre { position: relative; margin: 14px 0; background: var(--ukiyo-role-raised); border-radius: 10px; padding-right: 70px }
+.pre pre { padding: 18px 20px; font-size: 14px; line-height: 1.6; overflow-x: auto; tab-size: 2 }
+.pre button { position: absolute; top: 9px; right: 8px; font-size: 15px; padding: 5px 12px; border-radius: 6px; color: var(--ukiyo-role-soft); background: var(--ukiyo-role-raised) }
+.pre button:hover { color: var(--ukiyo-role-text); background: var(--ukiyo-role-hover) }
+.s { color: var(--ukiyo-code-string) } .m { color: var(--ukiyo-role-soft); font-style: italic }
+.pane .files { display: flex; flex-wrap: wrap; gap: 6px 22px } .files a { font: 400 15px/1.7 var(--mono); color: var(--ukiyo-role-text); overflow-wrap: anywhere }
+
+/* Colours */
+.band { margin: 40px calc(50% - 50vw) 0; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 0 clamp(6px, .8vw, 16px); padding: 0 max(var(--side), 50vw - 960px + var(--side));
+  background: linear-gradient(var(--ukiyo-day-role-terminal) 50%, var(--ukiyo-night-role-terminal) 50%) }
+.band div { display: grid; grid-template-rows: 1fr 1fr }
+.band button { display: flex; flex-direction: column; height: 316px; text-align: center; line-height: 1.3 }
+.band .day { justify-content: flex-end; color: var(--ukiyo-day-role-text) } .band .night { color: var(--ukiyo-night-role-text) }
+.slip { display: flex; flex-direction: column; align-items: center; width: 100%; height: calc(118px + var(--share) * 130px); background: var(--k); color: var(--t); transition: height .25s var(--ease) }
+.day .slip { justify-content: flex-end; border-radius: 6px 6px 0 0; padding-bottom: 14px }
+.night .slip { justify-content: flex-start; border-radius: 0 0 6px 6px; padding-top: 14px }
+.band button:hover .slip { height: calc(130px + var(--share) * 130px) }
+.band .kanji { font: 400 clamp(26px, 2.7vw, 44px)/1.08 var(--pop); width: 1em; overflow-wrap: anywhere }
+.band .hx, .steps .hx { width: 100%; font: 400 clamp(11.5px, .95vw, 15px)/1.4 var(--mono) }
+.band .day .hx { margin-bottom: 10px } .band .night .hx { margin-top: 10px }
+.band .name { font-weight: 700; font-size: clamp(14px, 1.2vw, 18px) }
+.band .use { width: 100%; font-size: clamp(12px, .95vw, 15px); color: var(--ukiyo-night-role-soft); line-height: 1.3; margin-top: 2px }
+.band .on .hx { font-weight: 700 }
+.band .on .day .slip { box-shadow: 0 0 0 3px var(--ukiyo-day-role-text); clip-path: inset(-3px -3px 0) } .band .on .night .slip { box-shadow: 0 0 0 3px var(--ukiyo-night-role-text); clip-path: inset(0 -3px -3px) }
+.sub { font: 700 17px/1.4 var(--round); margin-top: 56px }
+.steps { margin-top: 14px; border: 1px solid var(--ukiyo-role-line); border-radius: 6px; overflow: hidden; display: grid; grid-template-columns: repeat(12, 1fr) }
+.steps button { display: flex; width: 100%; height: 74px; justify-content: center; align-items: center; background: var(--k); color: var(--t); flex-direction: column; line-height: 1.35; font-size: 15px; text-align: center }
+.steps .day { justify-content: flex-end; padding-bottom: 10px } .steps .night { justify-content: flex-start; padding-top: 10px }
+.band :focus-visible, .steps :focus-visible { outline-offset: -4px; outline-color: currentColor }
+.one { display: grid; grid-template-columns: minmax(230px, 1fr) minmax(0, 2.4fr); gap: 24px 60px; margin-top: 40px; align-items: start }
+.one h3 span { margin-left: .35em }
+.one p { margin-top: 4px; color: var(--ukiyo-role-soft) }
+.one table { border-collapse: collapse; width: 100%; font-size: 15px }
+.one td, .one th { text-align: left; font-weight: 400; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--ukiyo-role-line); vertical-align: baseline }
+.one tr:last-child > * { border: 0 }
+.one tr:has(+ .also) > * { border: 0 } .one .also td { padding-top: 0; color: var(--ukiyo-role-soft) }
+.one th { color: var(--ukiyo-role-soft) }
+.one td:nth-child(5) { white-space: nowrap }
+.one td button, .strip button { padding: 4px 10px; border-radius: 7px; font: 400 15px/1.5 var(--mono); white-space: nowrap; background: var(--ukiyo-role-raised); transition: background-color .2s }
+.one td button { margin-left: -10px } .one td button:hover, .strip button:hover { background: var(--ukiyo-role-hover) }
+
+@media (min-width: 901px) { .code { padding-top: 14px } .sheet { padding-bottom: 42px } }
+
+/* Footer */
+footer { position: relative; margin-top: 120px; overflow: hidden }
+footer svg { display: block; width: 100%; min-width: 900px }
+footer .words { position: absolute; left: max(var(--side), 50vw - 960px + var(--side)); right: var(--side); top: 0; display: grid; gap: 8px; color: var(--ukiyo-role-soft); max-width: 22em }
+footer .words p { font: 400 clamp(22px, 2.3vw, 36px)/1.25 var(--pop); color: var(--ukiyo-role-text); margin-bottom: 6px; text-wrap: balance }
+footer .words span { display: flex; flex-wrap: wrap; gap: 6px 24px }
+.wave { --blue: var(--ukiyo-gunjo); --by: var(--ukiyo-ground3); --foam: var(--ukiyo-ink1); --rim: var(--ukiyo-ink1); --key: var(--ukiyo-ground3); --w1: var(--ukiyo-mizu);
+  --w2: color-mix(in srgb, var(--blue) 88%, var(--by)); --w3: color-mix(in srgb, var(--blue) 62%, var(--by)); --w4: color-mix(in srgb, var(--blue) 44%, var(--by)); --w5: color-mix(in srgb, var(--blue) 31%, var(--by)); --w6: color-mix(in srgb, var(--blue) 21%, var(--by)) }
+[data-ukiyo=day] .wave { --by: var(--ukiyo-role-terminal); --foam: var(--by); --rim: var(--blue); --key: var(--blue); --w1: color-mix(in srgb, var(--blue) 14%, var(--by));
+  --w2: color-mix(in srgb, var(--blue) 30%, var(--by)); --w3: color-mix(in srgb, var(--blue) 48%, var(--by)); --w4: color-mix(in srgb, var(--blue) 66%, var(--by)); --w5: color-mix(in srgb, var(--blue) 84%, var(--by)); --w6: var(--blue) }
+@media (prefers-reduced-motion: no-preference) {
+  a:is(:hover, .hov)::after, .turn:is(:hover, .hov) span::after { animation: flow 1.8s linear infinite }
+  @keyframes flow { to { -webkit-mask-position: 26px 0; mask-position: 26px 0 } }
+  .swell { animation: sway 13s ease-in-out infinite alternate }
+  @keyframes sway { from { transform: translateX(-26px) } to { transform: translateX(26px) } }
+}
+
+/* Search */
+dialog { width: min(560px, calc(100vw - 24px)); margin: 12px auto auto; max-height: 80vh; border: 1px solid var(--ukiyo-role-line); border-radius: 16px; padding: 0; background: var(--ukiyo-role-surface); color: var(--ukiyo-role-text); overflow: hidden }
+@media (min-width: 901px) { dialog { margin: 28px var(--side) auto auto } body:has(.dock.on) dialog { margin-top: 6px } }
+dialog, dialog::backdrop { opacity: 0; transition: opacity .16s, translate .22s var(--ease), display .22s allow-discrete, overlay .22s allow-discrete } dialog { translate: 0 -10px }
+dialog[open] { display: flex; flex-direction: column; translate: 0 } dialog[open], dialog[open]::backdrop { opacity: 1 }
+@starting-style { dialog[open], dialog[open]::backdrop { opacity: 0 } dialog[open] { translate: 0 -10px } }
+dialog::backdrop { background: color-mix(in srgb, var(--ukiyo-role-terminal) 78%, transparent) }
+.ask { display: flex; align-items: center; gap: 14px; padding: 0 20px; border-bottom: 1px solid var(--ukiyo-role-line); color: var(--ukiyo-role-soft) }
+.ask input { flex: 1; min-width: 0; font: 400 17px/1.4 var(--round); color: var(--ukiyo-role-text); background: none; border: 0; padding: 15px 0; appearance: none }
+.ask input::placeholder { color: var(--ukiyo-role-soft); opacity: 1 }
+.ask input::-webkit-search-cancel-button { display: none }
+.ask input:focus-visible { outline: 0 }
+.ask button { font-size: 15px; padding: 6px 0 }
+.hits { overflow-y: auto; padding: 8px; overscroll-behavior: contain }
+.said { padding: 10px 12px; color: var(--ukiyo-role-soft); overflow-wrap: anywhere } .said:empty { display: none }
+.kind { padding: 10px 12px 4px; font-size: 15px; color: var(--ukiyo-role-soft) }
+.hit { display: flex; align-items: center; gap: 14px; min-height: 46px; padding: 5px 12px; border-radius: 9px; cursor: pointer; scroll-margin: 40px 8px }
+.hit[aria-selected=true] { background: var(--ukiyo-role-hover) }
+.hit u { flex: none; width: 28px; height: 28px; border-radius: 6px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ukiyo-role-text) 22%, transparent) }
+.hit span { flex: 1; min-width: 0; line-height: 1.35 } .hit em { font-style: normal; font-size: 15px; color: var(--ukiyo-role-soft); margin-left: 10px }
+.hit i { font-style: normal } .hit kbd { flex: none; font-size: 14px; color: var(--ukiyo-role-soft) }
+
+@media (max-width: 1240px) {
+  .head { gap: 16px } .head p { font-size: 15px }
+  .ports { grid-template-columns: 132px minmax(260px, 1fr) minmax(0, 1.4fr); gap: 0 20px } .pane { padding-left: 20px } .index button { grid-template-columns: 1fr; gap: 0 } .index span { display: none }
+}
+@media (max-width: 900px) {
+  .hero { --r: 29px; --f: clamp(12.6px, 1.1vw + 8.4px, 17px) }
+  .sheet { min-height: 0; padding-bottom: 40px }
+  .head { flex-wrap: wrap; height: auto; padding-top: 20px; gap: 2px 14px }
+  .head p { display: block; width: 100% }
+  .head nav { width: 100%; margin: 14px 0 6px; gap: 18px }
+  .head nav a:not(.repo), .dock a:not(:first-child) { display: none }
+  .head .find { flex: 1; min-width: 0 }
+  .dock { height: 60px; gap: 14px } .dock .find { flex: 1; width: auto; min-width: 0 }
+  .find kbd { display: none }
+  .bar { height: 60px }
+  .set { gap: 13px; font-size: 15px }
+  .pick { margin-left: 0 } .langs { grid-template-columns: repeat(3, auto) } .langs button { padding: 9px 12px }
+  .light { width: auto; gap: 18px }
+  .code { margin-right: 56px }
+  .code .line { padding-left: calc((var(--i) + 2) * 1ch); text-indent: calc((var(--i) + 2) * -1ch) }
+  .code .line::before { display: none }
+  .disc .hx { display: none }
+  .note { position: static; transform: none !important; width: auto; margin: 26px 0 0; text-align: left; text-wrap: wrap }
+  .strip { display: block; position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; background: var(--ukiyo-role-surface); color: var(--ukiyo-role-text); border-top: 1px solid var(--ukiyo-role-line); padding: 14px 18px calc(14px + env(safe-area-inset-bottom)); font-size: 15.5px; line-height: 1.45 }
+  .strip[hidden] { display: none }
+  .star { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); justify-content: space-between }
+  .strip div { display: flex; align-items: center; gap: 10px; margin-bottom: 4px }
+  .strip b { font: 400 21px/1.3 var(--pop) } .strip u { width: 22px; height: 22px; border-radius: 50%; background: var(--c) }
+  .strip button { margin-left: auto; font-size: 16px; padding: 6px 12px; background: var(--ukiyo-role-hover) }
+  .strip p { color: var(--ukiyo-role-soft) }
+  main section { scroll-margin-top: 0; padding-top: 72px }
+  .ports, .one { grid-template-columns: minmax(0, 1fr) }
+  .ports { gap: 14px; min-height: 0 }
+  .kinds { display: flex; gap: 4px; margin: 0 calc(var(--side) * -1); padding: 0 var(--side); overflow-x: auto; scrollbar-width: none } .kinds button { flex: none; gap: 7px } .kinds::-webkit-scrollbar { display: none }
+  .index { max-height: 336px } .index button { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 8px 12px } .index span { display: block }
+  .pane { padding: 18px 0 0 }
+  .creed { padding-top: 88px }
+  .band { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; padding: 0; background: none }
+  .band div { background: linear-gradient(var(--ukiyo-day-role-terminal) 50%, var(--ukiyo-night-role-terminal) 50%); padding: 0 3px }
+  .band button { height: 236px }
+  .slip { height: calc(92px + var(--share) * 70px) } .band button:hover .slip { height: calc(96px + var(--share) * 70px) }
+  .band .hx { font-size: 10.5px; letter-spacing: -.04em } .band .name { font-size: 13px } .band .use { font-size: 11.5px }
+  .steps { grid-template-columns: repeat(6, 1fr) }
+  .one table, .one tbody { display: block } .one tr { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--ukiyo-role-line); padding: 8px 0 } .one tr:has(+ .also) { border: 0; padding-bottom: 0 } .one .also th { display: none } .one td button { margin-left: 0 } .one th { width: 100% } .one td, .one th { border: 0; padding: 3px 18px 3px 0 }
+  footer { margin-top: 80px; padding-top: 110px } footer svg { transform: translateX(calc(50vw - 510px)) }
+}
+@media (min-width: 901px) and (max-width: 1060px) { .head p { display: none } .one { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 374px) {
+  .dock .turn span { display: none } .band div { padding: 0 1px } .band .hx { font-size: 9.5px }
+}
+@media (forced-colors: active) {
+  .hero, .band, .steps, .hit u, .strip u, .turn i { forced-color-adjust: none }
+  .hit[aria-selected=true], .index [aria-pressed=true], .kinds [aria-pressed=true] { outline: 2px solid Highlight; outline-offset: -2px }
+}
+@media (max-width: 480px) { .steps { grid-template-columns: repeat(4, 1fr) } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } *, ::backdrop { transition: none !important } }

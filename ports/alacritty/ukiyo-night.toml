@@ -1,0 +1,48 @@
+# Ukiyo Night. Made by ./build from palette.toml
+[colors.primary]
+background = "#07131c"
+foreground = "#ebe3d2"
+
+[colors.cursor]
+text = "#07131c"
+cursor = "#ecd3c2"
+
+[colors.vi_mode_cursor]
+text = "#07131c"
+cursor = "#ecd386"
+
+[colors.selection]
+text = "#ebe3d2"
+background = "#47493a"
+
+[colors.search.matches]
+foreground = "#07131c"
+background = "#f18a75"
+
+[colors.search.focused_match]
+foreground = "#07131c"
+background = "#ecd386"
+
+[colors.footer_bar]
+foreground = "#ebe3d2"
+background = "#1b3547"
+
+[colors.normal]
+black = "#2a475b"
+red = "#f08069"
+green = "#97cd8c"
+yellow = "#ecd386"
+blue = "#70afe9"
+magenta = "#ffa2c3"
+cyan = "#8dd2c0"
+white = "#b9b1a2"
+
+[colors.bright]
+black = "#556e80"
+red = "#f08069"
+green = "#97cd8c"
+yellow = "#ecd386"
+blue = "#70afe9"
+magenta = "#c5b8ff"
+cyan = "#97e2f8"
+white = "#ebe3d2"
