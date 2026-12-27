@@ -91,6 +91,9 @@ def content(root, source, flavours, words, contrast, forms, fail):
             if not lines[0].startswith("# "):
                 fail(f"ports/{n}/README.md needs a title")
             files = sorted(p.relative_to(root).as_posix() for p in (root / "ports" / n).rglob("*") if p.is_file() and p.name not in ("README.md", ".DS_Store"))
+            # site.js puts these into the page as they are.
+            if any(c in text for text in (lines[0][2:], about, *files) for c in '<>&"'):
+                fail(f"ports/{n}: its title, its line in programs.toml and its file names must be without < > & and \"")
             ports.append({"id": n, "name": lines[0][2:], "group": group, "about": about, "words": more, "how": to_html("\n".join(lines[1:]), f"ports/{n}"), "files": files})
     colours = []
     for n, c in source["colours"].items():
