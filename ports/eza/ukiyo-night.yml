@@ -1,85 +1,85 @@
 # Ukiyo Night. Made by ./build from palette.toml
 colourful: true
 filekinds:
-  normal: { foreground: "#ebe3d2" }
-  symlink: { foreground: "#8dd2c0" }
-  pipe: { foreground: "#eea25e" }
-  block_device: { foreground: "#eea25e" }
-  char_device: { foreground: "#eea25e" }
-  socket: { foreground: "#ffa2c3" }
-  special: { foreground: "#ffa2c3" }
-  executable: { foreground: "#97cd8c" }
-  directory: { foreground: "#f18a75", is_bold: true }
-  mount_point: { foreground: "#f18a75", is_bold: true }
+  normal: { foreground: "#efe5d2" }
+  symlink: { foreground: "#6ae2c0" }
+  pipe: { foreground: "#ff9e4d" }
+  block_device: { foreground: "#ff9e4d" }
+  char_device: { foreground: "#ff9e4d" }
+  socket: { foreground: "#ff9abd" }
+  special: { foreground: "#ff9abd" }
+  executable: { foreground: "#95d873" }
+  directory: { foreground: "#ff8468", is_bold: true }
+  mount_point: { foreground: "#ff8468", is_bold: true }
 perms:
-  user_read: { foreground: "#d5cdbc" }
-  user_write: { foreground: "#ecd386" }
-  user_execute_file: { foreground: "#97cd8c" }
-  user_execute_other: { foreground: "#97cd8c" }
-  group_read: { foreground: "#b9b1a2" }
-  group_write: { foreground: "#ecd386" }
-  group_execute: { foreground: "#97cd8c" }
-  other_read: { foreground: "#738b9d" }
-  other_write: { foreground: "#f08069" }
-  other_execute: { foreground: "#97cd8c" }
-  special_user_file: { foreground: "#ffa2c3" }
-  special_other: { foreground: "#ffa2c3" }
-  attribute: { foreground: "#738b9d" }
+  user_read: { foreground: "#d8ceba" }
+  user_write: { foreground: "#fecb45" }
+  user_execute_file: { foreground: "#95d873" }
+  user_execute_other: { foreground: "#95d873" }
+  group_read: { foreground: "#bfb59f" }
+  group_write: { foreground: "#fecb45" }
+  group_execute: { foreground: "#95d873" }
+  other_read: { foreground: "#6e89b1" }
+  other_write: { foreground: "#ff795b" }
+  other_execute: { foreground: "#95d873" }
+  special_user_file: { foreground: "#ff9abd" }
+  special_other: { foreground: "#ff9abd" }
+  attribute: { foreground: "#6e89b1" }
 size:
-  major: { foreground: "#eea25e" }
-  minor: { foreground: "#eea25e" }
-  number_byte: { foreground: "#b9b1a2" }
-  number_kilo: { foreground: "#b9b1a2" }
-  number_mega: { foreground: "#d5cdbc" }
-  number_giga: { foreground: "#ecd386" }
-  number_huge: { foreground: "#eea25e" }
-  unit_byte: { foreground: "#738b9d" }
-  unit_kilo: { foreground: "#738b9d" }
-  unit_mega: { foreground: "#b9b1a2" }
-  unit_giga: { foreground: "#ecd386" }
-  unit_huge: { foreground: "#eea25e" }
+  major: { foreground: "#ff9e4d" }
+  minor: { foreground: "#ff9e4d" }
+  number_byte: { foreground: "#bfb59f" }
+  number_kilo: { foreground: "#bfb59f" }
+  number_mega: { foreground: "#d8ceba" }
+  number_giga: { foreground: "#fecb45" }
+  number_huge: { foreground: "#ff9e4d" }
+  unit_byte: { foreground: "#6e89b1" }
+  unit_kilo: { foreground: "#6e89b1" }
+  unit_mega: { foreground: "#bfb59f" }
+  unit_giga: { foreground: "#fecb45" }
+  unit_huge: { foreground: "#ff9e4d" }
 users:
-  user_you: { foreground: "#ebe3d2" }
-  user_root: { foreground: "#f08069" }
-  user_other: { foreground: "#eea25e" }
-  group_yours: { foreground: "#b9b1a2" }
-  group_other: { foreground: "#738b9d" }
-  group_root: { foreground: "#f08069" }
+  user_you: { foreground: "#efe5d2" }
+  user_root: { foreground: "#ff795b" }
+  user_other: { foreground: "#ff9e4d" }
+  group_yours: { foreground: "#bfb59f" }
+  group_other: { foreground: "#6e89b1" }
+  group_root: { foreground: "#ff795b" }
 links:
-  normal: { foreground: "#b9b1a2" }
-  multi_link_file: { foreground: "#eea25e" }
+  normal: { foreground: "#bfb59f" }
+  multi_link_file: { foreground: "#ff9e4d" }
 git:
-  new: { foreground: "#97cd8c" }
-  modified: { foreground: "#ecd386" }
-  deleted: { foreground: "#f08069" }
-  renamed: { foreground: "#8dd2c0" }
-  typechange: { foreground: "#ffa2c3" }
-  ignored: { foreground: "#556e80" }
-  conflicted: { foreground: "#eea25e" }
+  new: { foreground: "#95d873" }
+  modified: { foreground: "#fecb45" }
+  deleted: { foreground: "#ff795b" }
+  renamed: { foreground: "#6ae2c0" }
+  typechange: { foreground: "#ff9abd" }
+  ignored: { foreground: "#4b6a97" }
+  conflicted: { foreground: "#ff9e4d" }
 git_repo:
-  branch_main: { foreground: "#ebe3d2" }
-  branch_other: { foreground: "#c5b8ff" }
-  git_clean: { foreground: "#97cd8c" }
-  git_dirty: { foreground: "#ecd386" }
+  branch_main: { foreground: "#efe5d2" }
+  branch_other: { foreground: "#ceb5ff" }
+  git_clean: { foreground: "#95d873" }
+  git_dirty: { foreground: "#fecb45" }
 file_type:
-  image: { foreground: "#ecd386" }
-  video: { foreground: "#c5b8ff" }
-  music: { foreground: "#c5b8ff" }
-  lossless: { foreground: "#c5b8ff" }
-  crypto: { foreground: "#ffa2c3" }
-  document: { foreground: "#70afe9" }
-  compressed: { foreground: "#eea25e" }
-  temp: { foreground: "#738b9d" }
-  compiled: { foreground: "#738b9d" }
-  build: { foreground: "#ecd386" }
-  source: { foreground: "#ebe3d2" }
-punctuation: { foreground: "#556e80" }
-date: { foreground: "#b9b1a2" }
-inode: { foreground: "#738b9d" }
-blocks: { foreground: "#738b9d" }
-octal: { foreground: "#738b9d" }
-flags: { foreground: "#738b9d" }
-control_char: { foreground: "#ffa2c3" }
-broken_symlink: { foreground: "#f08069" }
-broken_path_overlay: { foreground: "#f08069" }
-header: { foreground: "#ecd386", is_bold: true }
+  image: { foreground: "#fecb45" }
+  video: { foreground: "#ceb5ff" }
+  music: { foreground: "#ceb5ff" }
+  lossless: { foreground: "#ceb5ff" }
+  crypto: { foreground: "#ff9abd" }
+  document: { foreground: "#69a6ff" }
+  compressed: { foreground: "#ff9e4d" }
+  temp: { foreground: "#6e89b1" }
+  compiled: { foreground: "#6e89b1" }
+  build: { foreground: "#fecb45" }
+  source: { foreground: "#efe5d2" }
+punctuation: { foreground: "#4b6a97" }
+date: { foreground: "#bfb59f" }
+inode: { foreground: "#6e89b1" }
+blocks: { foreground: "#6e89b1" }
+octal: { foreground: "#6e89b1" }
+flags: { foreground: "#6e89b1" }
+control_char: { foreground: "#ff9abd" }
+broken_symlink: { foreground: "#ff795b" }
+broken_path_overlay: { foreground: "#ff795b" }
+header: { foreground: "#fecb45", is_bold: true }

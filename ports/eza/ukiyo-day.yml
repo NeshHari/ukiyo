@@ -1,85 +1,85 @@
 # Ukiyo Day. Made by ./build from palette.toml
 colourful: true
 filekinds:
-  normal: { foreground: "#2b2830" }
-  symlink: { foreground: "#195b54" }
-  pipe: { foreground: "#a54e2f" }
-  block_device: { foreground: "#a54e2f" }
-  char_device: { foreground: "#a54e2f" }
-  socket: { foreground: "#95366b" }
-  special: { foreground: "#95366b" }
-  executable: { foreground: "#2e7343" }
-  directory: { foreground: "#83305e", is_bold: true }
-  mount_point: { foreground: "#83305e", is_bold: true }
+  normal: { foreground: "#1c1c2c" }
+  symlink: { foreground: "#096558" }
+  pipe: { foreground: "#983803" }
+  block_device: { foreground: "#983803" }
+  char_device: { foreground: "#983803" }
+  socket: { foreground: "#a7135d" }
+  special: { foreground: "#a7135d" }
+  executable: { foreground: "#136b2d" }
+  directory: { foreground: "#931152", is_bold: true }
+  mount_point: { foreground: "#931152", is_bold: true }
 perms:
-  user_read: { foreground: "#423e48" }
-  user_write: { foreground: "#6c5400" }
-  user_execute_file: { foreground: "#2e7343" }
-  user_execute_other: { foreground: "#2e7343" }
-  group_read: { foreground: "#423e48" }
-  group_write: { foreground: "#6c5400" }
-  group_execute: { foreground: "#2e7343" }
-  other_read: { foreground: "#726c76" }
-  other_write: { foreground: "#b3321f" }
-  other_execute: { foreground: "#2e7343" }
-  special_user_file: { foreground: "#95366b" }
-  special_other: { foreground: "#95366b" }
-  attribute: { foreground: "#726c76" }
+  user_read: { foreground: "#393748" }
+  user_write: { foreground: "#886600" }
+  user_execute_file: { foreground: "#136b2d" }
+  user_execute_other: { foreground: "#136b2d" }
+  group_read: { foreground: "#393748" }
+  group_write: { foreground: "#886600" }
+  group_execute: { foreground: "#136b2d" }
+  other_read: { foreground: "#656473" }
+  other_write: { foreground: "#c52904" }
+  other_execute: { foreground: "#136b2d" }
+  special_user_file: { foreground: "#a7135d" }
+  special_other: { foreground: "#a7135d" }
+  attribute: { foreground: "#656473" }
 size:
-  major: { foreground: "#a54e2f" }
-  minor: { foreground: "#a54e2f" }
-  number_byte: { foreground: "#423e48" }
-  number_kilo: { foreground: "#423e48" }
-  number_mega: { foreground: "#423e48" }
-  number_giga: { foreground: "#6c5400" }
-  number_huge: { foreground: "#a54e2f" }
-  unit_byte: { foreground: "#726c76" }
-  unit_kilo: { foreground: "#726c76" }
-  unit_mega: { foreground: "#423e48" }
-  unit_giga: { foreground: "#6c5400" }
-  unit_huge: { foreground: "#a54e2f" }
+  major: { foreground: "#983803" }
+  minor: { foreground: "#983803" }
+  number_byte: { foreground: "#393748" }
+  number_kilo: { foreground: "#393748" }
+  number_mega: { foreground: "#393748" }
+  number_giga: { foreground: "#886600" }
+  number_huge: { foreground: "#983803" }
+  unit_byte: { foreground: "#656473" }
+  unit_kilo: { foreground: "#656473" }
+  unit_mega: { foreground: "#393748" }
+  unit_giga: { foreground: "#886600" }
+  unit_huge: { foreground: "#983803" }
 users:
-  user_you: { foreground: "#2b2830" }
-  user_root: { foreground: "#b3321f" }
-  user_other: { foreground: "#a54e2f" }
-  group_yours: { foreground: "#423e48" }
-  group_other: { foreground: "#726c76" }
-  group_root: { foreground: "#b3321f" }
+  user_you: { foreground: "#1c1c2c" }
+  user_root: { foreground: "#c52904" }
+  user_other: { foreground: "#983803" }
+  group_yours: { foreground: "#393748" }
+  group_other: { foreground: "#656473" }
+  group_root: { foreground: "#c52904" }
 links:
-  normal: { foreground: "#423e48" }
-  multi_link_file: { foreground: "#a54e2f" }
+  normal: { foreground: "#393748" }
+  multi_link_file: { foreground: "#983803" }
 git:
-  new: { foreground: "#2e7343" }
-  modified: { foreground: "#6c5400" }
-  deleted: { foreground: "#b3321f" }
-  renamed: { foreground: "#195b54" }
-  typechange: { foreground: "#95366b" }
-  ignored: { foreground: "#8a848d" }
-  conflicted: { foreground: "#a54e2f" }
+  new: { foreground: "#136b2d" }
+  modified: { foreground: "#886600" }
+  deleted: { foreground: "#c52904" }
+  renamed: { foreground: "#096558" }
+  typechange: { foreground: "#a7135d" }
+  ignored: { foreground: "#7e7d8b" }
+  conflicted: { foreground: "#983803" }
 git_repo:
-  branch_main: { foreground: "#2b2830" }
-  branch_other: { foreground: "#6456b1" }
-  git_clean: { foreground: "#2e7343" }
-  git_dirty: { foreground: "#6c5400" }
+  branch_main: { foreground: "#1c1c2c" }
+  branch_other: { foreground: "#7741bc" }
+  git_clean: { foreground: "#136b2d" }
+  git_dirty: { foreground: "#886600" }
 file_type:
-  image: { foreground: "#6c5400" }
-  video: { foreground: "#6456b1" }
-  music: { foreground: "#6456b1" }
-  lossless: { foreground: "#6456b1" }
-  crypto: { foreground: "#95366b" }
-  document: { foreground: "#28418b" }
-  compressed: { foreground: "#a54e2f" }
-  temp: { foreground: "#726c76" }
-  compiled: { foreground: "#726c76" }
-  build: { foreground: "#6c5400" }
-  source: { foreground: "#2b2830" }
-punctuation: { foreground: "#8a848d" }
-date: { foreground: "#423e48" }
-inode: { foreground: "#726c76" }
-blocks: { foreground: "#726c76" }
-octal: { foreground: "#726c76" }
-flags: { foreground: "#726c76" }
-control_char: { foreground: "#95366b" }
-broken_symlink: { foreground: "#b3321f" }
-broken_path_overlay: { foreground: "#b3321f" }
-header: { foreground: "#b3321f", is_bold: true }
+  image: { foreground: "#886600" }
+  video: { foreground: "#7741bc" }
+  music: { foreground: "#7741bc" }
+  lossless: { foreground: "#7741bc" }
+  crypto: { foreground: "#a7135d" }
+  document: { foreground: "#133daa" }
+  compressed: { foreground: "#983803" }
+  temp: { foreground: "#656473" }
+  compiled: { foreground: "#656473" }
+  build: { foreground: "#886600" }
+  source: { foreground: "#1c1c2c" }
+punctuation: { foreground: "#7e7d8b" }
+date: { foreground: "#393748" }
+inode: { foreground: "#656473" }
+blocks: { foreground: "#656473" }
+octal: { foreground: "#656473" }
+flags: { foreground: "#656473" }
+control_char: { foreground: "#a7135d" }
+broken_symlink: { foreground: "#c52904" }
+broken_path_overlay: { foreground: "#c52904" }
+header: { foreground: "#c52904", is_bold: true }

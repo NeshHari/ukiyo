@@ -1,48 +1,48 @@
 # Ukiyo Night. Made by ./build from palette.toml
 [colors.primary]
-background = "#07131c"
-foreground = "#ebe3d2"
+background = "#041228"
+foreground = "#efe5d2"
 
 [colors.cursor]
-text = "#07131c"
-cursor = "#ecd3c2"
+text = "#041228"
+cursor = "#f4d3c1"
 
 [colors.vi_mode_cursor]
-text = "#07131c"
-cursor = "#ecd386"
+text = "#041228"
+cursor = "#fecb45"
 
 [colors.selection]
-text = "#ebe3d2"
-background = "#47493a"
+text = "#efe5d2"
+background = "#4a4630"
 
 [colors.search.matches]
-foreground = "#07131c"
-background = "#f18a75"
+foreground = "#041228"
+background = "#ff8468"
 
 [colors.search.focused_match]
-foreground = "#07131c"
-background = "#ecd386"
+foreground = "#041228"
+background = "#fecb45"
 
 [colors.footer_bar]
-foreground = "#ebe3d2"
-background = "#1b3547"
+foreground = "#efe5d2"
+background = "#1e3b67"
 
 [colors.normal]
-black = "#2a475b"
-red = "#f08069"
-green = "#97cd8c"
-yellow = "#ecd386"
-blue = "#70afe9"
-magenta = "#ffa2c3"
-cyan = "#8dd2c0"
-white = "#b9b1a2"
+black = "#2f5183"
+red = "#ff795b"
+green = "#95d873"
+yellow = "#fecb45"
+blue = "#69a6ff"
+magenta = "#ff9abd"
+cyan = "#6ae2c0"
+white = "#bfb59f"
 
 [colors.bright]
-black = "#556e80"
-red = "#f08069"
-green = "#97cd8c"
-yellow = "#ecd386"
-blue = "#70afe9"
-magenta = "#c5b8ff"
-cyan = "#97e2f8"
-white = "#ebe3d2"
+black = "#4b6a97"
+red = "#ff795b"
+green = "#95d873"
+yellow = "#fecb45"
+blue = "#69a6ff"
+magenta = "#ceb5ff"
+cyan = "#71e3fe"
+white = "#efe5d2"

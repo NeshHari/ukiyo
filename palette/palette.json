@@ -7,16 +7,16 @@
       "light": false,
       "colours": {
         "hada": {
-          "hex": "#ecd3c2",
+          "hex": "#f4d3c1",
           "rgb": {
-            "r": 236,
+            "r": 244,
             "g": 211,
-            "b": 194
+            "b": 193
           },
           "hsl": {
-            "h": 24,
-            "s": 53,
-            "l": 84
+            "h": 21,
+            "s": 70,
+            "l": 86
           },
           "japanese": "hada",
           "kanji": "肌",
@@ -24,16 +24,16 @@
           "slot": "rosewater"
         },
         "sango": {
-          "hex": "#e4b9ab",
+          "hex": "#f0b3a4",
           "rgb": {
-            "r": 228,
-            "g": 185,
-            "b": 171
+            "r": 240,
+            "g": 179,
+            "b": 164
           },
           "hsl": {
-            "h": 15,
-            "s": 51,
-            "l": 78
+            "h": 12,
+            "s": 72,
+            "l": 79
           },
           "japanese": "sango",
           "kanji": "珊瑚",
@@ -41,16 +41,16 @@
           "slot": "flamingo"
         },
         "sakura": {
-          "hex": "#ffa2c3",
+          "hex": "#ff9abd",
           "rgb": {
             "r": 255,
-            "g": 162,
-            "b": 195
+            "g": 154,
+            "b": 189
           },
           "hsl": {
             "h": 339,
             "s": 100,
-            "l": 82
+            "l": 80
           },
           "japanese": "sakura",
           "kanji": "桜",
@@ -58,16 +58,16 @@
           "slot": "pink"
         },
         "fuji": {
-          "hex": "#c5b8ff",
+          "hex": "#ceb5ff",
           "rgb": {
-            "r": 197,
-            "g": 184,
+            "r": 206,
+            "g": 181,
             "b": 255
           },
           "hsl": {
-            "h": 251,
+            "h": 260,
             "s": 100,
-            "l": 86
+            "l": 85
           },
           "japanese": "fuji",
           "kanji": "藤",
@@ -75,15 +75,15 @@
           "slot": "mauve"
         },
         "shu": {
-          "hex": "#f08069",
+          "hex": "#ff795b",
           "rgb": {
-            "r": 240,
-            "g": 128,
-            "b": 105
+            "r": 255,
+            "g": 121,
+            "b": 91
           },
           "hsl": {
-            "h": 10,
-            "s": 82,
+            "h": 11,
+            "s": 100,
             "l": 68
           },
           "japanese": "shu",
@@ -92,16 +92,16 @@
           "slot": "red"
         },
         "akane": {
-          "hex": "#e3a08f",
+          "hex": "#f19693",
           "rgb": {
-            "r": 227,
-            "g": 160,
-            "b": 143
+            "r": 241,
+            "g": 150,
+            "b": 147
           },
           "hsl": {
-            "h": 12,
-            "s": 60,
-            "l": 73
+            "h": 2,
+            "s": 77,
+            "l": 76
           },
           "japanese": "akane",
           "kanji": "茜",
@@ -109,15 +109,15 @@
           "slot": "maroon"
         },
         "kaki": {
-          "hex": "#eea25e",
+          "hex": "#ff9e4d",
           "rgb": {
-            "r": 238,
-            "g": 162,
-            "b": 94
+            "r": 255,
+            "g": 158,
+            "b": 77
           },
           "hsl": {
-            "h": 28,
-            "s": 81,
+            "h": 27,
+            "s": 100,
             "l": 65
           },
           "japanese": "kaki",
@@ -126,16 +126,16 @@
           "slot": "peach"
         },
         "kincha": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "rgb": {
-            "r": 236,
-            "g": 211,
-            "b": 134
+            "r": 254,
+            "g": 203,
+            "b": 69
           },
           "hsl": {
-            "h": 45,
-            "s": 73,
-            "l": 73
+            "h": 43,
+            "s": 99,
+            "l": 63
           },
           "japanese": "kincha",
           "kanji": "金茶",
@@ -143,16 +143,16 @@
           "slot": "yellow"
         },
         "matcha": {
-          "hex": "#97cd8c",
+          "hex": "#95d873",
           "rgb": {
-            "r": 151,
-            "g": 205,
-            "b": 140
+            "r": 149,
+            "g": 216,
+            "b": 115
           },
           "hsl": {
-            "h": 110,
-            "s": 39,
-            "l": 68
+            "h": 100,
+            "s": 56,
+            "l": 65
           },
           "japanese": "matcha",
           "kanji": "抹茶",
@@ -160,16 +160,16 @@
           "slot": "green"
         },
         "seiji": {
-          "hex": "#8dd2c0",
+          "hex": "#6ae2c0",
           "rgb": {
-            "r": 141,
-            "g": 210,
+            "r": 106,
+            "g": 226,
             "b": 192
           },
           "hsl": {
-            "h": 164,
-            "s": 43,
-            "l": 69
+            "h": 163,
+            "s": 67,
+            "l": 65
           },
           "japanese": "seiji",
           "kanji": "青磁",
@@ -177,16 +177,16 @@
           "slot": "teal"
         },
         "mizu": {
-          "hex": "#97e2f8",
+          "hex": "#71e3fe",
           "rgb": {
-            "r": 151,
-            "g": 226,
-            "b": 248
+            "r": 113,
+            "g": 227,
+            "b": 254
           },
           "hsl": {
-            "h": 194,
-            "s": 87,
-            "l": 78
+            "h": 191,
+            "s": 99,
+            "l": 72
           },
           "japanese": "mizu",
           "kanji": "水",
@@ -194,16 +194,16 @@
           "slot": "sky"
         },
         "hanada": {
-          "hex": "#85c5e5",
+          "hex": "#67c3f7",
           "rgb": {
-            "r": 133,
-            "g": 197,
-            "b": 229
+            "r": 103,
+            "g": 195,
+            "b": 247
           },
           "hsl": {
-            "h": 200,
-            "s": 65,
-            "l": 71
+            "h": 202,
+            "s": 90,
+            "l": 69
           },
           "japanese": "hanada",
           "kanji": "縹",
@@ -211,16 +211,16 @@
           "slot": "sapphire"
         },
         "gunjo": {
-          "hex": "#70afe9",
+          "hex": "#69a6ff",
           "rgb": {
-            "r": 112,
-            "g": 175,
-            "b": 233
+            "r": 105,
+            "g": 166,
+            "b": 255
           },
           "hsl": {
-            "h": 209,
-            "s": 73,
-            "l": 68
+            "h": 216,
+            "s": 100,
+            "l": 71
           },
           "japanese": "gunjō",
           "kanji": "群青",
@@ -228,16 +228,16 @@
           "slot": "blue"
         },
         "kikyo": {
-          "hex": "#c3caee",
+          "hex": "#bac0fd",
           "rgb": {
-            "r": 195,
-            "g": 202,
-            "b": 238
+            "r": 186,
+            "g": 192,
+            "b": 253
           },
           "hsl": {
-            "h": 230,
-            "s": 56,
-            "l": 85
+            "h": 235,
+            "s": 94,
+            "l": 86
           },
           "japanese": "kikyō",
           "kanji": "桔梗",
@@ -245,16 +245,16 @@
           "slot": "lavender"
         },
         "ink1": {
-          "hex": "#ebe3d2",
+          "hex": "#efe5d2",
           "rgb": {
-            "r": 235,
-            "g": 227,
+            "r": 239,
+            "g": 229,
             "b": 210
           },
           "hsl": {
-            "h": 41,
-            "s": 38,
-            "l": 87
+            "h": 39,
+            "s": 48,
+            "l": 88
           },
           "japanese": "washi",
           "kanji": "和紙",
@@ -262,15 +262,15 @@
           "slot": "text"
         },
         "ink2": {
-          "hex": "#d5cdbc",
+          "hex": "#d8ceba",
           "rgb": {
-            "r": 213,
-            "g": 205,
-            "b": 188
+            "r": 216,
+            "g": 206,
+            "b": 186
           },
           "hsl": {
-            "h": 41,
-            "s": 23,
+            "h": 40,
+            "s": 28,
             "l": 79
           },
           "japanese": null,
@@ -279,16 +279,16 @@
           "slot": "subtext1"
         },
         "ink3": {
-          "hex": "#b9b1a2",
+          "hex": "#bfb59f",
           "rgb": {
-            "r": 185,
-            "g": 177,
-            "b": 162
+            "r": 191,
+            "g": 181,
+            "b": 159
           },
           "hsl": {
-            "h": 39,
-            "s": 14,
-            "l": 68
+            "h": 41,
+            "s": 20,
+            "l": 69
           },
           "japanese": null,
           "kanji": null,
@@ -296,16 +296,16 @@
           "slot": "subtext0"
         },
         "mist1": {
-          "hex": "#96a7b4",
+          "hex": "#93a8c6",
           "rgb": {
-            "r": 150,
-            "g": 167,
-            "b": 180
+            "r": 147,
+            "g": 168,
+            "b": 198
           },
           "hsl": {
-            "h": 206,
-            "s": 17,
-            "l": 65
+            "h": 215,
+            "s": 31,
+            "l": 68
           },
           "japanese": null,
           "kanji": null,
@@ -313,16 +313,16 @@
           "slot": "overlay2"
         },
         "mist2": {
-          "hex": "#738b9d",
+          "hex": "#6e89b1",
           "rgb": {
-            "r": 115,
-            "g": 139,
-            "b": 157
+            "r": 110,
+            "g": 137,
+            "b": 177
           },
           "hsl": {
-            "h": 206,
-            "s": 18,
-            "l": 53
+            "h": 216,
+            "s": 30,
+            "l": 56
           },
           "japanese": null,
           "kanji": null,
@@ -330,16 +330,16 @@
           "slot": "overlay1"
         },
         "mist3": {
-          "hex": "#556e80",
+          "hex": "#4b6a97",
           "rgb": {
-            "r": 85,
-            "g": 110,
-            "b": 128
+            "r": 75,
+            "g": 106,
+            "b": 151
           },
           "hsl": {
-            "h": 205,
-            "s": 20,
-            "l": 42
+            "h": 216,
+            "s": 34,
+            "l": 44
           },
           "japanese": null,
           "kanji": null,
@@ -347,16 +347,16 @@
           "slot": "overlay0"
         },
         "layer1": {
-          "hex": "#3e5b70",
+          "hex": "#406499",
           "rgb": {
-            "r": 62,
-            "g": 91,
-            "b": 112
+            "r": 64,
+            "g": 100,
+            "b": 153
           },
           "hsl": {
-            "h": 205,
-            "s": 29,
-            "l": 34
+            "h": 216,
+            "s": 41,
+            "l": 43
           },
           "japanese": null,
           "kanji": null,
@@ -364,16 +364,16 @@
           "slot": "surface2"
         },
         "layer2": {
-          "hex": "#2a475b",
+          "hex": "#2f5183",
           "rgb": {
-            "r": 42,
-            "g": 71,
-            "b": 91
+            "r": 47,
+            "g": 81,
+            "b": 131
           },
           "hsl": {
-            "h": 204,
-            "s": 37,
-            "l": 26
+            "h": 216,
+            "s": 47,
+            "l": 35
           },
           "japanese": null,
           "kanji": null,
@@ -381,16 +381,16 @@
           "slot": "surface1"
         },
         "layer3": {
-          "hex": "#1b3547",
+          "hex": "#1e3b67",
           "rgb": {
-            "r": 27,
-            "g": 53,
-            "b": 71
+            "r": 30,
+            "g": 59,
+            "b": 103
           },
           "hsl": {
-            "h": 205,
-            "s": 45,
-            "l": 19
+            "h": 216,
+            "s": 55,
+            "l": 26
           },
           "japanese": null,
           "kanji": null,
@@ -398,16 +398,16 @@
           "slot": "surface0"
         },
         "ground1": {
-          "hex": "#122634",
+          "hex": "#132c51",
           "rgb": {
-            "r": 18,
-            "g": 38,
-            "b": 52
+            "r": 19,
+            "g": 44,
+            "b": 81
           },
           "hsl": {
-            "h": 205,
-            "s": 49,
-            "l": 14
+            "h": 216,
+            "s": 62,
+            "l": 20
           },
           "japanese": null,
           "kanji": null,
@@ -415,16 +415,16 @@
           "slot": "base"
         },
         "ground2": {
-          "hex": "#0b1c27",
+          "hex": "#091e3b",
           "rgb": {
-            "r": 11,
-            "g": 28,
-            "b": 39
+            "r": 9,
+            "g": 30,
+            "b": 59
           },
           "hsl": {
-            "h": 204,
-            "s": 56,
-            "l": 10
+            "h": 215,
+            "s": 74,
+            "l": 13
           },
           "japanese": null,
           "kanji": null,
@@ -432,16 +432,16 @@
           "slot": "mantle"
         },
         "ground3": {
-          "hex": "#07131c",
+          "hex": "#041228",
           "rgb": {
-            "r": 7,
-            "g": 19,
-            "b": 28
+            "r": 4,
+            "g": 18,
+            "b": 40
           },
           "hsl": {
-            "h": 206,
-            "s": 60,
-            "l": 7
+            "h": 217,
+            "s": 82,
+            "l": 9
           },
           "japanese": "sumi",
           "kanji": "墨",
@@ -451,87 +451,87 @@
       },
       "roles": {
         "ground": {
-          "hex": "#07131c",
+          "hex": "#041228",
           "from": "ground3"
         },
         "terminal": {
-          "hex": "#07131c",
+          "hex": "#041228",
           "from": "ground3"
         },
         "raised": {
-          "hex": "#0b1c27",
+          "hex": "#091e3b",
           "from": "ground2"
         },
         "surface": {
-          "hex": "#122634",
+          "hex": "#132c51",
           "from": "ground1"
         },
         "hover": {
-          "hex": "#1b3547",
+          "hex": "#1e3b67",
           "from": "layer3"
         },
         "line": {
-          "hex": "#2a475b",
+          "hex": "#2f5183",
           "from": "layer2"
         },
         "text": {
-          "hex": "#ebe3d2",
+          "hex": "#efe5d2",
           "from": "ink1"
         },
         "soft": {
-          "hex": "#b9b1a2",
+          "hex": "#bfb59f",
           "from": "ink3"
         },
         "comment": {
-          "hex": "#738b9d",
+          "hex": "#6e89b1",
           "from": "mist2"
         },
         "faint": {
-          "hex": "#556e80",
+          "hex": "#4b6a97",
           "from": "mist3"
         },
         "accent": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "second": {
-          "hex": "#f18a75",
+          "hex": "#ff8468",
           "from": "second_text"
         },
         "on_accent": {
-          "hex": "#07131c",
+          "hex": "#041228",
           "from": "ground3"
         },
         "focus": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "unfocus": {
-          "hex": "#1b3547",
+          "hex": "#1e3b67",
           "from": "layer3"
         },
         "tab": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "tab_rest": {
-          "hex": "#2a475b",
+          "hex": "#2f5183",
           "from": "layer2"
         },
         "urgent": {
-          "hex": "#eea25e",
+          "hex": "#ff9e4d",
           "from": "kaki"
         },
         "error": {
-          "hex": "#f08069",
+          "hex": "#ff795b",
           "from": "shu"
         },
         "warning": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "success": {
-          "hex": "#97cd8c",
+          "hex": "#95d873",
           "from": "matcha"
         },
         "shadow": {
@@ -541,15 +541,15 @@
       },
       "mixes": {
         "second_text": {
-          "hex": "#f18a75",
+          "hex": "#ff8468",
           "rgb": {
-            "r": 241,
-            "g": 138,
-            "b": 117
+            "r": 255,
+            "g": 132,
+            "b": 104
           },
           "hsl": {
-            "h": 10,
-            "s": 82,
+            "h": 11,
+            "s": 100,
             "l": 70
           },
           "of": "shu",
@@ -558,16 +558,16 @@
           "about": "shu, lighter"
         },
         "selected": {
-          "hex": "#47493a",
+          "hex": "#4a4630",
           "rgb": {
-            "r": 71,
-            "g": 73,
-            "b": 58
+            "r": 74,
+            "g": 70,
+            "b": 48
           },
           "hsl": {
-            "h": 68,
-            "s": 11,
-            "l": 26
+            "h": 51,
+            "s": 21,
+            "l": 24
           },
           "of": "ground3",
           "with": "kincha",
@@ -575,15 +575,15 @@
           "about": "selected text"
         },
         "removed": {
-          "hex": "#2c2428",
+          "hex": "#2c2230",
           "rgb": {
             "r": 44,
-            "g": 36,
-            "b": 40
+            "g": 34,
+            "b": 48
           },
           "hsl": {
-            "h": 330,
-            "s": 10,
+            "h": 283,
+            "s": 17,
             "l": 16
           },
           "of": "ground3",
@@ -592,15 +592,15 @@
           "about": "a removed line in a diff"
         },
         "removed_word": {
-          "hex": "#523635",
+          "hex": "#543338",
           "rgb": {
-            "r": 82,
-            "g": 54,
-            "b": 53
+            "r": 84,
+            "g": 51,
+            "b": 56
           },
           "hsl": {
-            "h": 2,
-            "s": 21,
+            "h": 351,
+            "s": 24,
             "l": 26
           },
           "of": "ground3",
@@ -609,16 +609,16 @@
           "about": "the words that were removed"
         },
         "added": {
-          "hex": "#1b2d2c",
+          "hex": "#182e32",
           "rgb": {
-            "r": 27,
-            "g": 45,
-            "b": 44
+            "r": 24,
+            "g": 46,
+            "b": 50
           },
           "hsl": {
-            "h": 177,
-            "s": 25,
-            "l": 14
+            "h": 189,
+            "s": 35,
+            "l": 15
           },
           "of": "ground3",
           "with": "matcha",
@@ -626,15 +626,15 @@
           "about": "an added line in a diff"
         },
         "added_word": {
-          "hex": "#2f473b",
+          "hex": "#2d493d",
           "rgb": {
-            "r": 47,
-            "g": 71,
-            "b": 59
+            "r": 45,
+            "g": 73,
+            "b": 61
           },
           "hsl": {
-            "h": 150,
-            "s": 20,
+            "h": 154,
+            "s": 24,
             "l": 23
           },
           "of": "ground3",
@@ -643,16 +643,16 @@
           "about": "the words that were added"
         },
         "changed": {
-          "hex": "#182c3d",
+          "hex": "#142a4a",
           "rgb": {
-            "r": 24,
-            "g": 44,
-            "b": 61
+            "r": 20,
+            "g": 42,
+            "b": 74
           },
           "hsl": {
-            "h": 208,
-            "s": 44,
-            "l": 17
+            "h": 216,
+            "s": 57,
+            "l": 18
           },
           "of": "ground3",
           "with": "gunjo",
@@ -662,83 +662,83 @@
       },
       "code": {
         "text": {
-          "hex": "#ebe3d2",
+          "hex": "#efe5d2",
           "from": "ink1"
         },
         "parameter": {
-          "hex": "#d5cdbc",
+          "hex": "#d8ceba",
           "from": "ink2"
         },
         "operator": {
-          "hex": "#b9b1a2",
+          "hex": "#bfb59f",
           "from": "ink3"
         },
         "punctuation": {
-          "hex": "#b9b1a2",
+          "hex": "#bfb59f",
           "from": "ink3"
         },
         "comment": {
-          "hex": "#738b9d",
+          "hex": "#6e89b1",
           "from": "comment"
         },
         "keyword": {
-          "hex": "#ffa2c3",
+          "hex": "#ff9abd",
           "from": "sakura"
         },
         "function": {
-          "hex": "#70afe9",
+          "hex": "#69a6ff",
           "from": "gunjo"
         },
         "type": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "string": {
-          "hex": "#97cd8c",
+          "hex": "#95d873",
           "from": "matcha"
         },
         "constant": {
-          "hex": "#eea25e",
+          "hex": "#ff9e4d",
           "from": "kaki"
         },
         "property": {
-          "hex": "#97e2f8",
+          "hex": "#71e3fe",
           "from": "mizu"
         },
         "builtin": {
-          "hex": "#c5b8ff",
+          "hex": "#ceb5ff",
           "from": "fuji"
         },
         "escape": {
-          "hex": "#8dd2c0",
+          "hex": "#6ae2c0",
           "from": "seiji"
         },
         "module": {
-          "hex": "#c3caee",
+          "hex": "#bac0fd",
           "from": "kikyo"
         },
         "heading1": {
-          "hex": "#ecd386",
+          "hex": "#fecb45",
           "from": "kincha"
         },
         "heading2": {
-          "hex": "#eea25e",
+          "hex": "#ff9e4d",
           "from": "kaki"
         },
         "heading3": {
-          "hex": "#97cd8c",
+          "hex": "#95d873",
           "from": "matcha"
         },
         "heading4": {
-          "hex": "#97e2f8",
+          "hex": "#71e3fe",
           "from": "mizu"
         },
         "heading5": {
-          "hex": "#70afe9",
+          "hex": "#69a6ff",
           "from": "gunjo"
         },
         "heading6": {
-          "hex": "#c5b8ff",
+          "hex": "#ceb5ff",
           "from": "fuji"
         }
       }
@@ -748,16 +748,16 @@
       "light": true,
       "colours": {
         "hada": {
-          "hex": "#b1705c",
+          "hex": "#b16148",
           "rgb": {
             "r": 177,
-            "g": 112,
-            "b": 92
+            "g": 97,
+            "b": 72
           },
           "hsl": {
             "h": 14,
-            "s": 35,
-            "l": 53
+            "s": 42,
+            "l": 49
           },
           "japanese": "hada",
           "kanji": "肌",
@@ -765,16 +765,16 @@
           "slot": "rosewater"
         },
         "sango": {
-          "hex": "#ad6457",
+          "hex": "#b05649",
           "rgb": {
-            "r": 173,
-            "g": 100,
-            "b": 87
+            "r": 176,
+            "g": 86,
+            "b": 73
           },
           "hsl": {
-            "h": 9,
-            "s": 34,
-            "l": 51
+            "h": 8,
+            "s": 41,
+            "l": 49
           },
           "japanese": "sango",
           "kanji": "珊瑚",
@@ -782,16 +782,16 @@
           "slot": "flamingo"
         },
         "sakura": {
-          "hex": "#95366b",
+          "hex": "#a7135d",
           "rgb": {
-            "r": 149,
-            "g": 54,
-            "b": 107
+            "r": 167,
+            "g": 19,
+            "b": 93
           },
           "hsl": {
-            "h": 327,
-            "s": 47,
-            "l": 40
+            "h": 330,
+            "s": 80,
+            "l": 36
           },
           "japanese": "sakura",
           "kanji": "桜",
@@ -799,16 +799,16 @@
           "slot": "pink"
         },
         "fuji": {
-          "hex": "#6456b1",
+          "hex": "#7741bc",
           "rgb": {
-            "r": 100,
-            "g": 86,
-            "b": 177
+            "r": 119,
+            "g": 65,
+            "b": 188
           },
           "hsl": {
-            "h": 249,
-            "s": 37,
-            "l": 52
+            "h": 266,
+            "s": 49,
+            "l": 50
           },
           "japanese": "fuji",
           "kanji": "藤",
@@ -816,16 +816,16 @@
           "slot": "mauve"
         },
         "shu": {
-          "hex": "#b3321f",
+          "hex": "#c52904",
           "rgb": {
-            "r": 179,
-            "g": 50,
-            "b": 31
+            "r": 197,
+            "g": 41,
+            "b": 4
           },
           "hsl": {
-            "h": 8,
-            "s": 70,
-            "l": 41
+            "h": 12,
+            "s": 96,
+            "l": 39
           },
           "japanese": "shu",
           "kanji": "朱",
@@ -833,16 +833,16 @@
           "slot": "red"
         },
         "akane": {
-          "hex": "#8d414c",
+          "hex": "#932a37",
           "rgb": {
-            "r": 141,
-            "g": 65,
-            "b": 76
+            "r": 147,
+            "g": 42,
+            "b": 55
           },
           "hsl": {
-            "h": 351,
-            "s": 37,
-            "l": 40
+            "h": 353,
+            "s": 56,
+            "l": 37
           },
           "japanese": "akane",
           "kanji": "茜",
@@ -850,16 +850,16 @@
           "slot": "maroon"
         },
         "kaki": {
-          "hex": "#a54e2f",
+          "hex": "#983803",
           "rgb": {
-            "r": 165,
-            "g": 78,
-            "b": 47
+            "r": 152,
+            "g": 56,
+            "b": 3
           },
           "hsl": {
-            "h": 16,
-            "s": 56,
-            "l": 42
+            "h": 21,
+            "s": 96,
+            "l": 30
           },
           "japanese": "kaki",
           "kanji": "柿",
@@ -867,16 +867,16 @@
           "slot": "peach"
         },
         "kincha": {
-          "hex": "#6c5400",
+          "hex": "#886600",
           "rgb": {
-            "r": 108,
-            "g": 84,
+            "r": 136,
+            "g": 102,
             "b": 0
           },
           "hsl": {
-            "h": 47,
+            "h": 45,
             "s": 100,
-            "l": 21
+            "l": 27
           },
           "japanese": "kincha",
           "kanji": "金茶",
@@ -884,16 +884,16 @@
           "slot": "yellow"
         },
         "matcha": {
-          "hex": "#2e7343",
+          "hex": "#136b2d",
           "rgb": {
-            "r": 46,
-            "g": 115,
-            "b": 67
+            "r": 19,
+            "g": 107,
+            "b": 45
           },
           "hsl": {
             "h": 138,
-            "s": 43,
-            "l": 32
+            "s": 70,
+            "l": 25
           },
           "japanese": "matcha",
           "kanji": "抹茶",
@@ -901,16 +901,16 @@
           "slot": "green"
         },
         "seiji": {
-          "hex": "#195b54",
+          "hex": "#096558",
           "rgb": {
-            "r": 25,
-            "g": 91,
-            "b": 84
+            "r": 9,
+            "g": 101,
+            "b": 88
           },
           "hsl": {
-            "h": 174,
-            "s": 57,
-            "l": 23
+            "h": 172,
+            "s": 84,
+            "l": 22
           },
           "japanese": "seiji",
           "kanji": "青磁",
@@ -918,16 +918,16 @@
           "slot": "teal"
         },
         "mizu": {
-          "hex": "#0c6b8c",
+          "hex": "#006d91",
           "rgb": {
-            "r": 12,
-            "g": 107,
-            "b": 140
+            "r": 0,
+            "g": 109,
+            "b": 145
           },
           "hsl": {
             "h": 195,
-            "s": 84,
-            "l": 30
+            "s": 100,
+            "l": 28
           },
           "japanese": "mizu",
           "kanji": "水",
@@ -935,16 +935,16 @@
           "slot": "sky"
         },
         "hanada": {
-          "hex": "#275577",
+          "hex": "#0e5785",
           "rgb": {
-            "r": 39,
-            "g": 85,
-            "b": 119
+            "r": 14,
+            "g": 87,
+            "b": 133
           },
           "hsl": {
-            "h": 206,
-            "s": 51,
-            "l": 31
+            "h": 203,
+            "s": 81,
+            "l": 29
           },
           "japanese": "hanada",
           "kanji": "縹",
@@ -952,16 +952,16 @@
           "slot": "sapphire"
         },
         "gunjo": {
-          "hex": "#28418b",
+          "hex": "#133daa",
           "rgb": {
-            "r": 40,
-            "g": 65,
-            "b": 139
+            "r": 19,
+            "g": 61,
+            "b": 170
           },
           "hsl": {
-            "h": 225,
-            "s": 55,
-            "l": 35
+            "h": 223,
+            "s": 80,
+            "l": 37
           },
           "japanese": "gunjō",
           "kanji": "群青",
@@ -969,16 +969,16 @@
           "slot": "blue"
         },
         "kikyo": {
-          "hex": "#534f86",
+          "hex": "#504a8f",
           "rgb": {
-            "r": 83,
-            "g": 79,
-            "b": 134
+            "r": 80,
+            "g": 74,
+            "b": 143
           },
           "hsl": {
-            "h": 244,
-            "s": 26,
-            "l": 42
+            "h": 245,
+            "s": 32,
+            "l": 43
           },
           "japanese": "kikyō",
           "kanji": "桔梗",
@@ -986,16 +986,16 @@
           "slot": "lavender"
         },
         "ink1": {
-          "hex": "#2b2830",
+          "hex": "#1c1c2c",
           "rgb": {
-            "r": 43,
-            "g": 40,
-            "b": 48
+            "r": 28,
+            "g": 28,
+            "b": 44
           },
           "hsl": {
-            "h": 262,
-            "s": 9,
-            "l": 17
+            "h": 240,
+            "s": 22,
+            "l": 14
           },
           "japanese": "sumi",
           "kanji": "墨",
@@ -1003,16 +1003,16 @@
           "slot": "text"
         },
         "ink2": {
-          "hex": "#423e48",
+          "hex": "#393748",
           "rgb": {
-            "r": 66,
-            "g": 62,
+            "r": 57,
+            "g": 55,
             "b": 72
           },
           "hsl": {
-            "h": 264,
-            "s": 7,
-            "l": 26
+            "h": 247,
+            "s": 13,
+            "l": 25
           },
           "japanese": null,
           "kanji": null,
@@ -1020,16 +1020,16 @@
           "slot": "subtext1"
         },
         "ink3": {
-          "hex": "#58535e",
+          "hex": "#4f4d5e",
           "rgb": {
-            "r": 88,
-            "g": 83,
+            "r": 79,
+            "g": 77,
             "b": 94
           },
           "hsl": {
-            "h": 267,
-            "s": 6,
-            "l": 35
+            "h": 247,
+            "s": 10,
+            "l": 34
           },
           "japanese": null,
           "kanji": null,
@@ -1037,16 +1037,16 @@
           "slot": "subtext0"
         },
         "mist1": {
-          "hex": "#726c76",
+          "hex": "#656473",
           "rgb": {
-            "r": 114,
-            "g": 108,
-            "b": 118
+            "r": 101,
+            "g": 100,
+            "b": 115
           },
           "hsl": {
-            "h": 276,
-            "s": 4,
-            "l": 44
+            "h": 244,
+            "s": 7,
+            "l": 42
           },
           "japanese": null,
           "kanji": null,
@@ -1054,16 +1054,16 @@
           "slot": "overlay2"
         },
         "mist2": {
-          "hex": "#8a848d",
+          "hex": "#7e7d8b",
           "rgb": {
-            "r": 138,
-            "g": 132,
-            "b": 141
+            "r": 126,
+            "g": 125,
+            "b": 139
           },
           "hsl": {
-            "h": 280,
-            "s": 4,
-            "l": 54
+            "h": 244,
+            "s": 6,
+            "l": 52
           },
           "japanese": null,
           "kanji": null,
@@ -1071,16 +1071,16 @@
           "slot": "overlay1"
         },
         "mist3": {
-          "hex": "#a19ba1",
+          "hex": "#9593a1",
           "rgb": {
-            "r": 161,
-            "g": 155,
+            "r": 149,
+            "g": 147,
             "b": 161
           },
           "hsl": {
-            "h": 300,
-            "s": 3,
-            "l": 62
+            "h": 249,
+            "s": 7,
+            "l": 60
           },
           "japanese": null,
           "kanji": null,
@@ -1088,16 +1088,16 @@
           "slot": "overlay0"
         },
         "layer1": {
-          "hex": "#bbb3a8",
+          "hex": "#bda989",
           "rgb": {
-            "r": 187,
-            "g": 179,
-            "b": 168
+            "r": 189,
+            "g": 169,
+            "b": 137
           },
           "hsl": {
-            "h": 35,
-            "s": 12,
-            "l": 70
+            "h": 37,
+            "s": 28,
+            "l": 64
           },
           "japanese": null,
           "kanji": null,
@@ -1105,16 +1105,16 @@
           "slot": "surface2"
         },
         "layer2": {
-          "hex": "#cdc5b7",
+          "hex": "#d0bea1",
           "rgb": {
-            "r": 205,
-            "g": 197,
-            "b": 183
+            "r": 208,
+            "g": 190,
+            "b": 161
           },
           "hsl": {
-            "h": 38,
-            "s": 18,
-            "l": 76
+            "h": 37,
+            "s": 33,
+            "l": 72
           },
           "japanese": null,
           "kanji": null,
@@ -1122,16 +1122,16 @@
           "slot": "surface1"
         },
         "layer3": {
-          "hex": "#ddd5c6",
+          "hex": "#e2d4bc",
           "rgb": {
-            "r": 221,
-            "g": 213,
-            "b": 198
+            "r": 226,
+            "g": 212,
+            "b": 188
           },
           "hsl": {
-            "h": 39,
-            "s": 25,
-            "l": 82
+            "h": 38,
+            "s": 40,
+            "l": 81
           },
           "japanese": null,
           "kanji": null,
@@ -1139,16 +1139,16 @@
           "slot": "surface0"
         },
         "ground1": {
-          "hex": "#f3ecdf",
+          "hex": "#f7efde",
           "rgb": {
-            "r": 243,
-            "g": 236,
-            "b": 223
+            "r": 247,
+            "g": 239,
+            "b": 222
           },
           "hsl": {
-            "h": 39,
-            "s": 45,
-            "l": 91
+            "h": 41,
+            "s": 61,
+            "l": 92
           },
           "japanese": "washi",
           "kanji": "和紙",
@@ -1156,16 +1156,16 @@
           "slot": "base"
         },
         "ground2": {
-          "hex": "#ebe3d4",
+          "hex": "#eee3cf",
           "rgb": {
-            "r": 235,
+            "r": 238,
             "g": 227,
-            "b": 212
+            "b": 207
           },
           "hsl": {
             "h": 39,
-            "s": 37,
-            "l": 88
+            "s": 48,
+            "l": 87
           },
           "japanese": null,
           "kanji": null,
@@ -1173,16 +1173,16 @@
           "slot": "mantle"
         },
         "ground3": {
-          "hex": "#e2d9c8",
+          "hex": "#e4d6bd",
           "rgb": {
-            "r": 226,
-            "g": 217,
-            "b": 200
+            "r": 228,
+            "g": 214,
+            "b": 189
           },
           "hsl": {
-            "h": 39,
-            "s": 31,
-            "l": 84
+            "h": 38,
+            "s": 42,
+            "l": 82
           },
           "japanese": null,
           "kanji": null,
@@ -1192,106 +1192,106 @@
       },
       "roles": {
         "ground": {
-          "hex": "#f3ecdf",
+          "hex": "#f7efde",
           "from": "ground1"
         },
         "terminal": {
-          "hex": "#faf6ee",
+          "hex": "#fdf9f0",
           "from": null
         },
         "raised": {
-          "hex": "#ebe3d4",
+          "hex": "#eee3cf",
           "from": "ground2"
         },
         "surface": {
-          "hex": "#faf6ee",
+          "hex": "#fdf9f0",
           "from": null
         },
         "hover": {
-          "hex": "#ddd5c6",
+          "hex": "#e2d4bc",
           "from": "layer3"
         },
         "line": {
-          "hex": "#cdc5b7",
+          "hex": "#d0bea1",
           "from": "layer2"
         },
         "text": {
-          "hex": "#2b2830",
+          "hex": "#1c1c2c",
           "from": "ink1"
         },
         "soft": {
-          "hex": "#423e48",
+          "hex": "#393748",
           "from": "ink2"
         },
         "comment": {
-          "hex": "#726c76",
+          "hex": "#656473",
           "from": "mist1"
         },
         "faint": {
-          "hex": "#8a848d",
+          "hex": "#7e7d8b",
           "from": "mist2"
         },
         "accent": {
-          "hex": "#b3321f",
+          "hex": "#c52904",
           "from": "shu"
         },
         "second": {
-          "hex": "#83305e",
+          "hex": "#931152",
           "from": "second_text"
         },
         "on_accent": {
-          "hex": "#f3ecdf",
+          "hex": "#f7efde",
           "from": "ground1"
         },
         "focus": {
-          "hex": "#b3321f",
+          "hex": "#c52904",
           "from": "shu"
         },
         "unfocus": {
-          "hex": "#ddd5c6",
+          "hex": "#e2d4bc",
           "from": "layer3"
         },
         "tab": {
-          "hex": "#6c5400",
+          "hex": "#886600",
           "from": "kincha"
         },
         "tab_rest": {
-          "hex": "#cdc5b7",
+          "hex": "#d0bea1",
           "from": "layer2"
         },
         "urgent": {
-          "hex": "#a54e2f",
+          "hex": "#983803",
           "from": "kaki"
         },
         "error": {
-          "hex": "#b3321f",
+          "hex": "#c52904",
           "from": "shu"
         },
         "warning": {
-          "hex": "#6c5400",
+          "hex": "#886600",
           "from": "kincha"
         },
         "success": {
-          "hex": "#2e7343",
+          "hex": "#136b2d",
           "from": "matcha"
         },
         "shadow": {
-          "hex": "#2b2830",
+          "hex": "#1c1c2c",
           "from": "ink1"
         }
       },
       "mixes": {
         "second_text": {
-          "hex": "#83305e",
+          "hex": "#931152",
           "rgb": {
-            "r": 131,
-            "g": 48,
-            "b": 94
+            "r": 147,
+            "g": 17,
+            "b": 82
           },
           "hsl": {
-            "h": 327,
-            "s": 46,
-            "l": 35
+            "h": 330,
+            "s": 79,
+            "l": 32
           },
           "of": "sakura",
           "with": "#000000",
@@ -1299,103 +1299,103 @@
           "about": "sakura, darker"
         },
         "selected": {
-          "hex": "#e6bfb4",
+          "hex": "#edbfae",
           "rgb": {
-            "r": 230,
+            "r": 237,
             "g": 191,
-            "b": 180
+            "b": 174
           },
           "hsl": {
-            "h": 13,
-            "s": 50,
-            "l": 80
+            "h": 16,
+            "s": 64,
+            "l": 81
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "shu",
           "share": 0.28,
           "about": "selected text"
         },
         "removed": {
-          "hex": "#efd7cd",
+          "hex": "#f4d8ca",
           "rgb": {
-            "r": 239,
-            "g": 215,
-            "b": 205
+            "r": 244,
+            "g": 216,
+            "b": 202
           },
           "hsl": {
-            "h": 18,
-            "s": 52,
+            "h": 20,
+            "s": 66,
             "l": 87
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "shu",
           "share": 0.16,
           "about": "a removed line in a diff"
         },
         "removed_word": {
-          "hex": "#e3b7ac",
+          "hex": "#ebb6a4",
           "rgb": {
-            "r": 227,
-            "g": 183,
-            "b": 172
+            "r": 235,
+            "g": 182,
+            "b": 164
           },
           "hsl": {
-            "h": 12,
-            "s": 50,
+            "h": 15,
+            "s": 64,
             "l": 78
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "shu",
           "share": 0.32,
           "about": "the words that were removed"
         },
         "added": {
-          "hex": "#dde4d6",
+          "hex": "#dce5d5",
           "rgb": {
-            "r": 221,
-            "g": 228,
-            "b": 214
+            "r": 220,
+            "g": 229,
+            "b": 213
           },
           "hsl": {
-            "h": 90,
-            "s": 21,
+            "h": 94,
+            "s": 24,
             "l": 87
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "matcha",
           "share": 0.14,
           "about": "an added line in a diff"
         },
         "added_word": {
-          "hex": "#c1d1be",
+          "hex": "#bbd1b9",
           "rgb": {
-            "r": 193,
+            "r": 187,
             "g": 209,
-            "b": 190
+            "b": 185
           },
           "hsl": {
-            "h": 111,
-            "s": 17,
-            "l": 78
+            "h": 115,
+            "s": 21,
+            "l": 77
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "matcha",
           "share": 0.28,
           "about": "the words that were added"
         },
         "changed": {
-          "hex": "#d8d9de",
+          "hex": "#d8dbe5",
           "rgb": {
             "r": 216,
-            "g": 217,
-            "b": 222
+            "g": 219,
+            "b": 229
           },
           "hsl": {
-            "h": 230,
-            "s": 8,
-            "l": 86
+            "h": 226,
+            "s": 20,
+            "l": 87
           },
-          "of": "#faf6ee",
+          "of": "#fdf9f0",
           "with": "gunjo",
           "share": 0.16,
           "about": "a changed line in a diff"
@@ -1403,83 +1403,83 @@
       },
       "code": {
         "text": {
-          "hex": "#2b2830",
+          "hex": "#1c1c2c",
           "from": "ink1"
         },
         "parameter": {
-          "hex": "#423e48",
+          "hex": "#393748",
           "from": "ink2"
         },
         "operator": {
-          "hex": "#58535e",
+          "hex": "#4f4d5e",
           "from": "ink3"
         },
         "punctuation": {
-          "hex": "#58535e",
+          "hex": "#4f4d5e",
           "from": "ink3"
         },
         "comment": {
-          "hex": "#726c76",
+          "hex": "#656473",
           "from": "comment"
         },
         "keyword": {
-          "hex": "#95366b",
+          "hex": "#a7135d",
           "from": "sakura"
         },
         "function": {
-          "hex": "#28418b",
+          "hex": "#133daa",
           "from": "gunjo"
         },
         "type": {
-          "hex": "#6c5400",
+          "hex": "#886600",
           "from": "kincha"
         },
         "string": {
-          "hex": "#2e7343",
+          "hex": "#136b2d",
           "from": "matcha"
         },
         "constant": {
-          "hex": "#a54e2f",
+          "hex": "#983803",
           "from": "kaki"
         },
         "property": {
-          "hex": "#0c6b8c",
+          "hex": "#006d91",
           "from": "mizu"
         },
         "builtin": {
-          "hex": "#6456b1",
+          "hex": "#7741bc",
           "from": "fuji"
         },
         "escape": {
-          "hex": "#195b54",
+          "hex": "#096558",
           "from": "seiji"
         },
         "module": {
-          "hex": "#534f86",
+          "hex": "#504a8f",
           "from": "kikyo"
         },
         "heading1": {
-          "hex": "#6c5400",
+          "hex": "#886600",
           "from": "kincha"
         },
         "heading2": {
-          "hex": "#a54e2f",
+          "hex": "#983803",
           "from": "kaki"
         },
         "heading3": {
-          "hex": "#2e7343",
+          "hex": "#136b2d",
           "from": "matcha"
         },
         "heading4": {
-          "hex": "#0c6b8c",
+          "hex": "#006d91",
           "from": "mizu"
         },
         "heading5": {
-          "hex": "#28418b",
+          "hex": "#133daa",
           "from": "gunjo"
         },
         "heading6": {
-          "hex": "#6456b1",
+          "hex": "#7741bc",
           "from": "fuji"
         }
       }

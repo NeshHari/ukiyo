@@ -1,33 +1,33 @@
 # name: 'Ukiyo Day'
-# preferred_background: faf6ee
+# preferred_background: fdf9f0
 # Made by ./build from palette.toml
 
-fish_color_normal 2b2830
-fish_color_command 28418b
-fish_color_keyword 6456b1
-fish_color_param 423e48
-fish_color_option 195b54
-fish_color_quote 2e7343
-fish_color_redirection 95366b
-fish_color_end a54e2f
-fish_color_error b3321f
-fish_color_comment 726c76
-fish_color_operator 95366b
-fish_color_escape 95366b
-fish_color_autosuggestion 8a848d
-fish_color_cancel b3321f
-fish_color_cwd b3321f
-fish_color_cwd_root b3321f
-fish_color_user 195b54
-fish_color_host 28418b
-fish_color_host_remote a54e2f
-fish_color_status b3321f
+fish_color_normal 1c1c2c
+fish_color_command 133daa
+fish_color_keyword 7741bc
+fish_color_param 393748
+fish_color_option 096558
+fish_color_quote 136b2d
+fish_color_redirection a7135d
+fish_color_end 983803
+fish_color_error c52904
+fish_color_comment 656473
+fish_color_operator a7135d
+fish_color_escape a7135d
+fish_color_autosuggestion 7e7d8b
+fish_color_cancel c52904
+fish_color_cwd c52904
+fish_color_cwd_root c52904
+fish_color_user 096558
+fish_color_host 133daa
+fish_color_host_remote 983803
+fish_color_status c52904
 fish_color_valid_path --underline
-fish_color_selection --background=e6bfb4
-fish_color_search_match --background=e6bfb4
-fish_color_history_current b3321f --bold
-fish_pager_color_progress 726c76
-fish_pager_color_prefix b3321f --bold
-fish_pager_color_completion 2b2830
-fish_pager_color_description 726c76
-fish_pager_color_selected_background --background=ddd5c6
+fish_color_selection --background=edbfae
+fish_color_search_match --background=edbfae
+fish_color_history_current c52904 --bold
+fish_pager_color_progress 656473
+fish_pager_color_prefix c52904 --bold
+fish_pager_color_completion 1c1c2c
+fish_pager_color_description 656473
+fish_pager_color_selected_background --background=e2d4bc

@@ -1,17 +1,17 @@
 # Ukiyo Night. Made by ./build from palette.toml
 [style.description]
-foreground = { rgb = { r = 235, g = 227, b = 210 } }
+foreground = { rgb = { r = 239, g = 229, b = 210 } }
 
 [style.command_name]
-foreground = { rgb = { r = 236, g = 211, b = 134 } }
+foreground = { rgb = { r = 254, g = 203, b = 69 } }
 bold = true
 
 [style.example_text]
-foreground = { rgb = { r = 185, g = 177, b = 162 } }
+foreground = { rgb = { r = 191, g = 181, b = 159 } }
 
 [style.example_code]
-foreground = { rgb = { r = 112, g = 175, b = 233 } }
+foreground = { rgb = { r = 105, g = 166, b = 255 } }
 
 [style.example_variable]
-foreground = { rgb = { r = 241, g = 138, b = 117 } }
+foreground = { rgb = { r = 255, g = 132, b = 104 } }
 italic = true

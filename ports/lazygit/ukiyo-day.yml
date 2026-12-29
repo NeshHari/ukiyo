@@ -1,17 +1,17 @@
 # Ukiyo Day. Made by ./build from palette.toml
 gui:
   theme:
-    activeBorderColor: ["#b3321f", "bold"]
-    inactiveBorderColor: ["#8a848d"]
-    searchingActiveBorderColor: ["#83305e", "bold"]
-    optionsTextColor: ["#83305e"]
-    selectedLineBgColor: ["#ddd5c6"]
-    inactiveViewSelectedLineBgColor: ["#ebe3d4"]
-    cherryPickedCommitFgColor: ["#f3ecdf"]
-    cherryPickedCommitBgColor: ["#2e7343"]
-    markedBaseCommitFgColor: ["#f3ecdf"]
-    markedBaseCommitBgColor: ["#6c5400"]
-    unstagedChangesColor: ["#b3321f"]
-    defaultFgColor: ["#2b2830"]
+    activeBorderColor: ["#c52904", "bold"]
+    inactiveBorderColor: ["#7e7d8b"]
+    searchingActiveBorderColor: ["#931152", "bold"]
+    optionsTextColor: ["#931152"]
+    selectedLineBgColor: ["#e2d4bc"]
+    inactiveViewSelectedLineBgColor: ["#eee3cf"]
+    cherryPickedCommitFgColor: ["#f7efde"]
+    cherryPickedCommitBgColor: ["#136b2d"]
+    markedBaseCommitFgColor: ["#f7efde"]
+    markedBaseCommitBgColor: ["#886600"]
+    unstagedChangesColor: ["#c52904"]
+    defaultFgColor: ["#1c1c2c"]
   authorColors:
-    "*": "#6456b1"
+    "*": "#7741bc"

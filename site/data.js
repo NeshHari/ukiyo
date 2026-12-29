@@ -432,36 +432,36 @@ window.UKIYO = {
    "hue": true,
    "used": [],
    "night": {
-    "hex": "#ecd3c2",
+    "hex": "#f4d3c1",
     "rgb": {
-     "r": 236,
+     "r": 244,
      "g": 211,
-     "b": 194
+     "b": 193
     },
     "hsl": {
-     "h": 24,
-     "s": 53,
-     "l": 84
+     "h": 21,
+     "s": 70,
+     "l": 86
     },
-    "contrast": 13.1,
+    "contrast": 13.3,
     "japanese": "hada",
     "kanji": "肌",
     "about": "skin; the cursor",
     "roles": []
    },
    "day": {
-    "hex": "#b1705c",
+    "hex": "#b16148",
     "rgb": {
      "r": 177,
-     "g": 112,
-     "b": 92
+     "g": 97,
+     "b": 72
     },
     "hsl": {
      "h": 14,
-     "s": 35,
-     "l": 53
+     "s": 42,
+     "l": 49
     },
-    "contrast": 3.64,
+    "contrast": 4.27,
     "japanese": "hada",
     "kanji": "肌",
     "about": "skin; the cursor",
@@ -474,36 +474,36 @@ window.UKIYO = {
    "hue": true,
    "used": [],
    "night": {
-    "hex": "#e4b9ab",
+    "hex": "#f0b3a4",
     "rgb": {
-     "r": 228,
-     "g": 185,
-     "b": 171
+     "r": 240,
+     "g": 179,
+     "b": 164
     },
     "hsl": {
-     "h": 15,
-     "s": 51,
-     "l": 78
+     "h": 12,
+     "s": 72,
+     "l": 79
     },
-    "contrast": 10.56,
+    "contrast": 10.41,
     "japanese": "sango",
     "kanji": "珊瑚",
     "about": "coral",
     "roles": []
    },
    "day": {
-    "hex": "#ad6457",
+    "hex": "#b05649",
     "rgb": {
-     "r": 173,
-     "g": 100,
-     "b": 87
+     "r": 176,
+     "g": 86,
+     "b": 73
     },
     "hsl": {
-     "h": 9,
-     "s": 34,
-     "l": 51
+     "h": 8,
+     "s": 41,
+     "l": 49
     },
-    "contrast": 4.11,
+    "contrast": 4.67,
     "japanese": "sango",
     "kanji": "珊瑚",
     "about": "coral",
@@ -518,36 +518,36 @@ window.UKIYO = {
     "keyword"
    ],
    "night": {
-    "hex": "#ffa2c3",
+    "hex": "#ff9abd",
     "rgb": {
      "r": 255,
-     "g": 162,
-     "b": 195
+     "g": 154,
+     "b": 189
     },
     "hsl": {
      "h": 339,
      "s": 100,
-     "l": 82
+     "l": 80
     },
-    "contrast": 10.01,
+    "contrast": 9.45,
     "japanese": "sakura",
     "kanji": "桜",
     "about": "cherry blossom",
     "roles": []
    },
    "day": {
-    "hex": "#95366b",
+    "hex": "#a7135d",
     "rgb": {
-     "r": 149,
-     "g": 54,
-     "b": 107
+     "r": 167,
+     "g": 19,
+     "b": 93
     },
     "hsl": {
-     "h": 327,
-     "s": 47,
-     "l": 40
+     "h": 330,
+     "s": 80,
+     "l": 36
     },
-    "contrast": 6.45,
+    "contrast": 6.9,
     "japanese": "sakura",
     "kanji": "桜",
     "about": "cherry blossom",
@@ -562,36 +562,36 @@ window.UKIYO = {
     "builtin"
    ],
    "night": {
-    "hex": "#c5b8ff",
+    "hex": "#ceb5ff",
     "rgb": {
-     "r": 197,
-     "g": 184,
+     "r": 206,
+     "g": 181,
      "b": 255
     },
     "hsl": {
-     "h": 251,
+     "h": 260,
      "s": 100,
-     "l": 86
+     "l": 85
     },
-    "contrast": 10.43,
+    "contrast": 10.4,
     "japanese": "fuji",
     "kanji": "藤",
     "about": "wisteria",
     "roles": []
    },
    "day": {
-    "hex": "#6456b1",
+    "hex": "#7741bc",
     "rgb": {
-     "r": 100,
-     "g": 86,
-     "b": 177
+     "r": 119,
+     "g": 65,
+     "b": 188
     },
     "hsl": {
-     "h": 249,
-     "s": 37,
-     "l": 52
+     "h": 266,
+     "s": 49,
+     "l": 50
     },
-    "contrast": 5.55,
+    "contrast": 6.11,
     "japanese": "fuji",
     "kanji": "藤",
     "about": "wisteria",
@@ -604,18 +604,18 @@ window.UKIYO = {
    "hue": true,
    "used": [],
    "night": {
-    "hex": "#f08069",
+    "hex": "#ff795b",
     "rgb": {
-     "r": 240,
-     "g": 128,
-     "b": 105
+     "r": 255,
+     "g": 121,
+     "b": 91
     },
     "hsl": {
-     "h": 10,
-     "s": 82,
+     "h": 11,
+     "s": 100,
      "l": 68
     },
-    "contrast": 7.14,
+    "contrast": 7.25,
     "japanese": "shu",
     "kanji": "朱",
     "about": "vermilion",
@@ -624,18 +624,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#b3321f",
+    "hex": "#c52904",
     "rgb": {
-     "r": 179,
-     "g": 50,
-     "b": 31
+     "r": 197,
+     "g": 41,
+     "b": 4
     },
     "hsl": {
-     "h": 8,
-     "s": 70,
-     "l": 41
+     "h": 12,
+     "s": 96,
+     "l": 39
     },
-    "contrast": 5.74,
+    "contrast": 5.41,
     "japanese": "shu",
     "kanji": "朱",
     "about": "vermilion",
@@ -652,36 +652,36 @@ window.UKIYO = {
    "hue": true,
    "used": [],
    "night": {
-    "hex": "#e3a08f",
+    "hex": "#f19693",
     "rgb": {
-     "r": 227,
-     "g": 160,
-     "b": 143
+     "r": 241,
+     "g": 150,
+     "b": 147
     },
     "hsl": {
-     "h": 12,
-     "s": 60,
-     "l": 73
+     "h": 2,
+     "s": 77,
+     "l": 76
     },
-    "contrast": 8.66,
+    "contrast": 8.48,
     "japanese": "akane",
     "kanji": "茜",
     "about": "madder root",
     "roles": []
    },
    "day": {
-    "hex": "#8d414c",
+    "hex": "#932a37",
     "rgb": {
-     "r": 141,
-     "g": 65,
-     "b": 76
+     "r": 147,
+     "g": 42,
+     "b": 55
     },
     "hsl": {
-     "h": 351,
-     "s": 37,
-     "l": 40
+     "h": 353,
+     "s": 56,
+     "l": 37
     },
-    "contrast": 6.5,
+    "contrast": 7.6,
     "japanese": "akane",
     "kanji": "茜",
     "about": "madder root",
@@ -696,18 +696,18 @@ window.UKIYO = {
     "constant"
    ],
    "night": {
-    "hex": "#eea25e",
+    "hex": "#ff9e4d",
     "rgb": {
-     "r": 238,
-     "g": 162,
-     "b": 94
+     "r": 255,
+     "g": 158,
+     "b": 77
     },
     "hsl": {
-     "h": 28,
-     "s": 81,
+     "h": 27,
+     "s": 100,
      "l": 65
     },
-    "contrast": 8.9,
+    "contrast": 9.13,
     "japanese": "kaki",
     "kanji": "柿",
     "about": "persimmon",
@@ -716,18 +716,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#a54e2f",
+    "hex": "#983803",
     "rgb": {
-     "r": 165,
-     "g": 78,
-     "b": 47
+     "r": 152,
+     "g": 56,
+     "b": 3
     },
     "hsl": {
-     "h": 16,
-     "s": 56,
-     "l": 42
+     "h": 21,
+     "s": 96,
+     "l": 30
     },
-    "contrast": 5.22,
+    "contrast": 6.88,
     "japanese": "kaki",
     "kanji": "柿",
     "about": "persimmon",
@@ -744,18 +744,18 @@ window.UKIYO = {
     "type"
    ],
    "night": {
-    "hex": "#ecd386",
+    "hex": "#fecb45",
     "rgb": {
-     "r": 236,
-     "g": 211,
-     "b": 134
+     "r": 254,
+     "g": 203,
+     "b": 69
     },
     "hsl": {
-     "h": 45,
-     "s": 73,
-     "l": 73
+     "h": 43,
+     "s": 99,
+     "l": 63
     },
-    "contrast": 12.71,
+    "contrast": 12.33,
     "japanese": "kincha",
     "kanji": "金茶",
     "about": "old gold",
@@ -767,18 +767,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#6c5400",
+    "hex": "#886600",
     "rgb": {
-     "r": 108,
-     "g": 84,
+     "r": 136,
+     "g": 102,
      "b": 0
     },
     "hsl": {
-     "h": 47,
+     "h": 45,
      "s": 100,
-     "l": 21
+     "l": 27
     },
-    "contrast": 6.7,
+    "contrast": 5.06,
     "japanese": "kincha",
     "kanji": "金茶",
     "about": "old gold",
@@ -796,18 +796,18 @@ window.UKIYO = {
     "string"
    ],
    "night": {
-    "hex": "#97cd8c",
+    "hex": "#95d873",
     "rgb": {
-     "r": 151,
-     "g": 205,
-     "b": 140
+     "r": 149,
+     "g": 216,
+     "b": 115
     },
     "hsl": {
-     "h": 110,
-     "s": 39,
-     "l": 68
+     "h": 100,
+     "s": 56,
+     "l": 65
     },
-    "contrast": 10.21,
+    "contrast": 11.0,
     "japanese": "matcha",
     "kanji": "抹茶",
     "about": "powdered green tea",
@@ -816,18 +816,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#2e7343",
+    "hex": "#136b2d",
     "rgb": {
-     "r": 46,
-     "g": 115,
-     "b": 67
+     "r": 19,
+     "g": 107,
+     "b": 45
     },
     "hsl": {
      "h": 138,
-     "s": 43,
-     "l": 32
+     "s": 70,
+     "l": 25
     },
-    "contrast": 5.33,
+    "contrast": 6.3,
     "japanese": "matcha",
     "kanji": "抹茶",
     "about": "powdered green tea",
@@ -844,36 +844,36 @@ window.UKIYO = {
     "escape"
    ],
    "night": {
-    "hex": "#8dd2c0",
+    "hex": "#6ae2c0",
     "rgb": {
-     "r": 141,
-     "g": 210,
+     "r": 106,
+     "g": 226,
      "b": 192
     },
     "hsl": {
-     "h": 164,
-     "s": 43,
-     "l": 69
+     "h": 163,
+     "s": 67,
+     "l": 65
     },
-    "contrast": 10.82,
+    "contrast": 11.8,
     "japanese": "seiji",
     "kanji": "青磁",
     "about": "celadon",
     "roles": []
    },
    "day": {
-    "hex": "#195b54",
+    "hex": "#096558",
     "rgb": {
-     "r": 25,
-     "g": 91,
-     "b": 84
+     "r": 9,
+     "g": 101,
+     "b": 88
     },
     "hsl": {
-     "h": 174,
-     "s": 57,
-     "l": 23
+     "h": 172,
+     "s": 84,
+     "l": 22
     },
-    "contrast": 7.3,
+    "contrast": 6.63,
     "japanese": "seiji",
     "kanji": "青磁",
     "about": "celadon",
@@ -888,36 +888,36 @@ window.UKIYO = {
     "property"
    ],
    "night": {
-    "hex": "#97e2f8",
+    "hex": "#71e3fe",
     "rgb": {
-     "r": 151,
-     "g": 226,
-     "b": 248
+     "r": 113,
+     "g": 227,
+     "b": 254
     },
     "hsl": {
-     "h": 194,
-     "s": 87,
-     "l": 78
+     "h": 191,
+     "s": 99,
+     "l": 72
     },
-    "contrast": 13.0,
+    "contrast": 12.58,
     "japanese": "mizu",
     "kanji": "水",
     "about": "water",
     "roles": []
    },
    "day": {
-    "hex": "#0c6b8c",
+    "hex": "#006d91",
     "rgb": {
-     "r": 12,
-     "g": 107,
-     "b": 140
+     "r": 0,
+     "g": 109,
+     "b": 145
     },
     "hsl": {
      "h": 195,
-     "s": 84,
-     "l": 30
+     "s": 100,
+     "l": 28
     },
-    "contrast": 5.57,
+    "contrast": 5.55,
     "japanese": "mizu",
     "kanji": "水",
     "about": "water",
@@ -930,34 +930,34 @@ window.UKIYO = {
    "hue": true,
    "used": [],
    "night": {
-    "hex": "#85c5e5",
+    "hex": "#67c3f7",
     "rgb": {
-     "r": 133,
-     "g": 197,
-     "b": 229
+     "r": 103,
+     "g": 195,
+     "b": 247
     },
     "hsl": {
-     "h": 200,
-     "s": 65,
-     "l": 71
+     "h": 202,
+     "s": 90,
+     "l": 69
     },
-    "contrast": 9.93,
+    "contrast": 9.55,
     "japanese": "hanada",
     "kanji": "縹",
     "about": "indigo blue",
     "roles": []
    },
    "day": {
-    "hex": "#275577",
+    "hex": "#0e5785",
     "rgb": {
-     "r": 39,
-     "g": 85,
-     "b": 119
+     "r": 14,
+     "g": 87,
+     "b": 133
     },
     "hsl": {
-     "h": 206,
-     "s": 51,
-     "l": 31
+     "h": 203,
+     "s": 81,
+     "l": 29
     },
     "contrast": 7.34,
     "japanese": "hanada",
@@ -974,36 +974,36 @@ window.UKIYO = {
     "function"
    ],
    "night": {
-    "hex": "#70afe9",
+    "hex": "#69a6ff",
     "rgb": {
-     "r": 112,
-     "g": 175,
-     "b": 233
+     "r": 105,
+     "g": 166,
+     "b": 255
     },
     "hsl": {
-     "h": 209,
-     "s": 73,
-     "l": 68
+     "h": 216,
+     "s": 100,
+     "l": 71
     },
-    "contrast": 8.04,
+    "contrast": 7.57,
     "japanese": "gunjō",
     "kanji": "群青",
     "about": "ultramarine",
     "roles": []
    },
    "day": {
-    "hex": "#28418b",
+    "hex": "#133daa",
     "rgb": {
-     "r": 40,
-     "g": 65,
-     "b": 139
+     "r": 19,
+     "g": 61,
+     "b": 170
     },
     "hsl": {
-     "h": 225,
-     "s": 55,
-     "l": 35
+     "h": 223,
+     "s": 80,
+     "l": 37
     },
-    "contrast": 8.77,
+    "contrast": 8.78,
     "japanese": "gunjō",
     "kanji": "群青",
     "about": "ultramarine",
@@ -1018,36 +1018,36 @@ window.UKIYO = {
     "module"
    ],
    "night": {
-    "hex": "#c3caee",
+    "hex": "#bac0fd",
     "rgb": {
-     "r": 195,
-     "g": 202,
-     "b": 238
+     "r": 186,
+     "g": 192,
+     "b": 253
     },
     "hsl": {
-     "h": 230,
-     "s": 56,
-     "l": 85
+     "h": 235,
+     "s": 94,
+     "l": 86
     },
-    "contrast": 11.62,
+    "contrast": 10.73,
     "japanese": "kikyō",
     "kanji": "桔梗",
     "about": "bellflower",
     "roles": []
    },
    "day": {
-    "hex": "#534f86",
+    "hex": "#504a8f",
     "rgb": {
-     "r": 83,
-     "g": 79,
-     "b": 134
+     "r": 80,
+     "g": 74,
+     "b": 143
     },
     "hsl": {
-     "h": 244,
-     "s": 26,
-     "l": 42
+     "h": 245,
+     "s": 32,
+     "l": 43
     },
-    "contrast": 6.88,
+    "contrast": 7.35,
     "japanese": "kikyō",
     "kanji": "桔梗",
     "about": "bellflower",
@@ -1062,18 +1062,18 @@ window.UKIYO = {
     "text"
    ],
    "night": {
-    "hex": "#ebe3d2",
+    "hex": "#efe5d2",
     "rgb": {
-     "r": 235,
-     "g": 227,
+     "r": 239,
+     "g": 229,
      "b": 210
     },
     "hsl": {
-     "h": 41,
-     "s": 38,
-     "l": 87
+     "h": 39,
+     "s": 48,
+     "l": 88
     },
-    "contrast": 14.7,
+    "contrast": 14.97,
     "japanese": "washi",
     "kanji": "和紙",
     "about": "handmade paper; text",
@@ -1082,18 +1082,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#2b2830",
+    "hex": "#1c1c2c",
     "rgb": {
-     "r": 43,
-     "g": 40,
-     "b": 48
+     "r": 28,
+     "g": 28,
+     "b": 44
     },
     "hsl": {
-     "h": 262,
-     "s": 9,
-     "l": 17
+     "h": 240,
+     "s": 22,
+     "l": 14
     },
-    "contrast": 13.44,
+    "contrast": 15.96,
     "japanese": "sumi",
     "kanji": "墨",
     "about": "ink; text",
@@ -1111,36 +1111,36 @@ window.UKIYO = {
     "parameter"
    ],
    "night": {
-    "hex": "#d5cdbc",
+    "hex": "#d8ceba",
     "rgb": {
-     "r": 213,
-     "g": 205,
-     "b": 188
+     "r": 216,
+     "g": 206,
+     "b": 186
     },
     "hsl": {
-     "h": 41,
-     "s": 23,
+     "h": 40,
+     "s": 28,
      "l": 79
     },
-    "contrast": 11.87,
+    "contrast": 11.99,
     "japanese": "",
     "kanji": "",
     "about": "text, one step back",
     "roles": []
    },
    "day": {
-    "hex": "#423e48",
+    "hex": "#393748",
     "rgb": {
-     "r": 66,
-     "g": 62,
+     "r": 57,
+     "g": 55,
      "b": 72
     },
     "hsl": {
-     "h": 264,
-     "s": 7,
-     "l": 26
+     "h": 247,
+     "s": 13,
+     "l": 25
     },
-    "contrast": 9.67,
+    "contrast": 11.01,
     "japanese": "",
     "kanji": "",
     "about": "text, one step back",
@@ -1158,18 +1158,18 @@ window.UKIYO = {
     "punctuation"
    ],
    "night": {
-    "hex": "#b9b1a2",
+    "hex": "#bfb59f",
     "rgb": {
-     "r": 185,
-     "g": 177,
-     "b": 162
+     "r": 191,
+     "g": 181,
+     "b": 159
     },
     "hsl": {
-     "h": 39,
-     "s": 14,
-     "l": 68
+     "h": 41,
+     "s": 20,
+     "l": 69
     },
-    "contrast": 8.82,
+    "contrast": 9.2,
     "japanese": "",
     "kanji": "",
     "about": "text, two steps back",
@@ -1178,18 +1178,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#58535e",
+    "hex": "#4f4d5e",
     "rgb": {
-     "r": 88,
-     "g": 83,
+     "r": 79,
+     "g": 77,
      "b": 94
     },
     "hsl": {
-     "h": 267,
-     "s": 6,
-     "l": 35
+     "h": 247,
+     "s": 10,
+     "l": 34
     },
-    "contrast": 6.92,
+    "contrast": 7.81,
     "japanese": "",
     "kanji": "",
     "about": "text, two steps back",
@@ -1202,36 +1202,36 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#96a7b4",
+    "hex": "#93a8c6",
     "rgb": {
-     "r": 150,
-     "g": 167,
-     "b": 180
+     "r": 147,
+     "g": 168,
+     "b": 198
     },
     "hsl": {
-     "h": 206,
-     "s": 17,
-     "l": 65
+     "h": 215,
+     "s": 31,
+     "l": 68
     },
-    "contrast": 7.58,
+    "contrast": 7.71,
     "japanese": "",
     "kanji": "",
     "about": "grey, the strongest",
     "roles": []
    },
    "day": {
-    "hex": "#726c76",
+    "hex": "#656473",
     "rgb": {
-     "r": 114,
-     "g": 108,
-     "b": 118
+     "r": 101,
+     "g": 100,
+     "b": 115
     },
     "hsl": {
-     "h": 276,
-     "s": 4,
-     "l": 44
+     "h": 244,
+     "s": 7,
+     "l": 42
     },
-    "contrast": 4.72,
+    "contrast": 5.51,
     "japanese": "",
     "kanji": "",
     "about": "grey, the strongest",
@@ -1246,18 +1246,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#738b9d",
+    "hex": "#6e89b1",
     "rgb": {
-     "r": 115,
-     "g": 139,
-     "b": 157
+     "r": 110,
+     "g": 137,
+     "b": 177
     },
     "hsl": {
-     "h": 206,
-     "s": 18,
-     "l": 53
+     "h": 216,
+     "s": 30,
+     "l": 56
     },
-    "contrast": 5.28,
+    "contrast": 5.23,
     "japanese": "",
     "kanji": "",
     "about": "grey",
@@ -1266,18 +1266,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#8a848d",
+    "hex": "#7e7d8b",
     "rgb": {
-     "r": 138,
-     "g": 132,
-     "b": 141
+     "r": 126,
+     "g": 125,
+     "b": 139
     },
     "hsl": {
-     "h": 280,
-     "s": 4,
-     "l": 54
+     "h": 244,
+     "s": 6,
+     "l": 52
     },
-    "contrast": 3.37,
+    "contrast": 3.84,
     "japanese": "",
     "kanji": "",
     "about": "grey",
@@ -1292,18 +1292,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#556e80",
+    "hex": "#4b6a97",
     "rgb": {
-     "r": 85,
-     "g": 110,
-     "b": 128
+     "r": 75,
+     "g": 106,
+     "b": 151
     },
     "hsl": {
-     "h": 205,
-     "s": 20,
-     "l": 42
+     "h": 216,
+     "s": 34,
+     "l": 44
     },
-    "contrast": 3.51,
+    "contrast": 3.39,
     "japanese": "",
     "kanji": "",
     "about": "grey, the faintest",
@@ -1312,18 +1312,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#a19ba1",
+    "hex": "#9593a1",
     "rgb": {
-     "r": 161,
-     "g": 155,
+     "r": 149,
+     "g": 147,
      "b": 161
     },
     "hsl": {
-     "h": 300,
-     "s": 3,
-     "l": 62
+     "h": 249,
+     "s": 7,
+     "l": 60
     },
-    "contrast": 2.52,
+    "contrast": 2.86,
     "japanese": "",
     "kanji": "",
     "about": "grey, the faintest",
@@ -1336,36 +1336,36 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#3e5b70",
+    "hex": "#406499",
     "rgb": {
-     "r": 62,
-     "g": 91,
-     "b": 112
+     "r": 64,
+     "g": 100,
+     "b": 153
     },
     "hsl": {
-     "h": 205,
-     "s": 29,
-     "l": 34
+     "h": 216,
+     "s": 41,
+     "l": 43
     },
-    "contrast": 2.62,
+    "contrast": 3.11,
     "japanese": "",
     "kanji": "",
     "about": "a raised part, highest",
     "roles": []
    },
    "day": {
-    "hex": "#bbb3a8",
+    "hex": "#bda989",
     "rgb": {
-     "r": 187,
-     "g": 179,
-     "b": 168
+     "r": 189,
+     "g": 169,
+     "b": 137
     },
     "hsl": {
-     "h": 35,
-     "s": 12,
-     "l": 70
+     "h": 37,
+     "s": 28,
+     "l": 64
     },
-    "contrast": 1.92,
+    "contrast": 2.17,
     "japanese": "",
     "kanji": "",
     "about": "a raised part, highest",
@@ -1378,18 +1378,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#2a475b",
+    "hex": "#2f5183",
     "rgb": {
-     "r": 42,
-     "g": 71,
-     "b": 91
+     "r": 47,
+     "g": 81,
+     "b": 131
     },
     "hsl": {
-     "h": 204,
-     "s": 37,
-     "l": 26
+     "h": 216,
+     "s": 47,
+     "l": 35
     },
-    "contrast": 1.92,
+    "contrast": 2.33,
     "japanese": "",
     "kanji": "",
     "about": "borders and lines",
@@ -1399,18 +1399,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#cdc5b7",
+    "hex": "#d0bea1",
     "rgb": {
-     "r": 205,
-     "g": 197,
-     "b": 183
+     "r": 208,
+     "g": 190,
+     "b": 161
     },
     "hsl": {
-     "h": 38,
-     "s": 18,
-     "l": 76
+     "h": 37,
+     "s": 33,
+     "l": 72
     },
-    "contrast": 1.58,
+    "contrast": 1.72,
     "japanese": "",
     "kanji": "",
     "about": "borders and lines",
@@ -1426,18 +1426,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#1b3547",
+    "hex": "#1e3b67",
     "rgb": {
-     "r": 27,
-     "g": 53,
-     "b": 71
+     "r": 30,
+     "g": 59,
+     "b": 103
     },
     "hsl": {
-     "h": 205,
-     "s": 45,
-     "l": 19
+     "h": 216,
+     "s": 55,
+     "l": 26
     },
-    "contrast": 1.47,
+    "contrast": 1.67,
     "japanese": "",
     "kanji": "",
     "about": "the row under the pointer",
@@ -1447,18 +1447,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#ddd5c6",
+    "hex": "#e2d4bc",
     "rgb": {
-     "r": 221,
-     "g": 213,
-     "b": 198
+     "r": 226,
+     "g": 212,
+     "b": 188
     },
     "hsl": {
-     "h": 39,
-     "s": 25,
-     "l": 82
+     "h": 38,
+     "s": 40,
+     "l": 81
     },
-    "contrast": 1.35,
+    "contrast": 1.39,
     "japanese": "",
     "kanji": "",
     "about": "the row under the pointer",
@@ -1474,18 +1474,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#122634",
+    "hex": "#132c51",
     "rgb": {
-     "r": 18,
-     "g": 38,
-     "b": 52
+     "r": 19,
+     "g": 44,
+     "b": 81
     },
     "hsl": {
-     "h": 205,
-     "s": 49,
-     "l": 14
+     "h": 216,
+     "s": 62,
+     "l": 20
     },
-    "contrast": 1.2,
+    "contrast": 1.34,
     "japanese": "",
     "kanji": "",
     "about": "panels on the background",
@@ -1494,16 +1494,16 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#f3ecdf",
+    "hex": "#f7efde",
     "rgb": {
-     "r": 243,
-     "g": 236,
-     "b": 223
+     "r": 247,
+     "g": 239,
+     "b": 222
     },
     "hsl": {
-     "h": 39,
-     "s": 45,
-     "l": 91
+     "h": 41,
+     "s": 61,
+     "l": 92
     },
     "contrast": 1.08,
     "japanese": "washi",
@@ -1521,18 +1521,18 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#0b1c27",
+    "hex": "#091e3b",
     "rgb": {
-     "r": 11,
-     "g": 28,
-     "b": 39
+     "r": 9,
+     "g": 30,
+     "b": 59
     },
     "hsl": {
-     "h": 204,
-     "s": 56,
-     "l": 10
+     "h": 215,
+     "s": 74,
+     "l": 13
     },
-    "contrast": 1.08,
+    "contrast": 1.12,
     "japanese": "",
     "kanji": "",
     "about": "between ground1 and ground3",
@@ -1541,18 +1541,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#ebe3d4",
+    "hex": "#eee3cf",
     "rgb": {
-     "r": 235,
+     "r": 238,
      "g": 227,
-     "b": 212
+     "b": 207
     },
     "hsl": {
      "h": 39,
-     "s": 37,
-     "l": 88
+     "s": 48,
+     "l": 87
     },
-    "contrast": 1.18,
+    "contrast": 1.2,
     "japanese": "",
     "kanji": "",
     "about": "between ground1 and ground3",
@@ -1567,16 +1567,16 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "night": {
-    "hex": "#07131c",
+    "hex": "#041228",
     "rgb": {
-     "r": 7,
-     "g": 19,
-     "b": 28
+     "r": 4,
+     "g": 18,
+     "b": 40
     },
     "hsl": {
-     "h": 206,
-     "s": 60,
-     "l": 7
+     "h": 217,
+     "s": 82,
+     "l": 9
     },
     "contrast": 1.0,
     "japanese": "sumi",
@@ -1589,18 +1589,18 @@ window.UKIYO = {
     ]
    },
    "day": {
-    "hex": "#e2d9c8",
+    "hex": "#e4d6bd",
     "rgb": {
-     "r": 226,
-     "g": 217,
-     "b": 200
+     "r": 228,
+     "g": 214,
+     "b": 189
     },
     "hsl": {
-     "h": 39,
-     "s": 31,
-     "l": 84
+     "h": 38,
+     "s": 42,
+     "l": 82
     },
-    "contrast": 1.29,
+    "contrast": 1.36,
     "japanese": "",
     "kanji": "",
     "about": "the darkest paper",
@@ -1616,16 +1616,16 @@ window.UKIYO = {
    "hue": false,
    "used": [],
    "day": {
-    "hex": "#faf6ee",
+    "hex": "#fdf9f0",
     "rgb": {
-     "r": 250,
-     "g": 246,
-     "b": 238
+     "r": 253,
+     "g": 249,
+     "b": 240
     },
     "hsl": {
-     "h": 40,
-     "s": 55,
-     "l": 96
+     "h": 42,
+     "s": 76,
+     "l": 97
     },
     "contrast": 1,
     "japanese": "",

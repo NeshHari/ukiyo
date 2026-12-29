@@ -17,112 +17,112 @@ about = "ink on white paper, vermilion"
 
 [colours.hada]
 slot = "rosewater"
-night = "#ecd3c2"
-day = "#b1705c"
+night = "#f4d3c1"
+day = "#b16148"
 japanese = "hada"
 kanji = "肌"
 about = "skin; the cursor"
 
 [colours.sango]
 slot = "flamingo"
-night = "#e4b9ab"
-day = "#ad6457"
+night = "#f0b3a4"
+day = "#b05649"
 japanese = "sango"
 kanji = "珊瑚"
 about = "coral"
 
 [colours.sakura]
 slot = "pink"
-night = "#ffa2c3"
-day = "#95366b"
+night = "#ff9abd"
+day = "#a7135d"
 japanese = "sakura"
 kanji = "桜"
 about = "cherry blossom"
 
 [colours.fuji]
 slot = "mauve"
-night = "#c5b8ff"
-day = "#6456b1"
+night = "#ceb5ff"
+day = "#7741bc"
 japanese = "fuji"
 kanji = "藤"
 about = "wisteria"
 
 [colours.shu]
 slot = "red"
-night = "#f08069"
-day = "#b3321f"
+night = "#ff795b"
+day = "#c52904"
 japanese = "shu"
 kanji = "朱"
 about = "vermilion"
 
 [colours.akane]
 slot = "maroon"
-night = "#e3a08f"
-day = "#8d414c"
+night = "#f19693"
+day = "#932a37"
 japanese = "akane"
 kanji = "茜"
 about = "madder root"
 
 [colours.kaki]
 slot = "peach"
-night = "#eea25e"
-day = "#a54e2f"
+night = "#ff9e4d"
+day = "#983803"
 japanese = "kaki"
 kanji = "柿"
 about = "persimmon"
 
 [colours.kincha]
 slot = "yellow"
-night = "#ecd386"
-day = "#6c5400"
+night = "#fecb45"
+day = "#886600"
 japanese = "kincha"
 kanji = "金茶"
 about = "old gold"
 
 [colours.matcha]
 slot = "green"
-night = "#97cd8c"
-day = "#2e7343"
+night = "#95d873"
+day = "#136b2d"
 japanese = "matcha"
 kanji = "抹茶"
 about = "powdered green tea"
 
 [colours.seiji]
 slot = "teal"
-night = "#8dd2c0"
-day = "#195b54"
+night = "#6ae2c0"
+day = "#096558"
 japanese = "seiji"
 kanji = "青磁"
 about = "celadon"
 
 [colours.mizu]
 slot = "sky"
-night = "#97e2f8"
-day = "#0c6b8c"
+night = "#71e3fe"
+day = "#006d91"
 japanese = "mizu"
 kanji = "水"
 about = "water"
 
 [colours.hanada]
 slot = "sapphire"
-night = "#85c5e5"
-day = "#275577"
+night = "#67c3f7"
+day = "#0e5785"
 japanese = "hanada"
 kanji = "縹"
 about = "indigo blue"
 
 [colours.gunjo]
 slot = "blue"
-night = "#70afe9"
-day = "#28418b"
+night = "#69a6ff"
+day = "#133daa"
 japanese = "gunjō"
 kanji = "群青"
 about = "ultramarine"
 
 [colours.kikyo]
 slot = "lavender"
-night = "#c3caee"
-day = "#534f86"
+night = "#bac0fd"
+day = "#504a8f"
 japanese = "kikyō"
 kanji = "桔梗"
 about = "bellflower"
@@ -131,78 +131,78 @@ about = "bellflower"
 
 [colours.ink1]
 slot = "text"
-night = "#ebe3d2"
-day = "#2b2830"
+night = "#efe5d2"
+day = "#1c1c2c"
 japanese = { night = "washi", day = "sumi" }
 kanji = { night = "和紙", day = "墨" }
 about = { night = "handmade paper; text", day = "ink; text" }
 
 [colours.ink2]
 slot = "subtext1"
-night = "#d5cdbc"
-day = "#423e48"
+night = "#d8ceba"
+day = "#393748"
 about = "text, one step back"
 
 [colours.ink3]
 slot = "subtext0"
-night = "#b9b1a2"
-day = "#58535e"
+night = "#bfb59f"
+day = "#4f4d5e"
 about = "text, two steps back"
 
 [colours.mist1]
 slot = "overlay2"
-night = "#96a7b4"
-day = "#726c76"
+night = "#93a8c6"
+day = "#656473"
 about = "grey, the strongest"
 
 [colours.mist2]
 slot = "overlay1"
-night = "#738b9d"
-day = "#8a848d"
+night = "#6e89b1"
+day = "#7e7d8b"
 about = "grey"
 
 [colours.mist3]
 slot = "overlay0"
-night = "#556e80"
-day = "#a19ba1"
+night = "#4b6a97"
+day = "#9593a1"
 about = "grey, the faintest"
 
 [colours.layer1]
 slot = "surface2"
-night = "#3e5b70"
-day = "#bbb3a8"
+night = "#406499"
+day = "#bda989"
 about = "a raised part, highest"
 
 [colours.layer2]
 slot = "surface1"
-night = "#2a475b"
-day = "#cdc5b7"
+night = "#2f5183"
+day = "#d0bea1"
 about = "borders and lines"
 
 [colours.layer3]
 slot = "surface0"
-night = "#1b3547"
-day = "#ddd5c6"
+night = "#1e3b67"
+day = "#e2d4bc"
 about = "the row under the pointer"
 
 [colours.ground1]
 slot = "base"
-night = "#122634"
-day = "#f3ecdf"
+night = "#132c51"
+day = "#f7efde"
 japanese = { day = "washi" }
 kanji = { day = "和紙" }
 about = { night = "panels on the background", day = "handmade paper; the background of windows" }
 
 [colours.ground2]
 slot = "mantle"
-night = "#0b1c27"
-day = "#ebe3d4"
+night = "#091e3b"
+day = "#eee3cf"
 about = "between ground1 and ground3"
 
 [colours.ground3]
 slot = "crust"
-night = "#07131c"
-day = "#e2d9c8"
+night = "#041228"
+day = "#e4d6bd"
 japanese = { night = "sumi" }
 kanji = { night = "墨" }
 about = { night = "dark blue ink; the background", day = "the darkest paper" }
@@ -235,9 +235,9 @@ shadow = "#000000"
 
 [roles.day]
 ground = "ground1"
-terminal = "#faf6ee"
+terminal = "#fdf9f0"
 raised = "ground2"
-surface = "#faf6ee"
+surface = "#fdf9f0"
 hover = "layer3"
 line = "layer2"
 text = "ink1"
@@ -275,12 +275,12 @@ changed = { of = "ground3", with = "gunjo", share = 0.16, about = "a changed lin
 
 [mixes.day]
 second_text = { of = "sakura", with = "#000000", share = 0.12, about = "sakura, darker" }
-selected = { of = "#faf6ee", with = "shu", share = 0.28, about = "selected text" }
-removed = { of = "#faf6ee", with = "shu", share = 0.16, about = "a removed line in a diff" }
-removed_word = { of = "#faf6ee", with = "shu", share = 0.32, about = "the words that were removed" }
-added = { of = "#faf6ee", with = "matcha", share = 0.14, about = "an added line in a diff" }
-added_word = { of = "#faf6ee", with = "matcha", share = 0.28, about = "the words that were added" }
-changed = { of = "#faf6ee", with = "gunjo", share = 0.16, about = "a changed line in a diff" }
+selected = { of = "#fdf9f0", with = "shu", share = 0.28, about = "selected text" }
+removed = { of = "#fdf9f0", with = "shu", share = 0.16, about = "a removed line in a diff" }
+removed_word = { of = "#fdf9f0", with = "shu", share = 0.32, about = "the words that were removed" }
+added = { of = "#fdf9f0", with = "matcha", share = 0.14, about = "an added line in a diff" }
+added_word = { of = "#fdf9f0", with = "matcha", share = 0.28, about = "the words that were added" }
+changed = { of = "#fdf9f0", with = "gunjo", share = 0.16, about = "a changed line in a diff" }
 
 # Code
 
@@ -316,8 +316,8 @@ blind = 0.03
 # Range of lightness and highest chroma of those parts, in Oklab. Reds are for errors.
 [calm]
 not_in_code = ["shu", "akane"]
-night = { lightness = [0.73, 0.89], chroma = 0.125 }
-day = { lightness = [0.39, 0.53], chroma = 0.145 }
+night = { lightness = [0.72, 0.89], chroma = 0.16 }
+day = { lightness = [0.39, 0.54], chroma = 0.19 }
 
 # Least contrast, as in WCAG 2
 

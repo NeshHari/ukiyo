@@ -1,34 +1,34 @@
 # Ukiyo Day. Made by ./build from palette.toml
 [styles.cpu]
-all_entry_color = "#b3321f"
-avg_entry_color = "#83305e"
-cpu_core_colors = ["#6c5400", "#28418b", "#2e7343", "#95366b", "#0c6b8c", "#a54e2f", "#6456b1", "#195b54"]
+all_entry_color = "#c52904"
+avg_entry_color = "#931152"
+cpu_core_colors = ["#886600", "#133daa", "#136b2d", "#a7135d", "#006d91", "#983803", "#7741bc", "#096558"]
 [styles.temp_graph]
-temp_graph_color_styles = ["#6c5400", "#28418b", "#2e7343", "#95366b", "#0c6b8c", "#a54e2f", "#6456b1", "#195b54"]
+temp_graph_color_styles = ["#886600", "#133daa", "#136b2d", "#a7135d", "#006d91", "#983803", "#7741bc", "#096558"]
 [styles.memory]
-ram_color = "#b3321f"
-cache_color = "#195b54"
-swap_color = "#83305e"
-arc_color = "#0c6b8c"
-gpu_colors = ["#6c5400", "#28418b", "#2e7343", "#95366b", "#0c6b8c", "#a54e2f", "#6456b1", "#195b54"]
+ram_color = "#c52904"
+cache_color = "#096558"
+swap_color = "#931152"
+arc_color = "#006d91"
+gpu_colors = ["#886600", "#133daa", "#136b2d", "#a7135d", "#006d91", "#983803", "#7741bc", "#096558"]
 [styles.network]
-rx_color = "#b3321f"
-tx_color = "#83305e"
-rx_total_color = "#b3321f"
-tx_total_color = "#83305e"
+rx_color = "#c52904"
+tx_color = "#931152"
+rx_total_color = "#c52904"
+tx_total_color = "#931152"
 [styles.battery]
-high_battery_color = "#2e7343"
-medium_battery_color = "#6c5400"
-low_battery_color = "#b3321f"
+high_battery_color = "#136b2d"
+medium_battery_color = "#886600"
+low_battery_color = "#c52904"
 [styles.tables]
-headers = { color = "#b3321f", bold = true }
+headers = { color = "#c52904", bold = true }
 [styles.graphs]
-graph_color = "#8a848d"
-legend_text = { color = "#423e48" }
+graph_color = "#7e7d8b"
+legend_text = { color = "#393748" }
 [styles.widgets]
-border_color = "#cdc5b7"
-selected_border_color = "#b3321f"
-widget_title = { color = "#2b2830" }
-text = { color = "#2b2830" }
-selected_text = { color = "#f3ecdf", bg_color = "#b3321f" }
-disabled_text = { color = "#8a848d" }
+border_color = "#d0bea1"
+selected_border_color = "#c52904"
+widget_title = { color = "#1c1c2c" }
+text = { color = "#1c1c2c" }
+selected_text = { color = "#f7efde", bg_color = "#c52904" }
+disabled_text = { color = "#7e7d8b" }

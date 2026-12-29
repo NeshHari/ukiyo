@@ -1,66 +1,66 @@
 # Ukiyo Night. Made by ./build from palette.toml
 k9s:
   body:
-    fgColor: "#ebe3d2"
-    bgColor: "#07131c"
-    logoColor: "#ecd386"
-    logoColorMsg: "#ebe3d2"
-    logoColorInfo: "#97cd8c"
-    logoColorWarn: "#ecd386"
-    logoColorError: "#f08069"
+    fgColor: "#efe5d2"
+    bgColor: "#041228"
+    logoColor: "#fecb45"
+    logoColorMsg: "#efe5d2"
+    logoColorInfo: "#95d873"
+    logoColorWarn: "#fecb45"
+    logoColorError: "#ff795b"
   prompt:
-    fgColor: "#ebe3d2"
-    bgColor: "#07131c"
-    suggestColor: "#738b9d"
-    border: { command: "#ecd386", default: "#f18a75" }
-  help: { fgColor: "#ebe3d2", bgColor: "#07131c", sectionColor: "#ecd386", keyColor: "#f18a75", numKeyColor: "#f18a75" }
-  info: { fgColor: "#f18a75", sectionColor: "#ebe3d2", k9sRevColor: "#f18a75", cpuColor: "#ecd386", memColor: "#f18a75" }
+    fgColor: "#efe5d2"
+    bgColor: "#041228"
+    suggestColor: "#6e89b1"
+    border: { command: "#fecb45", default: "#ff8468" }
+  help: { fgColor: "#efe5d2", bgColor: "#041228", sectionColor: "#fecb45", keyColor: "#ff8468", numKeyColor: "#ff8468" }
+  info: { fgColor: "#ff8468", sectionColor: "#efe5d2", k9sRevColor: "#ff8468", cpuColor: "#fecb45", memColor: "#ff8468" }
   dialog:
-    fgColor: "#ebe3d2"
-    bgColor: "#122634"
-    buttonFgColor: "#ebe3d2"
-    buttonBgColor: "#1b3547"
-    buttonFocusFgColor: "#07131c"
-    buttonFocusBgColor: "#ecd386"
-    labelFgColor: "#f18a75"
-    fieldFgColor: "#ebe3d2"
+    fgColor: "#efe5d2"
+    bgColor: "#132c51"
+    buttonFgColor: "#efe5d2"
+    buttonBgColor: "#1e3b67"
+    buttonFocusFgColor: "#041228"
+    buttonFocusBgColor: "#fecb45"
+    labelFgColor: "#ff8468"
+    fieldFgColor: "#efe5d2"
   frame:
-    border: { fgColor: "#2a475b", focusColor: "#ecd386" }
-    menu: { fgColor: "#ebe3d2", fgStyle: normal, keyColor: "#ecd386", numKeyColor: "#f18a75" }
-    crumbs: { fgColor: "#07131c", bgColor: "#f18a75", activeColor: "#ecd386" }
+    border: { fgColor: "#2f5183", focusColor: "#fecb45" }
+    menu: { fgColor: "#efe5d2", fgStyle: normal, keyColor: "#fecb45", numKeyColor: "#ff8468" }
+    crumbs: { fgColor: "#041228", bgColor: "#ff8468", activeColor: "#fecb45" }
     status:
-      newColor: "#97e2f8"
-      modifyColor: "#c5b8ff"
-      addColor: "#97cd8c"
-      errorColor: "#f08069"
-      pendingColor: "#eea25e"
-      highlightColor: "#ecd386"
-      killColor: "#e3a08f"
-      completedColor: "#738b9d"
-    title: { fgColor: "#ebe3d2", bgColor: "#07131c", highlightColor: "#ecd386", counterColor: "#f18a75", filterColor: "#97cd8c" }
+      newColor: "#71e3fe"
+      modifyColor: "#ceb5ff"
+      addColor: "#95d873"
+      errorColor: "#ff795b"
+      pendingColor: "#ff9e4d"
+      highlightColor: "#fecb45"
+      killColor: "#f19693"
+      completedColor: "#6e89b1"
+    title: { fgColor: "#efe5d2", bgColor: "#041228", highlightColor: "#fecb45", counterColor: "#ff8468", filterColor: "#95d873" }
   views:
     charts:
-      bgColor: "#07131c"
-      dialBgColor: "#07131c"
-      chartBgColor: "#07131c"
-      focusFgColor: "#07131c"
-      focusBgColor: "#ecd386"
-      defaultDialColors: ["#97cd8c", "#f08069"]
-      defaultChartColors: ["#97cd8c", "#f08069"]
+      bgColor: "#041228"
+      dialBgColor: "#041228"
+      chartBgColor: "#041228"
+      focusFgColor: "#041228"
+      focusBgColor: "#fecb45"
+      defaultDialColors: ["#95d873", "#ff795b"]
+      defaultChartColors: ["#95d873", "#ff795b"]
       resourceColors:
-        cpu: ["#ecd386", "#f18a75"]
-        mem: ["#70afe9", "#8dd2c0"]
-    picker: { mainColor: "#ebe3d2", focusColor: "#ecd386", shortcutColor: "#f18a75" }
+        cpu: ["#fecb45", "#ff8468"]
+        mem: ["#69a6ff", "#6ae2c0"]
+    picker: { mainColor: "#efe5d2", focusColor: "#fecb45", shortcutColor: "#ff8468" }
     table:
-      fgColor: "#ebe3d2"
-      bgColor: "#07131c"
-      cursorFgColor: "#07131c"
-      cursorBgColor: "#ecd386"
-      markColor: "#f18a75"
-      header: { fgColor: "#b9b1a2", bgColor: "#07131c", sorterColor: "#ecd386", selectedSortColumnColor: "#ecd386" }
-    xray: { fgColor: "#ebe3d2", bgColor: "#07131c", cursorColor: "#1b3547", cursorTextColor: "#ebe3d2", graphicColor: "#f18a75" }
-    yaml: { keyColor: "#70afe9", colonColor: "#b9b1a2", valueColor: "#ebe3d2" }
+      fgColor: "#efe5d2"
+      bgColor: "#041228"
+      cursorFgColor: "#041228"
+      cursorBgColor: "#fecb45"
+      markColor: "#ff8468"
+      header: { fgColor: "#bfb59f", bgColor: "#041228", sorterColor: "#fecb45", selectedSortColumnColor: "#fecb45" }
+    xray: { fgColor: "#efe5d2", bgColor: "#041228", cursorColor: "#1e3b67", cursorTextColor: "#efe5d2", graphicColor: "#ff8468" }
+    yaml: { keyColor: "#69a6ff", colonColor: "#bfb59f", valueColor: "#efe5d2" }
     logs:
-      fgColor: "#ebe3d2"
-      bgColor: "#07131c"
-      indicator: { fgColor: "#ebe3d2", bgColor: "#1b3547", toggleOnColor: "#97cd8c", toggleOffColor: "#738b9d" }
+      fgColor: "#efe5d2"
+      bgColor: "#041228"
+      indicator: { fgColor: "#efe5d2", bgColor: "#1e3b67", toggleOnColor: "#95d873", toggleOffColor: "#6e89b1" }

@@ -1,28 +1,28 @@
 // Ukiyo Night. Made by ./build from palette.toml
 layout {
-    background-color "#07131c"
+    background-color "#041228"
     focus-ring {
-        active-color "#ecd386"
-        inactive-color "#1b3547"
-        urgent-color "#eea25e"
+        active-color "#fecb45"
+        inactive-color "#1e3b67"
+        urgent-color "#ff9e4d"
     }
     border {
-        active-color "#ecd386"
-        inactive-color "#1b3547"
-        urgent-color "#eea25e"
+        active-color "#fecb45"
+        inactive-color "#1e3b67"
+        urgent-color "#ff9e4d"
     }
     tab-indicator {
-        active-color "#ecd386"
-        inactive-color "#2a475b"
-        urgent-color "#eea25e"
+        active-color "#fecb45"
+        inactive-color "#2f5183"
+        urgent-color "#ff9e4d"
     }
     insert-hint {
-        color "#ecd38660"
+        color "#fecb4560"
     }
     shadow {
         color "#000000e6"
     }
 }
 overview {
-    backdrop-color "#07131c"
+    backdrop-color "#041228"
 }

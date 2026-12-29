@@ -1,28 +1,28 @@
 // Ukiyo Day. Made by ./build from palette.toml
 layout {
-    background-color "#f3ecdf"
+    background-color "#f7efde"
     focus-ring {
-        active-color "#b3321f"
-        inactive-color "#ddd5c6"
-        urgent-color "#a54e2f"
+        active-color "#c52904"
+        inactive-color "#e2d4bc"
+        urgent-color "#983803"
     }
     border {
-        active-color "#b3321f"
-        inactive-color "#ddd5c6"
-        urgent-color "#a54e2f"
+        active-color "#c52904"
+        inactive-color "#e2d4bc"
+        urgent-color "#983803"
     }
     tab-indicator {
-        active-color "#6c5400"
-        inactive-color "#cdc5b7"
-        urgent-color "#a54e2f"
+        active-color "#886600"
+        inactive-color "#d0bea1"
+        urgent-color "#983803"
     }
     insert-hint {
-        color "#b3321f60"
+        color "#c5290460"
     }
     shadow {
-        color "#2b283047"
+        color "#1c1c2c47"
     }
 }
 overview {
-    backdrop-color "#f3ecdf"
+    backdrop-color "#f7efde"
 }

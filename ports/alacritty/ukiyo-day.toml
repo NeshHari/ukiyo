@@ -1,48 +1,48 @@
 # Ukiyo Day. Made by ./build from palette.toml
 [colors.primary]
-background = "#faf6ee"
-foreground = "#2b2830"
+background = "#fdf9f0"
+foreground = "#1c1c2c"
 
 [colors.cursor]
-text = "#faf6ee"
-cursor = "#b1705c"
+text = "#fdf9f0"
+cursor = "#b16148"
 
 [colors.vi_mode_cursor]
-text = "#faf6ee"
-cursor = "#b3321f"
+text = "#fdf9f0"
+cursor = "#c52904"
 
 [colors.selection]
-text = "#2b2830"
-background = "#e6bfb4"
+text = "#1c1c2c"
+background = "#edbfae"
 
 [colors.search.matches]
-foreground = "#f3ecdf"
-background = "#83305e"
+foreground = "#f7efde"
+background = "#931152"
 
 [colors.search.focused_match]
-foreground = "#f3ecdf"
-background = "#b3321f"
+foreground = "#f7efde"
+background = "#c52904"
 
 [colors.footer_bar]
-foreground = "#2b2830"
-background = "#ddd5c6"
+foreground = "#1c1c2c"
+background = "#e2d4bc"
 
 [colors.normal]
-black = "#ddd5c6"
-red = "#b3321f"
-green = "#2e7343"
-yellow = "#6c5400"
-blue = "#28418b"
-magenta = "#95366b"
-cyan = "#195b54"
-white = "#423e48"
+black = "#e2d4bc"
+red = "#c52904"
+green = "#136b2d"
+yellow = "#886600"
+blue = "#133daa"
+magenta = "#a7135d"
+cyan = "#096558"
+white = "#393748"
 
 [colors.bright]
-black = "#726c76"
-red = "#b3321f"
-green = "#2e7343"
-yellow = "#6c5400"
-blue = "#28418b"
-magenta = "#6456b1"
-cyan = "#0c6b8c"
-white = "#2b2830"
+black = "#656473"
+red = "#c52904"
+green = "#136b2d"
+yellow = "#886600"
+blue = "#133daa"
+magenta = "#7741bc"
+cyan = "#006d91"
+white = "#1c1c2c"
