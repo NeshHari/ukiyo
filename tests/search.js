@@ -29,18 +29,18 @@ const cases = [
   ["washi", "colour ink1 night"], ["sumi", "colour ground3 night"], ["washi day", "colour ground1 day"],
   ["sakura day", "colour sakura day"], ["light blue", "colour hanada night"], ["accent", "colour kincha night"],
   ["on-accent", "colour ground3 night"], ["background", "colour ground3 night"], ["error", "colour shu night"],
-  ["#faf6ee", "colour terminal day", "hex", 1], ["background day", "colour terminal day"], ["strings by day", "code string day"], ["light", "colour hada day"],
-  ["dark", "colour hada night"], ["install", "program neovim"], ["rgb 151 205 140", "colour matcha night", "hex", 1],
+  ["#fdf9f0", "colour terminal day", "hex", 1], ["background day", "colour terminal day"], ["strings by day", "code string day"], ["light", "colour hada day"],
+  ["dark", "colour hada night"], ["install", "program neovim"], ["rgb 149 216 115", "colour matcha night", "hex", 1],
   // parts of code
   ["keyword", "code keyword night"], ["key word", "code keyword night"], ["comments", "code comment night"],
   ["strings", "code string night"], ["regex", "code escape night"], ["number", "code constant night"],
   ["class", "code type night"], ["variables", "code text night"], ["method", "code function night"], ["fucntion", "code function night"],
   // values
-  ["#97cd8c", "colour matcha night", "hex", 1], ["97CD8C", "colour matcha night", "hex", 1], ["#2e7343", "colour matcha day", "hex", 1],
-  ["＃97cd8c", "colour matcha night", "hex", 1], ["#97cd8cff", "colour matcha night", "hex", 1], ["0xff97cd8c", "colour matcha night", "hex", 1],
-  ["#97c", "colour matcha night", "hex", 1], ["#0", "colour ground2 night", "hex"], ["rgb(151, 205, 140)", "colour matcha night", "hex", 1],
-  ["rgb(151 205 140 / 50%)", "colour matcha night", "hex", 1], ["151, 205, 140", "colour matcha night", "hex", 1],
-  ["hsl(110, 39%, 68%)", "colour matcha night", "hex", 1], ["#97cd8d", "colour matcha night", "near", 6], ["#000", "colour ground3 night", "near", 6],
+  ["#95d873", "colour matcha night", "hex", 1], ["95D873", "colour matcha night", "hex", 1], ["#136b2d", "colour matcha day", "hex", 1],
+  ["＃95d873", "colour matcha night", "hex", 1], ["#95d873ff", "colour matcha night", "hex", 1], ["0xff95d873", "colour matcha night", "hex", 1],
+  ["#95d", "colour matcha night", "hex", 1], ["#0", "colour ground2 night", "hex"], ["rgb(149, 216, 115)", "colour matcha night", "hex", 1],
+  ["rgb(149 216 115 / 50%)", "colour matcha night", "hex", 1], ["149, 216, 115", "colour matcha night", "hex", 1],
+  ["hsl(100, 56%, 65%)", "colour matcha night", "hex", 1], ["#95d874", "colour matcha night", "near", 6], ["#000", "colour ground3 night", "near", 6],
   ["#fff", "colour terminal day", "near", 6], ["rgb(999,-5,0)", "colour shu day", "near", 6], ["#7aa2f7", "colour gunjo night", "near", 6],
   // nothing, nonsense and malice
   ["", "example neovim", "empty"], ["   \t\n ", "example neovim", "empty"], [null, "example neovim", "empty"],
@@ -71,13 +71,13 @@ for (const [query, first, kind, most] of cases) check(JSON.stringify(query === n
 
 let more = 0;
 const also = (name, f) => { more++; check(name, f); };
-also("by day the values are by day", () => assert.strictEqual(day("sakura").first.hex, "#95366b"));
+also("by day the values are by day", () => assert.strictEqual(day("sakura").first.hex, "#a7135d"));
 also("by day the accent is shu", () => assert.strictEqual(day("accent").first.id, "shu"));
 also("by day washi is the ground", () => assert.strictEqual(day("washi").first.id, "ground1"));
 also("a comment is mist2 at night, mist1 by day", () =>
   assert.deepStrictEqual([night("comment").first.colour, day("comment").first.colour], ["mist2", "mist1"]));
 also("beside the nearest colour stands the same one of the other flavour", () => {
-  const g = night("#7aa2f7").groups; assert.strictEqual(g[1].results[0].hex, "#28418b"); assert.strictEqual(g[1].results[0].near, "the same colour by day");
+  const g = night("#7aa2f7").groups; assert.strictEqual(g[1].results[0].hex, "#133daa"); assert.strictEqual(g[1].results[0].near, "the same colour by day");
 });
 also("the flavour can change", () => {
   const s = UkiyoSearch(data, "night"); s.flavour = "day";
@@ -87,8 +87,8 @@ also("the flavour can change", () => {
 also("the distance is right", () => {
   // #7aa2f7 to gunjo, by the matrices at bottosson.github.io/posts/oklab
   const r = night("#7aa2f7").first;
-  assert.ok(Math.abs(r.distance - 0.046) < 0.001, r.distance); assert.strictEqual(r.near, "0.046, close");
-  assert.ok(night("#97cd8d").first.distance < 0.02);
+  assert.ok(Math.abs(r.distance - 0.021) < 0.001, String(r.distance)); assert.strictEqual(r.near, "0.021, close");
+  assert.ok(night("#95d874").first.distance < 0.02);
   assert.ok(Math.abs(Math.max(...night("#000").groups.flatMap(g => g.results.map(r => r.distance)))) < 1);
 });
 also("every colour is found by each of its names and values", () => {
